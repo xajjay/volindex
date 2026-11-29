@@ -1,10 +1,10 @@
-/* Written by tools/update_data.py on 2026-11-27. Do not edit by hand; rerun the updater. */
+/* Written by tools/update_data.py on 2026-11-29. Do not edit by hand; rerun the updater. */
 window.SITE_AUTO = window.SITE_AUTO || {};
 window.SITE_AUTO.football = {
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "team": {
-  "record": "9-2",
-  "sec": "6-2",
+  "record": "10-2",
+  "sec": "7-2",
   "pollWeek": "Week 13",
   "coaches": 7,
   "ap": 7,
@@ -216,43 +216,43 @@ window.SITE_AUTO.football = {
   ],
   "ranks": {
    "ppg": [
-    31.0,
+    30.6,
     41,
-    7
+    6
    ],
    "oppg": [
-    14.2,
-    7,
+    14.0,
+    6,
     2
    ],
    "ypg": [
-    378.5,
-    68,
+    379.9,
+    67,
     10
    ],
    "rushYpg": [
-    213.0,
-    13,
+    214.5,
+    12,
     1
    ],
    "passYpg": [
-    165.5,
-    124,
+    165.4,
+    122,
     16
    ],
    "oypg": [
-    283.0,
-    11,
+    276.2,
+    7,
     3
    ],
    "oRushYpg": [
-    113.5,
-    26,
-    6
+    106.6,
+    18,
+    5
    ],
    "oPassYpg": [
-    169.5,
-    10,
+    169.6,
+    11,
     2
    ]
   }
@@ -349,7 +349,10 @@ window.SITE_AUTO.football = {
   {
    "opp": "Vanderbilt",
    "date": "2026-11-29",
-   "site": "A"
+   "site": "A",
+   "result": "W",
+   "us": 26,
+   "them": 12
   }
  ],
  "playerStats": {
@@ -420,53 +423,37 @@ window.SITE_AUTO.football = {
     7
    ]
   },
-  "George MacIntyre": {
-   "pass": [
-    103,
-    155,
-    1041,
-    3,
-    3,
-    null,
-    null
-   ],
-   "rush": [
-    21,
-    -31,
-    -1.5,
-    12,
-    0
-   ],
+  "Jordan Norman": {
    "def": {
-    "solo": 0,
-    "ast": 1,
-    "tot": 1,
-    "tfl": 0.0,
-    "sacks": 0.0,
+    "solo": 9,
+    "ast": 15,
+    "tot": 24,
+    "tfl": 6.0,
+    "sacks": 4.0,
     "int": 0,
     "pbu": 0,
-    "qbh": 0,
+    "qbh": 6,
     "fr": 0,
-    "ff": 3
+    "ff": 0
    }
   },
   "Mar'Quavious Moss": {
    "def": {
-    "solo": 31,
-    "ast": 12,
-    "tot": 43,
+    "solo": 35,
+    "ast": 13,
+    "tot": 48,
     "tfl": 5.5,
     "sacks": 2.0,
     "int": 0,
     "pbu": 3,
-    "qbh": 6,
+    "qbh": 7,
     "fr": 0,
     "ff": 2
    },
    "pr": [
-    15,
-    207,
-    13.8,
+    17,
+    214,
+    12.6,
     1,
     57
    ]
@@ -527,73 +514,23 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
-  "Faizon Brandon": {
-   "pass": [
-    64,
-    109,
-    732,
-    9,
-    2,
-    null,
-    null
-   ],
-   "rush": [
-    72,
-    307,
-    4.3,
-    55,
-    5
-   ],
-   "rec": [
-    1,
-    20,
-    20.0,
-    20,
-    0
-   ]
-  },
-  "Braylon Staley": {
-   "pass": [
-    1,
-    1,
-    20,
-    0,
-    0,
-    null,
-    null
-   ],
-   "rush": [
-    1,
-    9,
-    9.0,
-    9,
-    0
-   ],
-   "rec": [
-    42,
-    357,
-    8.5,
-    35,
-    2
-   ]
-  },
   "Cooper Ranvier": {
    "kick": [
-    20,
-    21,
-    38,
-    38,
+    24,
+    25,
+    40,
+    40,
     52
    ]
   },
-  "TJ Metcalf": {
+  "JJ Finch": {
    "def": {
-    "solo": 32,
-    "ast": 37,
-    "tot": 69,
-    "tfl": 1.0,
-    "sacks": 0.5,
-    "int": 2,
+    "solo": 3,
+    "ast": 5,
+    "tot": 8,
+    "tfl": 2.0,
+    "sacks": 1.0,
+    "int": 0,
     "pbu": 0,
     "qbh": 2,
     "fr": 0,
@@ -630,10 +567,10 @@ window.SITE_AUTO.football = {
   },
   "Dejuan Lane": {
    "def": {
-    "solo": 36,
-    "ast": 15,
-    "tot": 51,
-    "tfl": 7.0,
+    "solo": 38,
+    "ast": 18,
+    "tot": 56,
+    "tfl": 8.0,
     "sacks": 3.0,
     "int": 5,
     "pbu": 4,
@@ -674,13 +611,45 @@ window.SITE_AUTO.football = {
     null
    ]
   },
-  "Hunter Barnes": {
+  "Faizon Brandon": {
+   "pass": [
+    64,
+    109,
+    732,
+    9,
+    2,
+    null,
+    null
+   ],
    "rush": [
-    11,
-    75,
-    6.8,
-    38,
+    73,
+    308,
+    4.2,
+    55,
+    5
+   ],
+   "rec": [
+    1,
+    20,
+    20.0,
+    20,
+    0
+   ]
+  },
+  "Justin Baker": {
+   "rush": [
+    17,
+    175,
+    10.3,
+    73,
     1
+   ],
+   "rec": [
+    1,
+    12,
+    12.0,
+    12,
+    0
    ]
   },
   "Sidney Walton": {
@@ -697,41 +666,13 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
-  "Javin Gordon": {
-   "rush": [
-    49,
-    261,
-    5.3,
-    24,
-    0
-   ],
-   "rec": [
-    6,
-    44,
-    7.3,
-    18,
-    0
-   ],
-   "def": {
-    "solo": 1,
-    "ast": 0,
-    "tot": 1,
-    "tfl": 0.0,
-    "sacks": 0.0,
-    "int": 0,
-    "pbu": 0,
-    "qbh": 0,
-    "fr": 0,
-    "ff": 0
-   }
-  },
   "Radarious Jackson": {
    "rec": [
-    15,
-    205,
-    13.7,
+    21,
+    260,
+    12.4,
     45,
-    0
+    1
    ],
    "def": {
     "solo": 0,
@@ -785,6 +726,20 @@ window.SITE_AUTO.football = {
     0
    ]
   },
+  "Jeremiah Telander": {
+   "def": {
+    "solo": 18,
+    "ast": 39,
+    "tot": 57,
+    "tfl": 7.5,
+    "sacks": 3.0,
+    "int": 1,
+    "pbu": 3,
+    "qbh": 5,
+    "fr": 0,
+    "ff": 0
+   }
+  },
   "Tyreek King": {
    "rec": [
     1,
@@ -836,20 +791,6 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
-  "Amare Campbell": {
-   "def": {
-    "solo": 42,
-    "ast": 27,
-    "tot": 69,
-    "tfl": 11.0,
-    "sacks": 5.0,
-    "int": 0,
-    "pbu": 4,
-    "qbh": 1,
-    "fr": 0,
-    "ff": 0
-   }
-  },
   "Brayden Rouse": {
    "def": {
     "solo": 3,
@@ -864,13 +805,82 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
+  "TJ Metcalf": {
+   "def": {
+    "solo": 36,
+    "ast": 40,
+    "tot": 76,
+    "tfl": 1.0,
+    "sacks": 0.5,
+    "int": 2,
+    "pbu": 1,
+    "qbh": 2,
+    "fr": 0,
+    "ff": 0
+   }
+  },
+  "George MacIntyre": {
+   "pass": [
+    122,
+    184,
+    1206,
+    5,
+    4,
+    null,
+    null
+   ],
+   "rush": [
+    22,
+    -26,
+    -1.2,
+    12,
+    0
+   ],
+   "def": {
+    "solo": 0,
+    "ast": 1,
+    "tot": 1,
+    "tfl": 0.0,
+    "sacks": 0.0,
+    "int": 0,
+    "pbu": 0,
+    "qbh": 0,
+    "fr": 0,
+    "ff": 3
+   }
+  },
+  "Braylon Staley": {
+   "pass": [
+    1,
+    1,
+    20,
+    0,
+    0,
+    null,
+    null
+   ],
+   "rush": [
+    2,
+    10,
+    5.0,
+    9,
+    0
+   ],
+   "rec": [
+    51,
+    434,
+    8.5,
+    35,
+    3
+   ]
+  },
   "Mariyon Dye": {
    "def": {
-    "solo": 9,
+    "solo": 11,
     "ast": 4,
-    "tot": 13,
-    "tfl": 6.0,
-    "sacks": 5.0,
+    "tot": 15,
+    "tfl": 7.0,
+    "sacks": 6.0,
     "int": 0,
     "pbu": 1,
     "qbh": 1,
@@ -887,9 +897,9 @@ window.SITE_AUTO.football = {
     2
    ],
    "rec": [
-    24,
-    239,
-    10.0,
+    25,
+    248,
+    9.9,
     68,
     2
    ],
@@ -920,15 +930,6 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
-  "Justin Baker": {
-   "rush": [
-    4,
-    91,
-    22.8,
-    73,
-    1
-   ]
-  },
   "Daevin Hobbs": {
    "def": {
     "solo": 5,
@@ -957,20 +958,6 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
-  "Ty Redmond": {
-   "def": {
-    "solo": 29,
-    "ast": 20,
-    "tot": 49,
-    "tfl": 0.0,
-    "sacks": 0.0,
-    "int": 0,
-    "pbu": 12,
-    "qbh": 1,
-    "fr": 0,
-    "ff": 0
-   }
-  },
   "Joel Wyatt": {
    "def": {
     "solo": 1,
@@ -985,19 +972,16 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
-  "JJ Finch": {
-   "def": {
-    "solo": 2,
-    "ast": 4,
-    "tot": 6,
-    "tfl": 1.5,
-    "sacks": 1.0,
-    "int": 0,
-    "pbu": 0,
-    "qbh": 2,
-    "fr": 0,
-    "ff": 0
-   }
+  "Jackson Ross": {
+   "punt": [
+    52,
+    2316,
+    44.5,
+    66,
+    null,
+    24,
+    null
+   ]
   },
   "Timothy Merritt": {
    "def": {
@@ -1013,20 +997,6 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
-  "Jeremiah Telander": {
-   "def": {
-    "solo": 18,
-    "ast": 37,
-    "tot": 55,
-    "tfl": 7.0,
-    "sacks": 3.0,
-    "int": 1,
-    "pbu": 3,
-    "qbh": 5,
-    "fr": 0,
-    "ff": 0
-   }
-  },
   "Arion Carter": {
    "def": {
     "solo": 45,
@@ -1038,6 +1008,20 @@ window.SITE_AUTO.football = {
     "pbu": 1,
     "qbh": 7,
     "fr": 3,
+    "ff": 0
+   }
+  },
+  "Ty Redmond": {
+   "def": {
+    "solo": 31,
+    "ast": 20,
+    "tot": 51,
+    "tfl": 2.0,
+    "sacks": 1.0,
+    "int": 0,
+    "pbu": 14,
+    "qbh": 1,
+    "fr": 0,
     "ff": 0
    }
   },
@@ -1078,20 +1062,6 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
-  "Jordan Norman": {
-   "def": {
-    "solo": 8,
-    "ast": 15,
-    "tot": 23,
-    "tfl": 5.0,
-    "sacks": 3.0,
-    "int": 0,
-    "pbu": 0,
-    "qbh": 6,
-    "fr": 0,
-    "ff": 0
-   }
-  },
   "Ethan Davis": {
    "rec": [
     3,
@@ -1115,6 +1085,34 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
+  "Javin Gordon": {
+   "rush": [
+    80,
+    390,
+    4.9,
+    24,
+    0
+   ],
+   "rec": [
+    8,
+    56,
+    7.0,
+    18,
+    0
+   ],
+   "def": {
+    "solo": 1,
+    "ast": 0,
+    "tot": 1,
+    "tfl": 0.0,
+    "sacks": 0.0,
+    "int": 0,
+    "pbu": 0,
+    "qbh": 0,
+    "fr": 0,
+    "ff": 0
+   }
+  },
   "Darryl Rivers": {
    "def": {
     "solo": 1,
@@ -1125,6 +1123,20 @@ window.SITE_AUTO.football = {
     "int": 0,
     "pbu": 0,
     "qbh": 0,
+    "fr": 0,
+    "ff": 0
+   }
+  },
+  "Amare Campbell": {
+   "def": {
+    "solo": 44,
+    "ast": 29,
+    "tot": 73,
+    "tfl": 12.0,
+    "sacks": 6.0,
+    "int": 0,
+    "pbu": 4,
+    "qbh": 1,
     "fr": 0,
     "ff": 0
    }
@@ -1160,8 +1172,8 @@ window.SITE_AUTO.football = {
   "Carson Gentle": {
    "def": {
     "solo": 5,
-    "ast": 4,
-    "tot": 9,
+    "ast": 5,
+    "tot": 10,
     "tfl": 0.0,
     "sacks": 0.0,
     "int": 0,
@@ -1199,16 +1211,25 @@ window.SITE_AUTO.football = {
   "Kayin Lee": {
    "def": {
     "solo": 17,
-    "ast": 5,
-    "tot": 22,
+    "ast": 6,
+    "tot": 23,
     "tfl": 0.0,
     "sacks": 0.0,
     "int": 2,
-    "pbu": 0,
+    "pbu": 1,
     "qbh": 0,
     "fr": 1,
     "ff": 0
    }
+  },
+  "Hunter Barnes": {
+   "rush": [
+    16,
+    88,
+    5.5,
+    38,
+    1
+   ]
   },
   "David Sanders Jr.": {
    "def": {
@@ -1234,20 +1255,6 @@ window.SITE_AUTO.football = {
     "int": 0,
     "pbu": 0,
     "qbh": 1,
-    "fr": 0,
-    "ff": 0
-   }
-  },
-  "Edwin Spillman": {
-   "def": {
-    "solo": 20,
-    "ast": 20,
-    "tot": 40,
-    "tfl": 4.0,
-    "sacks": 3.5,
-    "int": 0,
-    "pbu": 2,
-    "qbh": 0,
     "fr": 0,
     "ff": 0
    }
@@ -1303,16 +1310,19 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
-  "Jackson Ross": {
-   "punt": [
-    49,
-    2207,
-    45.0,
-    66,
-    null,
-    22,
-    null
-   ]
+  "Edwin Spillman": {
+   "def": {
+    "solo": 22,
+    "ast": 24,
+    "tot": 46,
+    "tfl": 4.0,
+    "sacks": 3.5,
+    "int": 0,
+    "pbu": 3,
+    "qbh": 0,
+    "fr": 0,
+    "ff": 0
+   }
   },
   "Travis Smith Jr.": {
    "rec": [
@@ -1355,49 +1365,45 @@ window.SITE_AUTO.football = {
    "Xavier Gilliam": [
     {
      "stat": "Tackles for loss",
-     "rank": 21
+     "rank": 28
     },
     {
      "stat": "Sacks",
-     "rank": 29
+     "rank": 36
     }
    ],
    "Arion Carter": [
     {
      "stat": "Tackles for loss",
-     "rank": 37
-    },
-    {
-     "stat": "Sacks",
-     "rank": 82
+     "rank": 55
     }
    ],
    "Amare Campbell": [
     {
      "stat": "Tackles for loss",
-     "rank": 37
+     "rank": 38
     },
     {
      "stat": "Sacks",
-     "rank": 82
+     "rank": 57
     }
    ],
    "Mariyon Dye": [
     {
      "stat": "Sacks",
-     "rank": 82
+     "rank": 57
     }
    ],
    "Tyree Weathersby": [
     {
      "stat": "Sacks",
-     "rank": 29
+     "rank": 36
     }
    ],
    "Ty Redmond": [
     {
      "stat": "Passes defended",
-     "rank": 4
+     "rank": 2
     }
    ],
    "Dejuan Lane": [
@@ -1409,29 +1415,29 @@ window.SITE_AUTO.football = {
    "TJ Metcalf": [
     {
      "stat": "Interceptions",
-     "rank": 76
+     "rank": 86
     }
    ],
    "Kayin Lee": [
     {
      "stat": "Interceptions",
-     "rank": 76
+     "rank": 86
     }
    ],
-   "Mike Matthews": [
+   "Braylon Staley": [
     {
-     "stat": "Receiving yards",
-     "rank": 97
+     "stat": "Receptions",
+     "rank": 92
     }
    ],
    "DeSean Bishop": [
     {
      "stat": "Rushing yards",
-     "rank": 10
+     "rank": 13
     },
     {
      "stat": "Rushing TD",
-     "rank": 12
+     "rank": 14
     }
    ]
   }
@@ -1686,12 +1692,7 @@ window.SITE_AUTO.football = {
   },
   "Vanderbilt": {
    "tv": "ESPN",
-   "kick": "2026-11-29T00:00Z",
-   "line": "TENN -13.5",
-   "ou": 43.5,
-   "ml": "-550",
-   "book": "DraftKings",
-   "win": 87.2
+   "kick": "2026-11-29T00:00Z"
   }
  },
  "teamSheet": {
@@ -1702,17 +1703,17 @@ window.SITE_AUTO.football = {
     "ppg",
     "Points per game",
     "Total offense",
-    31.0,
+    30.6,
     41,
-    7,
+    6,
     false
    ],
    [
     "ypg",
     "Total yards per game",
     "Total offense",
-    378.5,
-    68,
+    379.9,
+    67,
     10,
     false
    ],
@@ -1720,17 +1721,17 @@ window.SITE_AUTO.football = {
     "ypp",
     "Yards per play",
     "Total offense",
-    5.51,
-    98,
-    12,
+    5.44,
+    100,
+    11,
     false
    ],
    [
     "passYpg",
     "Passing yards per game",
     "Passing",
-    165.5,
-    124,
+    165.4,
+    122,
     16,
     false
    ],
@@ -1738,8 +1739,8 @@ window.SITE_AUTO.football = {
     "cmpPct",
     "Completion %",
     "Passing",
-    63.8,
-    55,
+    64.0,
+    51,
     10,
     false
    ],
@@ -1747,8 +1748,8 @@ window.SITE_AUTO.football = {
     "ypa",
     "Yards per pass attempt",
     "Passing",
-    6.79,
-    101,
+    6.68,
+    112,
     14,
     false
    ],
@@ -1756,18 +1757,18 @@ window.SITE_AUTO.football = {
     "passTD",
     "Passing TDs",
     "Passing",
-    12.0,
-    108,
-    13,
+    14.0,
+    98,
+    12,
     false
    ],
    [
     "intThrown",
     "Interceptions thrown",
     "Passing",
-    5.0,
-    26,
-    4,
+    6.0,
+    29,
+    3,
     true
    ],
    [
@@ -1775,7 +1776,7 @@ window.SITE_AUTO.football = {
     "Sacks allowed",
     "Passing",
     25.0,
-    89,
+    81,
     7,
     true
    ],
@@ -1783,8 +1784,8 @@ window.SITE_AUTO.football = {
     "rushYpg",
     "Rushing yards per game",
     "Rushing",
-    213.0,
-    13,
+    214.5,
+    12,
     1,
     false
    ],
@@ -1792,8 +1793,8 @@ window.SITE_AUTO.football = {
     "ypc",
     "Yards per carry",
     "Rushing",
-    4.8,
-    40,
+    4.76,
+    43,
     3,
     false
    ],
@@ -1802,7 +1803,7 @@ window.SITE_AUTO.football = {
     "Rushing TDs",
     "Rushing",
     26.0,
-    21,
+    27,
     3,
     false
    ],
@@ -1810,8 +1811,8 @@ window.SITE_AUTO.football = {
     "recPg",
     "Receptions per game",
     "Receiving",
-    15.5,
-    113,
+    15.8,
+    109,
     16,
     false
    ],
@@ -1819,8 +1820,8 @@ window.SITE_AUTO.football = {
     "ypr",
     "Yards per reception",
     "Receiving",
-    10.64,
-    120,
+    10.45,
+    123,
     16,
     false
    ],
@@ -1828,35 +1829,35 @@ window.SITE_AUTO.football = {
     "fdPg",
     "First downs per game",
     "Downs",
-    20.7,
-    54,
-    8,
+    21.0,
+    44,
+    6,
     false
    ],
    [
     "thirdPct",
     "3rd down conversion %",
     "Downs",
-    35.1,
-    106,
-    16,
+    36.0,
+    104,
+    15,
     false
    ],
    [
     "fourthPct",
     "4th down conversion %",
     "Downs",
-    75.0,
-    4,
-    1,
+    68.2,
+    16,
+    3,
     false
    ],
    [
     "penYpg",
     "Penalty yards per game",
     "Downs",
-    61.0,
-    101,
+    60.2,
+    98,
     11,
     true
    ],
@@ -1864,26 +1865,26 @@ window.SITE_AUTO.football = {
     "top",
     "Time of possession per game (min)",
     "Downs",
-    31.6,
-    31,
-    6,
+    32.2,
+    18,
+    4,
     false
    ],
    [
     "toLost",
     "Turnovers lost",
     "Downs",
-    14.0,
-    69,
-    5,
+    15.0,
+    65,
+    4,
     true
    ],
    [
     "oppg",
     "Points allowed per game",
     "Points allowed",
-    14.2,
-    7,
+    14.0,
+    6,
     2,
     true
    ],
@@ -1891,8 +1892,8 @@ window.SITE_AUTO.football = {
     "oypg",
     "Yards allowed per game",
     "Yards allowed",
-    283.0,
-    11,
+    276.2,
+    7,
     3,
     true
    ],
@@ -1900,8 +1901,8 @@ window.SITE_AUTO.football = {
     "oypp",
     "Yards per play allowed",
     "Yards allowed",
-    4.58,
-    11,
+    4.53,
+    9,
     4,
     true
    ],
@@ -1909,17 +1910,17 @@ window.SITE_AUTO.football = {
     "othirdPct",
     "Opponent 3rd down %",
     "Yards allowed",
-    31.5,
-    17,
-    4,
+    30.6,
+    5,
+    2,
     true
    ],
    [
     "oPassYpg",
     "Passing yards allowed per game",
     "Pass defense",
-    169.5,
-    10,
+    169.6,
+    11,
     2,
     true
    ],
@@ -1927,9 +1928,9 @@ window.SITE_AUTO.football = {
     "oCmpPct",
     "Opponent completion %",
     "Pass defense",
-    63.2,
-    96,
-    11,
+    61.6,
+    72,
+    7,
     true
    ],
    [
@@ -1937,15 +1938,15 @@ window.SITE_AUTO.football = {
     "Interceptions",
     "Pass defense",
     11.0,
-    16,
-    3,
+    30,
+    5,
     false
    ],
    [
     "sacks",
     "Sacks",
     "Pass defense",
-    46.0,
+    50.0,
     1,
     1,
     false
@@ -1954,26 +1955,26 @@ window.SITE_AUTO.football = {
     "oRushYpg",
     "Rushing yards allowed per game",
     "Run defense",
-    113.5,
-    26,
-    6,
+    106.6,
+    18,
+    5,
     true
    ],
    [
     "oYpc",
     "Yards per carry allowed",
     "Run defense",
-    3.61,
-    35,
-    9,
+    3.53,
+    29,
+    7,
     true
    ],
    [
     "tfl",
     "Tackles for loss",
     "Run defense",
-    87.0,
-    7,
+    94.0,
+    6,
     1,
     false
    ],
@@ -1982,16 +1983,16 @@ window.SITE_AUTO.football = {
     "Takeaways",
     "Run defense",
     22.0,
-    4,
-    1,
+    8,
+    2,
     false
    ],
    [
     "toMargin",
     "Turnover margin",
     "Run defense",
-    8.0,
-    12,
+    7.0,
+    17,
     3,
     false
    ],
@@ -2000,17 +2001,17 @@ window.SITE_AUTO.football = {
     "Kick return average",
     "Returning",
     16.2,
-    124,
-    15,
+    125,
+    16,
     false
    ],
    [
     "prAvg",
     "Punt return average",
     "Returning",
-    12.2,
-    33,
-    6,
+    11.3,
+    38,
+    7,
     false
    ],
    [
@@ -2018,7 +2019,7 @@ window.SITE_AUTO.football = {
     "Return TDs",
     "Returning",
     1.0,
-    20,
+    22,
     5,
     false
    ]
@@ -2027,15 +2028,15 @@ window.SITE_AUTO.football = {
    "kicking": [
     [
      "Field Goal Made",
-     "20"
+     "24"
     ],
     [
      "Field Goal Attempts",
-     "21"
+     "25"
     ],
     [
      "Field Goal Percentage",
-     "95.2"
+     "96.0"
     ],
     [
      "Long Field Goal Made",
@@ -2047,7 +2048,7 @@ window.SITE_AUTO.football = {
     ],
     [
      "Field Goal Attempts 20-29",
-     "4"
+     "5"
     ],
     [
      "Field Goal Attempts 30-39",
@@ -2055,19 +2056,19 @@ window.SITE_AUTO.football = {
     ],
     [
      "Field Goal Attempts 40-49",
-     "6"
+     "7"
     ],
     [
      "Field Goal Attempts 50+",
-     "2"
+     "4"
     ],
     [
      "Extra Points Made",
-     "39"
+     "41"
     ],
     [
      "Extra Point Attempts",
-     "39"
+     "41"
     ],
     [
      "Extra Point Percentage",
@@ -2079,7 +2080,7 @@ window.SITE_AUTO.football = {
     ],
     [
      "Field Goals Made 20-29",
-     "4"
+     "5"
     ],
     [
      "Field Goals Made 30-39",
@@ -2087,23 +2088,23 @@ window.SITE_AUTO.football = {
     ],
     [
      "Field Goals Made 40-49",
-     "6"
+     "7"
     ],
     [
      "Field Goals Made 50+",
-     "1"
+     "3"
     ],
     [
      "Total Kicking Points",
-     "99"
+     "113"
     ],
     [
      "Team Games Played",
-     "11"
+     "12"
     ],
     [
      "Touchback Percentage",
-     "81"
+     "83"
     ],
     [
      "Average Kickoff Return Yards",
@@ -2123,17 +2124,17 @@ window.SITE_AUTO.football = {
     ],
     [
      "FG: Good-Attempts",
-     "20-21"
+     "24-25"
     ]
    ],
    "punting": [
     [
      "Punts",
-     "50"
+     "53"
     ],
     [
      "Punt Yards",
-     "2,207"
+     "2,316"
     ],
     [
      "Long Punt",
@@ -2141,11 +2142,11 @@ window.SITE_AUTO.football = {
     ],
     [
      "Gross Average Punt Yards",
-     "44.1"
+     "43.7"
     ],
     [
      "Net Average Punt Yards",
-     "44.1"
+     "43.7"
     ],
     [
      "Punts Blocked",
@@ -2153,7 +2154,7 @@ window.SITE_AUTO.football = {
     ],
     [
      "Punts Inside 20",
-     "24"
+     "26"
     ],
     [
      "Touchbacks",
@@ -2161,7 +2162,7 @@ window.SITE_AUTO.football = {
     ],
     [
      "Fair Catches",
-     "23"
+     "26"
     ],
     [
      "Punt Returns",
@@ -2177,11 +2178,11 @@ window.SITE_AUTO.football = {
     ],
     [
      "Team Games Played",
-     "11"
+     "12"
     ],
     [
      "Punt: Total Yards",
-     "50-2,207"
+     "53-2,316"
     ]
    ]
   }
@@ -16245,8 +16246,1109 @@ window.SITE_AUTO.football = {
      27
     ]
    ]
+  },
+  "Vanderbilt": {
+   "id": "401856765",
+   "venue": "FirstBank Stadium",
+   "attendance": 35000,
+   "teams": [
+    {
+     "abbr": "VAN",
+     "name": "Vanderbilt",
+     "home": true,
+     "score": "12",
+     "lines": [
+      "0",
+      "0",
+      "3",
+      "9"
+     ]
+    },
+    {
+     "abbr": "TENN",
+     "name": "Tennessee",
+     "home": false,
+     "score": "26",
+     "lines": [
+      "0",
+      "20",
+      "3",
+      "3"
+     ]
+    }
+   ],
+   "stats": {
+    "TENN": [
+     [
+      "1st Downs",
+      "24"
+     ],
+     [
+      "3rd down efficiency",
+      "8-18"
+     ],
+     [
+      "4th down efficiency",
+      "0-2"
+     ],
+     [
+      "Total Yards",
+      "396"
+     ],
+     [
+      "Passing",
+      "165"
+     ],
+     [
+      "Comp/Att",
+      "19/29"
+     ],
+     [
+      "Yards per pass",
+      "5.7"
+     ],
+     [
+      "Rushing",
+      "231"
+     ],
+     [
+      "Rushing Attempts",
+      "53"
+     ],
+     [
+      "Yards per rush",
+      "4.4"
+     ],
+     [
+      "Penalties",
+      "7-52"
+     ],
+     [
+      "Turnovers",
+      "1"
+     ],
+     [
+      "Fumbles lost",
+      "0"
+     ],
+     [
+      "Interceptions thrown",
+      "1"
+     ],
+     [
+      "Possession",
+      "39:08"
+     ]
+    ],
+    "VAN": [
+     [
+      "1st Downs",
+      "10"
+     ],
+     [
+      "3rd down efficiency",
+      "3-14"
+     ],
+     [
+      "4th down efficiency",
+      "0-3"
+     ],
+     [
+      "Total Yards",
+      "201"
+     ],
+     [
+      "Passing",
+      "171"
+     ],
+     [
+      "Comp/Att",
+      "17/36"
+     ],
+     [
+      "Yards per pass",
+      "4.8"
+     ],
+     [
+      "Rushing",
+      "30"
+     ],
+     [
+      "Rushing Attempts",
+      "16"
+     ],
+     [
+      "Yards per rush",
+      "1.9"
+     ],
+     [
+      "Penalties",
+      "8-52"
+     ],
+     [
+      "Turnovers",
+      "0"
+     ],
+     [
+      "Fumbles lost",
+      "0"
+     ],
+     [
+      "Interceptions thrown",
+      "0"
+     ],
+     [
+      "Possession",
+      "20:52"
+     ]
+    ]
+   },
+   "players": {
+    "TENN": {
+     "passing": {
+      "labels": [
+       "C/ATT",
+       "YDS",
+       "AVG",
+       "TD",
+       "INT",
+       "QBR"
+      ],
+      "rows": [
+       [
+        "George MacIntyre",
+        "19/29",
+        "165",
+        "5.7",
+        "2",
+        "1",
+        "55.2"
+       ]
+      ]
+     },
+     "rushing": {
+      "labels": [
+       "CAR",
+       "YDS",
+       "AVG",
+       "TD",
+       "LONG"
+      ],
+      "rows": [
+       [
+        "Javin Gordon",
+        "31",
+        "129",
+        "4.2",
+        "0",
+        "20"
+       ],
+       [
+        "Justin Baker",
+        "13",
+        "84",
+        "6.5",
+        "0",
+        "26"
+       ],
+       [
+        "Hunter Barnes",
+        "5",
+        "13",
+        "2.6",
+        "0",
+        "5"
+       ],
+       [
+        "George MacIntyre",
+        "1",
+        "5",
+        "5.0",
+        "0",
+        "5"
+       ],
+       [
+        "Braylon Staley",
+        "1",
+        "1",
+        "1.0",
+        "0",
+        "1"
+       ],
+       [
+        "Faizon Brandon",
+        "1",
+        "1",
+        "1.0",
+        "0",
+        "1"
+       ],
+       [
+        " Team",
+        "1",
+        "-2",
+        "-2.0",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "receiving": {
+      "labels": [
+       "REC",
+       "YDS",
+       "AVG",
+       "TD",
+       "LONG"
+      ],
+      "rows": [
+       [
+        "Braylon Staley",
+        "9",
+        "77",
+        "8.6",
+        "1",
+        "25"
+       ],
+       [
+        "Radarious Jackson",
+        "6",
+        "55",
+        "9.2",
+        "1",
+        "15"
+       ],
+       [
+        "Justin Baker",
+        "1",
+        "12",
+        "12.0",
+        "0",
+        "12"
+       ],
+       [
+        "Javin Gordon",
+        "2",
+        "12",
+        "6.0",
+        "0",
+        "8"
+       ],
+       [
+        "DaSaahn Brame",
+        "1",
+        "9",
+        "9.0",
+        "0",
+        "9"
+       ]
+      ]
+     },
+     "fumbles": {
+      "labels": [
+       "FUM",
+       "LOST",
+       "REC"
+      ],
+      "rows": [
+       [
+        "Faizon Brandon",
+        "1",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "defensive": {
+      "labels": [
+       "TOT",
+       "SOLO",
+       "SACKS",
+       "TFL",
+       "PD",
+       "QB HUR",
+       "TD"
+      ],
+      "rows": [
+       [
+        "TJ Metcalf",
+        "7",
+        "4",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+       ],
+       [
+        "Edwin Spillman",
+        "6",
+        "2",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+       ],
+       [
+        "Qua Moss",
+        "5",
+        "4",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+       ],
+       [
+        "Dejuan Lane",
+        "5",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Amare Campbell",
+        "4",
+        "2",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Ty Redmond",
+        "2",
+        "2",
+        "1",
+        "2",
+        "2",
+        "0",
+        "0"
+       ],
+       [
+        "Mariyon Dye",
+        "2",
+        "2",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "JJ Finch",
+        "2",
+        "1",
+        "0",
+        "0.5",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Jeremiah Telander",
+        "2",
+        "0",
+        "0",
+        "0.5",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Jordan Norman",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Kayin Lee",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+       ],
+       [
+        "Carson Gentle",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "puntReturns": {
+      "labels": [
+       "NO",
+       "YDS",
+       "AVG",
+       "LONG",
+       "TD"
+      ],
+      "rows": [
+       [
+        "Qua Moss",
+        "2",
+        "7",
+        "3.5",
+        "6",
+        "0"
+       ]
+      ]
+     },
+     "kicking": {
+      "labels": [
+       "FG",
+       "PCT",
+       "LONG",
+       "XP",
+       "PTS"
+      ],
+      "rows": [
+       [
+        "Cooper Ranvier",
+        "4/4",
+        "100.0",
+        "50",
+        "2/2",
+        "14"
+       ]
+      ]
+     },
+     "punting": {
+      "labels": [
+       "NO",
+       "YDS",
+       "AVG",
+       "TB",
+       "In 20",
+       "LONG"
+      ],
+      "rows": [
+       [
+        "Jackson Ross",
+        "3",
+        "109",
+        "36.3",
+        "0",
+        "2",
+        "41"
+       ]
+      ]
+     }
+    },
+    "VAN": {
+     "passing": {
+      "labels": [
+       "C/ATT",
+       "YDS",
+       "AVG",
+       "TD",
+       "INT",
+       "QBR"
+      ],
+      "rows": [
+       [
+        "Jared Curtis",
+        "17/36",
+        "171",
+        "4.8",
+        "0",
+        "0",
+        "9.5"
+       ]
+      ]
+     },
+     "rushing": {
+      "labels": [
+       "CAR",
+       "YDS",
+       "AVG",
+       "TD",
+       "LONG"
+      ],
+      "rows": [
+       [
+        "Sedrick Alexander",
+        "7",
+        "46",
+        "6.6",
+        "0",
+        "39"
+       ],
+       [
+        "Jack Elliott",
+        "2",
+        "23",
+        "11.5",
+        "0",
+        "17"
+       ],
+       [
+        "Jared Curtis",
+        "7",
+        "-39",
+        "-5.6",
+        "0",
+        "5"
+       ]
+      ]
+     },
+     "receiving": {
+      "labels": [
+       "REC",
+       "YDS",
+       "AVG",
+       "TD",
+       "LONG"
+      ],
+      "rows": [
+       [
+        "Junior Sherrill",
+        "7",
+        "93",
+        "13.3",
+        "0",
+        "40"
+       ],
+       [
+        "Cole Adams",
+        "3",
+        "38",
+        "12.7",
+        "0",
+        "14"
+       ],
+       [
+        "Tristen Brown",
+        "1",
+        "10",
+        "10.0",
+        "0",
+        "10"
+       ],
+       [
+        "Makhilyn Young",
+        "2",
+        "9",
+        "4.5",
+        "0",
+        "5"
+       ],
+       [
+        "Sedrick Alexander",
+        "1",
+        "8",
+        "8.0",
+        "0",
+        "8"
+       ],
+       [
+        "Ja'Cory Thomas",
+        "1",
+        "7",
+        "7.0",
+        "0",
+        "7"
+       ],
+       [
+        "Martel Hight",
+        "1",
+        "4",
+        "4.0",
+        "0",
+        "4"
+       ],
+       [
+        "Cole Spence",
+        "1",
+        "2",
+        "2.0",
+        "0",
+        "2"
+       ]
+      ]
+     },
+     "fumbles": {
+      "labels": [
+       "FUM",
+       "LOST",
+       "REC"
+      ],
+      "rows": [
+       [
+        "Jared Curtis",
+        "1",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "defensive": {
+      "labels": [
+       "TOT",
+       "SOLO",
+       "SACKS",
+       "TFL",
+       "PD",
+       "QB HUR",
+       "TD"
+      ],
+      "rows": [
+       [
+        "Bryan Longwell",
+        "14",
+        "3",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Nick Rinaldi",
+        "11",
+        "7",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+       ],
+       [
+        "Bryce Cowan",
+        "8",
+        "3",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Ricardo Jones",
+        "6",
+        "3",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Talan Carter",
+        "6",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "CJ Heard",
+        "6",
+        "1",
+        "0",
+        "0",
+        "1",
+        "2",
+        "0"
+       ],
+       [
+        "Davin Chandler",
+        "5",
+        "3",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Mason Lewis",
+        "5",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Brian Allen Jr.",
+        "4",
+        "1",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+       ],
+       [
+        "Jalen Gilbert",
+        "4",
+        "1",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+       ],
+       [
+        "Glenn Seabrooks III",
+        "4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Jordan Matthews",
+        "3",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Bradley Mann",
+        "3",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Mason Carter",
+        "3",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Dontae Carter",
+        "3",
+        "1",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+       ],
+       [
+        "Miles Capers",
+        "2",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Issa Ouattara",
+        "2",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Jaylon Stone",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Brycen Coleman",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Carson Lawrence",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+       ],
+       [
+        "Jamison Curtis",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Khalil Poteat",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "interceptions": {
+      "labels": [
+       "INT",
+       "YDS",
+       "TD"
+      ],
+      "rows": [
+       [
+        "Carson Lawrence",
+        "1",
+        "21",
+        "1"
+       ]
+      ]
+     },
+     "kicking": {
+      "labels": [
+       "FG",
+       "PCT",
+       "LONG",
+       "XP",
+       "PTS"
+      ],
+      "rows": [
+       [
+        "Brock Taylor",
+        "2/2",
+        "100.0",
+        "36",
+        "0/0",
+        "6"
+       ]
+      ]
+     },
+     "punting": {
+      "labels": [
+       "NO",
+       "YDS",
+       "AVG",
+       "TB",
+       "In 20",
+       "LONG"
+      ],
+      "rows": [
+       [
+        "Tyler Ebel",
+        "6",
+        "285",
+        "47.5",
+        "0",
+        "2",
+        "54"
+       ]
+      ]
+     }
+    }
+   },
+   "scoring": [
+    [
+     2,
+     "12:25",
+     "TENN",
+     "Cooper Ranvier 48 Yd Field Goal  ",
+     3,
+     0
+    ],
+    [
+     2,
+     "6:15",
+     "TENN",
+     "Radarious Jackson 15 Yd pass from George MacIntyre (Cooper Ranvier Kick)",
+     10,
+     0
+    ],
+    [
+     2,
+     "1:09",
+     "TENN",
+     "Braylon Staley 25 Yd pass from George MacIntyre (Cooper Ranvier Kick)",
+     17,
+     0
+    ],
+    [
+     2,
+     "0:00",
+     "TENN",
+     "Cooper Ranvier 50 Yd Field Goal ",
+     20,
+     0
+    ],
+    [
+     3,
+     "11:59",
+     "VAN",
+     "Brock Taylor 36 Yd Field Goal  ",
+     20,
+     3
+    ],
+    [
+     3,
+     "7:44",
+     "TENN",
+     "Cooper Ranvier 50 Yd Field Goal  ",
+     23,
+     3
+    ],
+    [
+     4,
+     "13:35",
+     "TENN",
+     "Cooper Ranvier 24 Yd Field Goal  ",
+     26,
+     3
+    ],
+    [
+     4,
+     "9:14",
+     "VAN",
+     "Carson Lawrence 21 Yd Interception Return (Two-Point Pass Conversion Failed)",
+     26,
+     9
+    ],
+    [
+     4,
+     "3:52",
+     "VAN",
+     "Brock Taylor 33 Yd Field Goal  ",
+     26,
+     12
+    ]
+   ]
   }
  },
+ "fpi": {
+  "Arkansas": [
+   3.8,
+   51
+  ],
+  "Georgia": [
+   28.1,
+   1
+  ],
+  "Ole Miss": [
+   18.4,
+   13
+  ],
+  "Vanderbilt": [
+   1.3,
+   65
+  ],
+  "Alabama": [
+   24.8,
+   4
+  ],
+  "South Carolina": [
+   10.7,
+   33
+  ],
+  "Tennessee": [
+   19.6,
+   11
+  ],
+  "LSU": [
+   22.1,
+   7
+  ],
+  "Kentucky": [
+   10.3,
+   34
+  ],
+  "Oklahoma": [
+   12.9,
+   23
+  ],
+  "Florida": [
+   12.7,
+   26
+  ],
+  "Texas": [
+   24.0,
+   6
+  ],
+  "Missouri": [
+   11.9,
+   28
+  ],
+  "Texas A&M": [
+   11.8,
+   29
+  ],
+  "Mississippi State": [
+   4.0,
+   50
+  ],
+  "Auburn": [
+   10.1,
+   35
+  ]
+ },
+ "log": [
+  "OK   games, results and record",
+  "OK   AP and Coaches polls",
+  "OK   team per-game numbers and national/SEC ranks",
+  "OK   player season stats",
+  "OK   national (FBS) ranks for Tennessee players",
+  "OK   recruiting classes",
+  "OK   ESPN lines, TV and win chances",
+  "OK   full team stat sheet with national and SEC ranks",
+  "OK   247 ratings for the full roster (HS composite + transfer) and team talent",
+  "OK   box scores for finished games (ESPN)",
+  "OK   matchup previews for remaining games (CFBD)",
+  "OK   season-by-season schedules and team leaders (cached after the first run)",
+  "OK   predictor calibration (data/predict-cal.js)",
+  "SKIP PEAR ratings: HTTP Error 403: Forbidden",
+  "     PEAR probe saved to tools/cache/pear-probe.json",
+  "OK   FPI ratings and ranks for the SEC (CFBD)"
+ ],
  "previews": {
   "Vanderbilt": {
    "record": "4-7",
@@ -16613,90 +17715,6 @@ window.SITE_AUTO.football = {
    }
   }
  },
- "fpi": {
-  "Arkansas": [
-   3.8,
-   51
-  ],
-  "Georgia": [
-   28.1,
-   1
-  ],
-  "Ole Miss": [
-   18.4,
-   13
-  ],
-  "Vanderbilt": [
-   1.3,
-   65
-  ],
-  "Alabama": [
-   24.8,
-   4
-  ],
-  "South Carolina": [
-   10.7,
-   33
-  ],
-  "Tennessee": [
-   19.6,
-   11
-  ],
-  "LSU": [
-   22.1,
-   7
-  ],
-  "Kentucky": [
-   10.3,
-   34
-  ],
-  "Oklahoma": [
-   12.9,
-   23
-  ],
-  "Florida": [
-   12.7,
-   26
-  ],
-  "Texas": [
-   24.0,
-   6
-  ],
-  "Missouri": [
-   11.9,
-   28
-  ],
-  "Texas A&M": [
-   11.8,
-   29
-  ],
-  "Mississippi State": [
-   4.0,
-   50
-  ],
-  "Auburn": [
-   10.1,
-   35
-  ]
- },
- "log": [
-  "OK   games, results and record",
-  "OK   AP and Coaches polls",
-  "OK   team per-game numbers and national/SEC ranks",
-  "OK   player season stats",
-  "OK   national (FBS) ranks for Tennessee players",
-  "OK   recruiting classes",
-  "OK   ESPN lines, TV and win chances",
-  "OK   full team stat sheet with national and SEC ranks",
-  "OK   247 ratings for the full roster (HS composite + transfer) and team talent",
-  "OK   box scores for finished games (ESPN)",
-  "OK   matchup previews for remaining games (CFBD)",
-  "OK   season-by-season schedules and team leaders (cached after the first run)",
-  "OK   predictor calibration (data/predict-cal.js)",
-  "SKIP PEAR ratings: HTTP Error 403: Forbidden",
-  "     PEAR probe saved to tools/cache/pear-probe.json",
-  "OK   FPI ratings and ranks for the SEC (CFBD)"
- ],
  "pear": {
   "week": 13,
   "ratings": [
