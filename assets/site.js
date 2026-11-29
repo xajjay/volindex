@@ -6,9 +6,9 @@
     { key: 'volleyball', name: 'Volleyball', ready: true },
     { key: 'mbb', name: "Men's Basketball", ready: false },
     { key: 'wbb', name: "Women's Basketball", ready: false },
-    { key: 'soccer', name: 'Soccer', ready: true },   // in the NCAA Tournament: ahead of baseball and softball
     { key: 'baseball', name: 'Baseball', ready: false },
     { key: 'softball', name: 'Softball', ready: false },
+    { key: 'soccer', name: 'Soccer', ready: true },   // season over: kept last
   ];
   const TABS = [
     ['overview', 'Overview'], ['schedule', 'Schedule & Standings'], ['roster', 'Roster'], ['depth', 'Depth Chart'],

@@ -5,15 +5,15 @@ window.SITE.soccer = {
  "name": "Soccer",
  "short": "Lady Vols Soccer",
  "season": "2026",
- "updated": "2026-11-16",
- "concludedNote": "NCAA Tournament · No. 8 seed · vs. Liberty Fri., Nov. 20",
+ "updated": "2026-11-29",
+ "concludedNote": "Season over · 8-5-5 · lost to Ohio State on penalties after a 2-2 draw in the NCAA second round (Nov. 27)",
  "venue": "Regal Soccer Stadium",
  "prevLabel": "2025",
- "inSeason": true,
+ "inSeason": false,
  "lineupTab": "Starting XI",
  "header": [
   [
-   "7-5-4",
+   "8-5-5",
    "2026 record"
   ],
   [
@@ -21,8 +21,8 @@ window.SITE.soccer = {
    "SEC"
   ],
   [
-   "No. 8 seed",
-   "NCAA Tournament"
+   "Second round",
+   "NCAA Tournament (No. 8 seed)"
   ],
   [
    "No. 24",
@@ -34,12 +34,10 @@ window.SITE.soccer = {
   ]
  ],
  "quick": [
-  "Tennessee is in the <b>NCAA Tournament</b> as a <b>No. 8 national seed</b> (18th bid in program history) and hosts <b>Liberty</b> in the first round <b>Friday, Nov. 20 at 6 p.m. ET</b> at Regal Soccer Stadium. A win sets up a second-round match on Nov. 27 against the Lipscomb / No. 1 Ohio State winner.",
-  "Regular season: <b>7-5-4</b> (2-5-3 SEC). Tennessee <b>did not qualify for the SEC Tournament</b> and closed with a No. 40 RPI.",
-  "<b>Head coach Joe Kirt was relieved</b> at the end of the regular season and <b>Jonathan Morgan</b> is interim head coach. Tennessee announced <b>Richard Moodie</b> (Purdue head coach since 2023, formerly South Alabama) as the new head coach on Nov. 17; he joins after Purdue's season ends.",
-  "Regular-season finale: a <b>3-1 home win over Oklahoma</b> (Nov. 1).",
-  "<b>Kylee Simmons</b> led the team with 4 goals; <b>Ines Derrien</b> had 3 goals and a team-high 4 assists, and <b>Shae O'Rourke</b> had 3 goals and 3 assists.",
-  "Preseason: <b>No. 24</b> in the United Soccer Coaches poll with TopDrawerSoccer's <b>No. 5</b> newcomer class; the Vols finished unranked."
+  "<b>Season over: 8-5-5</b> (2-5-3 SEC). As the <b>No. 8 national seed</b>, Tennessee beat <b>Liberty 3-2</b> in the NCAA first round (Nov. 20), then drew <b>Ohio State 2-2</b> through two overtimes in the second round and <b>lost on penalties</b>.",
+  "<b>Kylee Simmons</b> and <b>Ines Derrien</b> each finished with 5 goals; Derrien led the team with 4 assists and 14 points, Simmons added 2 assists for 12 points.",
+  "The Vols missed the SEC Tournament and finished with a No. 40 RPI; preseason No. 24 in the United Soccer Coaches poll, unranked at the end.",
+  "<b>Coaching change:</b> Joe Kirt was relieved after the regular season, <b>Jonathan Morgan</b> was interim through the tournament, and <b>Richard Moodie</b> (hired Nov. 17 from Purdue) takes over."
  ],
  "staff": [
   [
@@ -48,7 +46,7 @@ window.SITE.soccer = {
   ],
   [
    "Jonathan Morgan",
-   "Interim Head Coach (through the NCAA Tournament)"
+   "Interim Head Coach (through the 2026 NCAA Tournament)"
   ],
   [
    "Joe Kirt",
@@ -729,7 +727,7 @@ window.SITE.soccer = {
     7
    ]
   ],
-  "note": "Goalkeeping: Cayden Norris has started all 12 matches; Tennessee has allowed 11 goals."
+  "note": "Goalkeeping: Cayden Norris started all 18 matches with 4 shutouts, a 1.06 goals-against average and a .708 save percentage; Tennessee allowed 19 goals."
  },
  "ratings": {
   "intro": "Preseason and in-season rankings. United Soccer Coaches and TopDrawerSoccer publish weekly polls; the NCAA RPI drives tournament selection.",
@@ -747,15 +745,15 @@ window.SITE.soccer = {
     "https://utsports.com/news/2026/8/12/soccer-preview-24-lady-vols-host-rutgers-to-open-2026-season"
    ],
    [
-    "United Soccer Coaches weekly poll",
-    "Check",
-    "Updated every Tuesday",
+    "United Soccer Coaches final poll",
+    "Unranked",
+    "Not ranked at the end of the season",
     "https://unitedsoccercoaches.org/rankings/college-rankings/ncaa-di-women/"
    ],
    [
     "NCAA RPI",
-    "Check",
-    "Used to select and seed the NCAA Tournament",
+    "No. 40",
+    "Regular-season finish; No. 8 national seed in the NCAA Tournament",
     "https://www.ncaa.com/rankings/soccer-women/d1"
    ]
   ],
