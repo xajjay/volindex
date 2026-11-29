@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-26",
+ "fetched": "2026-11-29",
  "source": "ourlads.com",
  "teams": {
   "tennessee": {
@@ -19,32 +19,20 @@
        "name": "Travis Smith Jr.",
        "cls": "SO",
        "rank": 2
+      }
+     ],
+     "WR-Z": [
+      {
+       "no": 5,
+       "name": "TK Keys",
+       "cls": "FR",
+       "rank": 1
       },
       {
        "no": 81,
        "name": "Ian Duarte",
        "cls": "RS JR/TR",
-       "rank": 3
-      }
-     ],
-     "WR-Z": [
-      {
-       "no": 4,
-       "name": "Mike Matthews",
-       "cls": "JR",
-       "rank": 1
-      },
-      {
-       "no": 5,
-       "name": "TK Keys",
-       "cls": "FR",
        "rank": 2
-      },
-      {
-       "no": 88,
-       "name": "Deon Hardin",
-       "cls": "RS JR/TR",
-       "rank": 3
       }
      ],
      "WR-SL": [
@@ -547,34 +535,10 @@
      ],
      "RES": [
       {
-       "no": 24,
-       "name": "Dylan Lewis",
-       "cls": "SO",
+       "no": 4,
+       "name": "Mike Matthews",
+       "cls": "JR",
        "rank": 1
-      },
-      {
-       "no": 75,
-       "name": "Wendell Moe Jr.",
-       "cls": "RS SR/TR",
-       "rank": 2
-      },
-      {
-       "no": 18,
-       "name": "Tyree Weathersby",
-       "cls": "RS JR",
-       "rank": 3
-      },
-      {
-       "no": 17,
-       "name": "Daune Morris",
-       "cls": "SO",
-       "rank": 4
-      },
-      {
-       "no": 58,
-       "name": "Nic Moore",
-       "cls": "RS FR",
-       "rank": 5
       }
      ]
     }
@@ -587,8 +551,8 @@
     "offense": {
      "WR-X": [
       {
-       "no": 3,
-       "name": "Eugene Wilson III",
+       "no": 4,
+       "name": "Jackson Harris",
        "cls": "RS JR/TR",
        "rank": 1
       },
@@ -603,45 +567,27 @@
        "name": "Jabari Mack",
        "cls": "FR",
        "rank": 3
-      },
-      {
-       "no": 85,
-       "name": "Josh Jackson",
-       "cls": "RS SO/TR",
-       "rank": 4
       }
      ],
      "WR-Z": [
       {
-       "no": 4,
-       "name": "Jackson Harris",
-       "cls": "RS JR/TR",
-       "rank": 1
-      },
-      {
        "no": 88,
        "name": "Malik Elzy",
        "cls": "RS JR/TR",
-       "rank": 2
+       "rank": 1
       },
       {
        "no": 80,
        "name": "Brayden Allen",
        "cls": "FR",
-       "rank": 3
-      },
-      {
-       "no": 1,
-       "name": "Jayce Brown",
-       "cls": "SR/TR",
-       "rank": 4
+       "rank": 2
       }
      ],
      "WR-SL": [
       {
-       "no": 6,
-       "name": "Winston Watkins Jr.",
-       "cls": "SO/TR",
+       "no": 3,
+       "name": "Eugene Wilson III",
+       "cls": "RS JR/TR",
        "rank": 1
       },
       {
@@ -655,12 +601,6 @@
        "name": "Tyree Holloway",
        "cls": "RS JR/TR",
        "rank": 3
-      },
-      {
-       "no": 26,
-       "name": "Nolon Buckels",
-       "cls": "FR",
-       "rank": 4
       }
      ],
      "LT": [
@@ -789,16 +729,10 @@
        "rank": 3
       },
       {
-       "no": 12,
-       "name": "Malachi Thomas",
-       "cls": "JR/TR",
-       "rank": 4
-      },
-      {
        "no": 87,
        "name": "JC Anderson",
        "cls": "FR",
-       "rank": 5
+       "rank": 4
       }
      ],
      "QB": [
@@ -1189,6 +1123,24 @@
        "name": "Richard Anderson",
        "cls": "FR",
        "rank": 2
+      },
+      {
+       "no": 1,
+       "name": "Jayce Brown",
+       "cls": "SR/TR",
+       "rank": 3
+      },
+      {
+       "no": 6,
+       "name": "Winston Watkins Jr.",
+       "cls": "SO/TR",
+       "rank": 4
+      },
+      {
+       "no": 12,
+       "name": "Malachi Thomas",
+       "cls": "JR/TR",
+       "rank": 5
       }
      ]
     }
@@ -1723,12 +1675,6 @@
        "name": "Aaron Bryant",
        "cls": "RS SR/TR",
        "rank": 3
-      },
-      {
-       "no": 71,
-       "name": "Ted Gregoire",
-       "cls": "RS JR",
-       "rank": 4
       }
      ]
     }
