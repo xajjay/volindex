@@ -5,8 +5,50 @@ window.SITE_AUTO.football = {
  "team": {
   "record": "10-2",
   "sec": "7-2",
-  "pollWeek": "Week 13",
-  "coaches": 7,
+  "pollWeek": "Week 14",
+  "coaches": 6,
+  "ranks": {
+   "ppg": [
+    30.6,
+    41,
+    6
+   ],
+   "oppg": [
+    14.0,
+    6,
+    2
+   ],
+   "ypg": [
+    379.9,
+    67,
+    10
+   ],
+   "rushYpg": [
+    214.5,
+    12,
+    1
+   ],
+   "passYpg": [
+    165.4,
+    123,
+    16
+   ],
+   "oypg": [
+    276.2,
+    7,
+    3
+   ],
+   "oRushYpg": [
+    106.6,
+    18,
+    5
+   ],
+   "oPassYpg": [
+    169.6,
+    10,
+    2
+   ]
+  },
   "ap": 7,
   "apTop25": [
    [
@@ -213,49 +255,7 @@ window.SITE_AUTO.football = {
     25,
     "Nebraska"
    ]
-  ],
-  "ranks": {
-   "ppg": [
-    30.6,
-    41,
-    6
-   ],
-   "oppg": [
-    14.0,
-    6,
-    2
-   ],
-   "ypg": [
-    379.9,
-    67,
-    10
-   ],
-   "rushYpg": [
-    214.5,
-    12,
-    1
-   ],
-   "passYpg": [
-    165.4,
-    122,
-    16
-   ],
-   "oypg": [
-    276.2,
-    7,
-    3
-   ],
-   "oRushYpg": [
-    106.6,
-    18,
-    5
-   ],
-   "oPassYpg": [
-    169.6,
-    11,
-    2
-   ]
-  }
+  ]
  },
  "schedule": [
   {
@@ -1365,7 +1365,7 @@ window.SITE_AUTO.football = {
    "Xavier Gilliam": [
     {
      "stat": "Tackles for loss",
-     "rank": 28
+     "rank": 29
     },
     {
      "stat": "Sacks",
@@ -1381,17 +1381,17 @@ window.SITE_AUTO.football = {
    "Amare Campbell": [
     {
      "stat": "Tackles for loss",
-     "rank": 38
+     "rank": 39
     },
     {
      "stat": "Sacks",
-     "rank": 57
+     "rank": 58
     }
    ],
    "Mariyon Dye": [
     {
      "stat": "Sacks",
-     "rank": 57
+     "rank": 58
     }
    ],
    "Tyree Weathersby": [
@@ -1722,7 +1722,7 @@ window.SITE_AUTO.football = {
     "Yards per play",
     "Total offense",
     5.44,
-    100,
+    99,
     11,
     false
    ],
@@ -1731,7 +1731,7 @@ window.SITE_AUTO.football = {
     "Passing yards per game",
     "Passing",
     165.4,
-    122,
+    123,
     16,
     false
    ],
@@ -1740,7 +1740,7 @@ window.SITE_AUTO.football = {
     "Completion %",
     "Passing",
     64.0,
-    51,
+    50,
     10,
     false
    ],
@@ -1839,7 +1839,7 @@ window.SITE_AUTO.football = {
     "3rd down conversion %",
     "Downs",
     36.0,
-    104,
+    103,
     15,
     false
    ],
@@ -1857,7 +1857,7 @@ window.SITE_AUTO.football = {
     "Penalty yards per game",
     "Downs",
     60.2,
-    98,
+    97,
     11,
     true
    ],
@@ -1920,7 +1920,7 @@ window.SITE_AUTO.football = {
     "Passing yards allowed per game",
     "Pass defense",
     169.6,
-    11,
+    10,
     2,
     true
    ],
@@ -1929,7 +1929,7 @@ window.SITE_AUTO.football = {
     "Opponent completion %",
     "Pass defense",
     61.6,
-    72,
+    73,
     7,
     true
    ],
@@ -2010,7 +2010,7 @@ window.SITE_AUTO.football = {
     "Punt return average",
     "Returning",
     11.3,
-    38,
+    39,
     7,
     false
    ],
