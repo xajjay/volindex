@@ -17838,15 +17838,7 @@ window.SITE_AUTO.football = {
     16
    ]
   ],
-  "games": [
-   [
-    "Vanderbilt",
-    63,
-    "Tennessee -14.6",
-    "36.0-21.4",
-    83.8
-   ]
-  ],
+  "games": [],
   "played": [
    [
     "Furman",
@@ -17893,7 +17885,7 @@ window.SITE_AUTO.football = {
     11
    ]
   ],
-  "record": "9-2",
+  "record": "10-2",
   "sec": {
    "Georgia": [
     29.9,
