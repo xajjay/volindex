@@ -18040,6 +18040,6 @@ window.SITE_AUTO.football = {
     19
    ]
   },
-  "manualNote": "TSR and offense/defense ratings for all 16 SEC teams entered by hand from pearatings.com (Week 13) on Nov 22. SOS ranks, other rating lines and the Vanderbilt projection are from earlier in the season. PEAR blocks the automatic fetch."
+  "manualNote": "TSR and offense/defense ratings for all 16 SEC teams entered by hand from pearatings.com (Week 13) on Nov 22. SOS ranks, other rating lines and the Vanderbilt projection are from earlier in the season. Tennessee beat Vanderbilt 26-12 on Nov. 29 (record 10-2); PEAR ratings above are the Week 13 values until re-entered. PEAR blocks the automatic fetch."
  }
 };
