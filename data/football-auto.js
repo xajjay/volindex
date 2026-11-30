@@ -1,12 +1,115 @@
-/* Written by tools/update_data.py on 2026-11-29. Do not edit by hand; rerun the updater. */
+/* Written by tools/update_data.py on 2026-11-30. Do not edit by hand; rerun the updater. */
 window.SITE_AUTO = window.SITE_AUTO || {};
 window.SITE_AUTO.football = {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "team": {
   "record": "10-2",
   "sec": "7-2",
   "pollWeek": "Week 14",
   "coaches": 6,
+  "ap": 6,
+  "apTop25": [
+   [
+    1,
+    "Georgia"
+   ],
+   [
+    2,
+    "Utah"
+   ],
+   [
+    3,
+    "Notre Dame"
+   ],
+   [
+    4,
+    "Miami"
+   ],
+   [
+    5,
+    "Texas"
+   ],
+   [
+    6,
+    "Tennessee"
+   ],
+   [
+    7,
+    "Wake Forest"
+   ],
+   [
+    8,
+    "Texas Tech"
+   ],
+   [
+    9,
+    "BYU"
+   ],
+   [
+    10,
+    "Indiana"
+   ],
+   [
+    11,
+    "Iowa"
+   ],
+   [
+    12,
+    "USC"
+   ],
+   [
+    13,
+    "Alabama"
+   ],
+   [
+    14,
+    "Arizona"
+   ],
+   [
+    15,
+    "UCLA"
+   ],
+   [
+    16,
+    "Houston"
+   ],
+   [
+    17,
+    "Oklahoma"
+   ],
+   [
+    18,
+    "Florida"
+   ],
+   [
+    19,
+    "Washington"
+   ],
+   [
+    20,
+    "Ohio State"
+   ],
+   [
+    21,
+    "Oregon"
+   ],
+   [
+    22,
+    "Liberty"
+   ],
+   [
+    23,
+    "Boise State"
+   ],
+   [
+    24,
+    "Ole Miss"
+   ],
+   [
+    25,
+    "Auburn"
+   ]
+  ],
   "ranks": {
    "ppg": [
     30.6,
@@ -49,109 +152,6 @@ window.SITE_AUTO.football = {
     2
    ]
   },
-  "ap": 7,
-  "apTop25": [
-   [
-    1,
-    "Georgia"
-   ],
-   [
-    2,
-    "Utah"
-   ],
-   [
-    3,
-    "Notre Dame"
-   ],
-   [
-    4,
-    "Miami"
-   ],
-   [
-    5,
-    "Texas"
-   ],
-   [
-    6,
-    "Alabama"
-   ],
-   [
-    7,
-    "Tennessee"
-   ],
-   [
-    8,
-    "Wake Forest"
-   ],
-   [
-    9,
-    "Texas Tech"
-   ],
-   [
-    10,
-    "UCLA"
-   ],
-   [
-    11,
-    "BYU"
-   ],
-   [
-    12,
-    "Indiana"
-   ],
-   [
-    13,
-    "Iowa"
-   ],
-   [
-    14,
-    "Oregon"
-   ],
-   [
-    15,
-    "USC"
-   ],
-   [
-    16,
-    "Arizona"
-   ],
-   [
-    17,
-    "Houston"
-   ],
-   [
-    18,
-    "Louisville"
-   ],
-   [
-    19,
-    "Oklahoma"
-   ],
-   [
-    20,
-    "Florida"
-   ],
-   [
-    21,
-    "Liberty"
-   ],
-   [
-    22,
-    "Boise State"
-   ],
-   [
-    23,
-    "Ole Miss"
-   ],
-   [
-    24,
-    "Missouri"
-   ],
-   [
-    25,
-    "Ohio State"
-   ]
-  ],
   "cfp": 5,
   "cfpWeek": "Week 13",
   "cfpTop25": [
