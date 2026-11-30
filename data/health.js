@@ -1,13 +1,13 @@
 /* Written by tools/health_check.py. Do not edit by hand. */
 window.SITE_HEALTH = {
- "checked": "2026-11-29",
+ "checked": "2026-11-30",
  "counts": {
   "baseball": 57,
   "football": 12,
   "mbb": 34,
   "soccer": 20,
   "softball": 49,
-  "volleyball": 30,
+  "volleyball": 31,
   "wbb": 33
  },
  "findings": [
@@ -19,13 +19,13 @@ window.SITE_HEALTH = {
   {
    "area": "manual",
    "level": "warn",
-   "msg": "Volleyball lineup last edited 48 days ago (check every 21). Re-check the projected lineup."
+   "msg": "Volleyball lineup last edited 49 days ago (check every 21). Re-check the projected lineup."
   }
  ],
  "manual": [
   {
    "active": true,
-   "ageDays": 11,
+   "ageDays": 12,
    "edited": "2026-11-18",
    "file": "data/recruiting.js",
    "label": "On3 / recruiting rankings",
@@ -33,7 +33,7 @@ window.SITE_HEALTH = {
   },
   {
    "active": true,
-   "ageDays": 11,
+   "ageDays": 12,
    "edited": "2026-11-18",
    "file": "data/bb-ratings-manual.js",
    "label": "KenPom / Torvik / EvanMiya ratings",
@@ -41,7 +41,7 @@ window.SITE_HEALTH = {
   },
   {
    "active": true,
-   "ageDays": 10,
+   "ageDays": 11,
    "edited": "2026-11-19",
    "file": "data/football-depth.js",
    "label": "Football depth chart",
@@ -49,7 +49,7 @@ window.SITE_HEALTH = {
   },
   {
    "active": true,
-   "ageDays": 11,
+   "ageDays": 12,
    "edited": "2026-11-18",
    "file": "data/mbb-lineup.js",
    "label": "Men's basketball lineup",
@@ -57,7 +57,7 @@ window.SITE_HEALTH = {
   },
   {
    "active": true,
-   "ageDays": 11,
+   "ageDays": 12,
    "edited": "2026-11-18",
    "file": "data/wbb-lineup.js",
    "label": "Women's basketball lineup",
@@ -65,7 +65,7 @@ window.SITE_HEALTH = {
   },
   {
    "active": true,
-   "ageDays": 48,
+   "ageDays": 49,
    "edited": "2026-10-12",
    "file": "data/volleyball-lineup.js",
    "label": "Volleyball lineup",
@@ -73,7 +73,7 @@ window.SITE_HEALTH = {
   },
   {
    "active": false,
-   "ageDays": 48,
+   "ageDays": 49,
    "edited": "2026-10-12",
    "file": "data/soccer-lineup.js",
    "label": "Soccer lineup",
@@ -81,7 +81,7 @@ window.SITE_HEALTH = {
   },
   {
    "active": false,
-   "ageDays": 44,
+   "ageDays": 45,
    "edited": "2026-10-16",
    "file": "data/baseball-lineup.js",
    "label": "Baseball lineup",
@@ -89,7 +89,7 @@ window.SITE_HEALTH = {
   },
   {
    "active": false,
-   "ageDays": 48,
+   "ageDays": 49,
    "edited": "2026-10-12",
    "file": "data/softball-lineup.js",
    "label": "Softball lineup",
@@ -104,7 +104,7 @@ window.SITE_HEALTH = {
    "key": "football",
    "poll": null,
    "pollDate": null,
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "ageDays": 0,
@@ -112,7 +112,7 @@ window.SITE_HEALTH = {
    "key": "mbb",
    "poll": "AP Top 25",
    "pollDate": "2026-11-23",
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "ageDays": 0,
@@ -120,7 +120,7 @@ window.SITE_HEALTH = {
    "key": "wbb",
    "poll": "AP Top 25",
    "pollDate": "2026-11-23",
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "ageDays": 0,
@@ -128,7 +128,7 @@ window.SITE_HEALTH = {
    "key": "baseball",
    "poll": null,
    "pollDate": null,
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "ageDays": 0,
@@ -136,15 +136,15 @@ window.SITE_HEALTH = {
    "key": "softball",
    "poll": null,
    "pollDate": null,
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "ageDays": 0,
-   "games": 30,
+   "games": 31,
    "key": "volleyball",
    "poll": "AVCA Coaches Poll",
    "pollDate": "2026-11-22",
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "ageDays": 0,
@@ -152,7 +152,7 @@ window.SITE_HEALTH = {
    "key": "soccer",
    "poll": "United Soccer Coaches",
    "pollDate": "2026-11-10",
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   }
  ],
  "warnings": 1
