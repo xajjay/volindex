@@ -111,7 +111,7 @@ window.SITE_HEALTH = {
    "games": 34,
    "key": "mbb",
    "poll": "AP Top 25",
-   "pollDate": "2026-11-23",
+   "pollDate": "2026-11-30",
    "updated": "2026-11-30"
   },
   {
@@ -119,7 +119,7 @@ window.SITE_HEALTH = {
    "games": 33,
    "key": "wbb",
    "poll": "AP Top 25",
-   "pollDate": "2026-11-23",
+   "pollDate": "2026-11-30",
    "updated": "2026-11-30"
   },
   {
@@ -143,7 +143,7 @@ window.SITE_HEALTH = {
    "games": 31,
    "key": "volleyball",
    "poll": "AVCA Coaches Poll",
-   "pollDate": "2026-11-22",
+   "pollDate": "2026-11-29",
    "updated": "2026-11-30"
   },
   {
