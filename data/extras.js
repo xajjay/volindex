@@ -70,7 +70,7 @@ window.EXTRAS = {
         ['Christian Fermin', null, null, null, null, 1.7, 2.0, 0.0, 11],
         ['Chris Washington Jr.', null, null, null, null, null, null, null, null]
       ],
-      playersNote: 'Jalen Washington is not listed (ruled ineligible this season). BPR (Bayesian Performance Rating) is EvanMiya\'s in-season estimate (blank for players below his minimum possessions) of a player\'s value per 100 possessions on offense (OBPR) and defense (DBPR). T-Rank projections are Bart Torvik\'s preseason per-game projections and have not been refreshed. EvanMiya also lists Tyler Lundblade among the nation\'s best 3-point shooters by projected accuracy.',
+      playersNote: 'Jalen Washington was cleared to play in December and is not listed yet. BPR (Bayesian Performance Rating) is EvanMiya\'s in-season estimate (blank for players below his minimum possessions) of a player\'s value per 100 possessions on offense (OBPR) and defense (DBPR). T-Rank projections are Bart Torvik\'s preseason per-game projections and have not been refreshed. EvanMiya also lists Tyler Lundblade among the nation\'s best 3-point shooters by projected accuracy.',
       glossary: [
         ['KenPom net rating', 'Points per 100 possessions better than an average D-I team, adjusted for opponent and venue.'],
         ['Adj. offense / defense', 'Points scored / allowed per 100 possessions against an average opponent. Lower defense numbers are better.'],

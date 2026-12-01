@@ -5,6 +5,7 @@
    start or swap that player into his primary or secondary slot, never any open slot regardless of position). */
 window.SITE = window.SITE || {};
 window.SITE.mbb = {
+ "lineupTab": "Depth Chart",
  "key": "mbb",
  "name": "Men's Basketball",
  "short": "Men's Hoops",
@@ -34,7 +35,7 @@ window.SITE.mbb = {
   "Ranked <b>No. 9</b> in the AP poll (Nov. 23) after a <b>61-46</b> win over No. 2 Michigan State, when the Spartans made just 9 of 50 shots.",
   "At the Players Era Championship in Las Vegas: wins over <b>Maryland (72-64)</b> and <b>Iowa State (75-64)</b>, then No. 25 Louisville tonight (9 PM ET, ESPN).",
   "<b>Terrence Hill Jr.</b> leads in scoring (14.4 ppg), <b>Dai Dai Ames</b> adds 12.6 off the bench and <b>DeWayne Brown II</b> averages 9.1 rebounds.",
-  "A near-total reload: seven double-digit scorers added from the portal, led by Wake Forest's <b>Juke Harris</b>. <b>Jalen Washington</b> is ineligible this season and appealing."
+  "A near-total reload: seven double-digit scorers added from the portal, led by Wake Forest's <b>Juke Harris</b>. <b>Jalen Washington</b> has been cleared to play and joins the rotation at center."
  ],
  "staff": [
   [
@@ -169,8 +170,7 @@ window.SITE.mbb = {
    "home": "Gary, Ind.",
    "hs": "West Side Leadership Academy",
    "prev": "Vanderbilt / North Carolina",
-   "note": "Ruled ineligible for 2026-27; fifth-year eligibility case is on appeal",
-   "status": "Ineligible"
+   "note": "Cleared to play for 2026-27 after his fifth-year eligibility appeal"
   },
   {
    "num": 10,

@@ -6,6 +6,7 @@
    slot regardless of position). */
 window.SITE = window.SITE || {};
 window.SITE.wbb = {
+ "lineupTab": "Depth Chart",
  "key": "wbb",
  "name": "Women's Basketball",
  "short": "Lady Vols Hoops",

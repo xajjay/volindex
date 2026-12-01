@@ -7,22 +7,22 @@
    ============================================================ */
 window.LINEUP = window.LINEUP || {};
 window.LINEUP.wbb = {
-  "label": "2026-27 projected starting five",
-  "updated": "2026-11-18",
-  "rev": 5,
-  "basedOn": "The Vol Index projected starting five (unofficial); adjusted after the 87-65 win at Belmont (Nov. 17), whose starters were Smikle, Minus, Eads, White and Janneh. Smikle (21.8 ppg) and Minus have started all 5 games; Fauntleroy (19.8 mpg, 4.4 apg) and Theuerkauf lead the bench",
+  "label": "2026-27 depth chart",
+  "updated": "2026-12-01",
+  "rev": 6,
+  "basedOn": "The Vol Index depth chart (unofficial), now that the season is under way; backups follow real minutes through 9 games. Smikle (21.6 mpg, 20.7 ppg) has started all 9; Eads (20.3 mpg) and Theuerkauf (19.0) lead the bench, and Moore (15.8 mpg, 6 starts) is the first big off the bench",
   "chart": {
     "Starting five": [
-      ["PG", ["Jada Eads", "Kennedy Fauntleroy", "Shaelyn Steele"]],
-      ["SG", ["Naomi White", "Rylie Theuerkauf", "Nya Robertson"]],
-      ["G/F", ["Kaylene Smikle", "Harissoum Coulibaly"]],
-      ["F", ["Gabby Minus", "Riley Makalusky", "Harper Peterson"]],
-      ["F/C", ["Fatmata Janneh", "Aaliyah Moore", "Zhen Craft"]]
+      ["PG", ["Kennedy Fauntleroy","Jada Eads","Shaelyn Steele"]],
+      ["SG", ["Naomi White","Rylie Theuerkauf","Nya Robertson"]],
+      ["G/F", ["Kaylene Smikle","Harissoum Coulibaly"]],
+      ["F", ["Gabby Minus","Riley Makalusky","Harper Peterson"]],
+      ["F/C", ["Fatmata Janneh","Aaliyah Moore","Zhen Craft"]]
     ],
     "Rotation": [
-      ["First off the bench", ["Kennedy Fauntleroy", "Rylie Theuerkauf", "Aaliyah Moore", "Zhen Craft"]],
-      ["Rest of rotation", ["Harissoum Coulibaly", "Riley Makalusky", "Nya Robertson"]],
-      ["Developing", ["Harper Peterson", "Shaelyn Steele", "Irene Oboavwoduo"]],
+      ["First off the bench", ["Jada Eads","Rylie Theuerkauf","Aaliyah Moore"]],
+      ["Rest of rotation", ["Harissoum Coulibaly","Riley Makalusky","Zhen Craft","Nya Robertson"]],
+      ["Developing", ["Harper Peterson","Irene Oboavwoduo","Shaelyn Steele"]],
       ["Has not played", ["Avery Mills"]]
     ]
   }

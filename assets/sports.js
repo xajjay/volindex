@@ -470,7 +470,7 @@
     const head = `<span class="jersey">${esc(p ? p.num : '')}</span><div><h3>${esc(p ? p.name : name)}${statusChip(p)}</h3><p>${p ? esc([p.pos, p.cls, p.ht && p.ht + (p.wt ? ', ' + p.wt + ' lb' : ''), p.bt && 'B/T ' + p.bt].filter(Boolean).join(' · ')) : esc(D.name)}</p></div>`;
     const body = `${rec ? `<div class="tagrow"><span class="chip new">Recruiting</span> <span class="small">${esc(rec)}</span></div>` : ''}
       <dl class="kv">${p ? `<dt>Hometown</dt><dd>${esc(p.home || '—')}</dd>${p.hs ? `<dt>High school</dt><dd>${esc(p.hs)}</dd>` : ''}${p.prev ? `<dt>Previous school</dt><dd>${esc(p.prev)}</dd>` : ''}${bbRatingRows(D, p)}` : ''}
-        <dt>${esc(lineup ? lineup.label : 'Lineup')}</dt><dd>${inLineup.join(', ') || 'Not in the projected lineup'}</dd>
+        <dt>${esc(lineup ? lineup.label : 'Lineup')}</dt><dd>${inLineup.join(', ') || (D.key === 'mbb' || D.key === 'wbb' ? 'Not in the depth chart' : 'Not in the projected lineup')}</dd>
         ${draft ? `<dt>Pro outlook</dt><dd><span class="chip risk-${draft.level}">${esc(draft.level)}</span> ${esc(draft.note)}${draft.src ? ` (<a href="${esc(draft.src)}" target="_blank" rel="noopener">source</a>)` : ''}</dd>` : ''}
         ${p && p.note ? `<dt>Notes</dt><dd>${esc(p.note)}</dd>` : ''}</dl>
       ${honors.length ? `<div><h4>Honors & watch lists</h4><ul>${honors.map(h => `<li>${esc(h)}</li>`).join('')}</ul></div>` : ''}
@@ -712,7 +712,7 @@
     const L = lineup, byName = new Map(D.roster.map(p => [p.name, p]));
     const pool = D.roster.map(p => [p.name, `${p.name} · ${p.pos} #${p.num}`]).sort((a, b) => a[0].localeCompare(b[0]));
     return `${L._draft ? `<div class="notice"><span><b>Unsaved edits.</b> These lineup changes live only in this browser. Save them to the data file to make them permanent.</span><button class="btn small" data-la="export">Save to file</button><button class="btn small" data-la="reset">Discard my edits</button></div>` : ''}
-      <div class="panel-head"><div><h2>${esc(L.label)}</h2><p>${esc(L.basedOn)}. Updated ${fmtDate(L.updated, { month: 'short', day: 'numeric', year: 'numeric' })}. The first name at each spot is the projected starter. ${D.statsAuto ? (D.statsAuto.season === D.season ? 'Stat lines are this season\'s.' : `Stat lines are from ${esc(D.statsAuto.season)}, the last season played.`) : ''} Click a player for their card.</p></div>
+      <div class="panel-head"><div><h2>${esc(L.label)}</h2><p>${esc(L.basedOn)}. Updated ${fmtDate(L.updated, { month: 'short', day: 'numeric', year: 'numeric' })}. The first name at each spot is the ${D.key === 'mbb' || D.key === 'wbb' ? 'starter' : 'projected starter'}. ${D.statsAuto ? (D.statsAuto.season === D.season ? 'Stat lines are this season\'s.' : `Stat lines are from ${esc(D.statsAuto.season)}, the last season played.`) : ''} Click a player for their card.</p></div>
         <div class="controls">${editing ? '' : '<button class="btn" data-la="edit">Edit lineup</button>'}</div></div>
       ${editing ? `<div class="editbar"><p>Editing. Use ↑ ↓ to reorder, ✕ to remove, and the menu under each spot to add a player. Changes stay in this browser until you save them to the file.</p>
         <button class="btn primary" data-la="done">Done</button><button class="btn" data-la="export">Save to file</button><button class="btn" data-la="reset">Reset to file version</button></div>` : ''}

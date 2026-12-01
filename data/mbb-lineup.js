@@ -7,23 +7,23 @@
    ============================================================ */
 window.LINEUP = window.LINEUP || {};
 window.LINEUP.mbb = {
-  "label": "2026-27 projected starting five",
-  "updated": "2026-11-18",
-  "rev": 9,
-  "basedOn": "The Vol Index projected starting five (unofficial); adjusted after the 61-46 win over Michigan State (Nov. 17). Brown has started all 4 games; Hill, Harris, Rubin and Lundblade have 3 starts each. Haralson (20 mpg, 8.0 ppg) and Ames (9.3 ppg) lead the bench",
+  "label": "2026-27 depth chart",
+  "updated": "2026-12-01",
+  "rev": 10,
+  "basedOn": "The Vol Index depth chart (unofficial), now that the season is under way. Jalen Washington is cleared to play. Brown has started all 8 games; Hill, Harris and Rubin have 7 starts each and Lundblade 6. Ames (22.2 mpg, 12.1 ppg) and Haralson (20.3 mpg) lead the bench",
   "chart": {
     "Starting five": [
-      ["PG", ["Terrence Hill Jr.","Dai Dai Ames","Troy Henderson"]],
-      ["SG", ["Tyler Lundblade","Jalen Haralson","Marquis Clark"]],
-      ["SF", ["Juke Harris","Jalen Haralson","Manny Green"]],
-      ["PF", ["DeWayne Brown II","Braedan Lue","Chris Washington Jr."]],
-      ["C", ["Miles Rubin","Christian Fermin","Braedan Lue"]]
+      ["PG", ["Terrence Hill Jr.","Troy Henderson"]],
+      ["SG", ["Tyler Lundblade","Dai Dai Ames"]],
+      ["SF", ["Juke Harris","Jalen Haralson"]],
+      ["PF", ["DeWayne Brown II","Braedan Lue"]],
+      ["C", ["Miles Rubin","Jalen Washington","Christian Fermin"]]
     ],
     "Rotation": [
-      ["6th man", ["Jalen Haralson"]],
-      ["Next off the bench", ["Dai Dai Ames","Braedan Lue","Troy Henderson"]],
-      ["Developing", ["Manny Green","Marquis Clark","Christian Fermin","Chris Washington Jr.","Ralph Scott"]],
-      ["Ruled ineligible (appeal pending)", ["Jalen Washington"]]
+      ["6th man", ["Dai Dai Ames"]],
+      ["Next off the bench", ["Jalen Haralson","Braedan Lue","Troy Henderson","Christian Fermin","Jalen Washington"]],
+      ["Developing", ["Manny Green","Marquis Clark","Chris Washington Jr.","Ralph Scott"]],
+      ["Ruled ineligible (appeal pending)", []]
     ]
   }
 };
