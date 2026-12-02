@@ -1,7 +1,7 @@
 window.SITE_PEAR = {
- "fetched": "2026-12-01",
+ "fetched": "2026-12-02",
  "baseball": {
-  "asOf": "January 01, 2027",
+  "asOf": "2027-01-01",
   "tennessee": {
    "rank": 7,
    "tsr": 6.01,
@@ -30,7 +30,7 @@ window.SITE_PEAR = {
    [
     "Mississippi St.",
     3,
-    6.49,
+    6.5,
     3.0,
     null
    ],
@@ -114,7 +114,7 @@ window.SITE_PEAR = {
    [
     "South Carolina",
     33,
-    3.93,
+    3.94,
     33.0,
     null
    ],
@@ -172,25 +172,25 @@ window.SITE_PEAR = {
    [
     "2027-03-02",
     "ETSU",
-    111,
-    86.6
+    95,
+    84.7
    ],
    [
     "2027-03-05",
     "Missouri St.",
-    55,
+    56,
     78.7
    ],
    [
     "2027-03-06",
     "Missouri St.",
-    55,
+    56,
     78.7
    ],
    [
     "2027-03-07",
     "Missouri St.",
-    55,
+    56,
     78.7
    ],
    [
@@ -208,19 +208,19 @@ window.SITE_PEAR = {
    [
     "2027-03-12",
     "Evansville",
-    148,
+    147,
     89.7
    ],
    [
     "2027-03-13",
     "Evansville",
-    148,
+    147,
     89.7
    ],
    [
     "2027-03-14",
     "Evansville",
-    148,
+    147,
     89.7
    ],
    [
@@ -401,19 +401,19 @@ window.SITE_PEAR = {
     "2027-05-07",
     "Mississippi St.",
     3,
-    52.6
+    52.5
    ],
    [
     "2027-05-08",
     "Mississippi St.",
     3,
-    52.6
+    52.5
    ],
    [
     "2027-05-09",
     "Mississippi St.",
     3,
-    52.6
+    52.5
    ],
    [
     "2027-05-11",
@@ -466,7 +466,7 @@ window.SITE_PEAR = {
   ]
  },
  "softball": {
-  "asOf": "January 01, 2027",
+  "asOf": "2027-01-01",
   "tennessee": {
    "rank": 4,
    "tsr": 9.84,

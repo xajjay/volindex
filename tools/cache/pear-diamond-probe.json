@@ -1,212 +1,212 @@
 {
  "baseball_ratings": {
   "columns": [
-   "Team",
-   "power_rating",
-   "PCR",
+   "team",
+   "rating",
+   "pcr",
    "pcr_score",
-   "Conference",
-   "Season"
+   "conference",
+   "season"
   ],
   "head": [
    {
-    "Team": "Auburn",
-    "power_rating": 6.71,
-    "PCR": 1,
+    "team": "Auburn",
+    "rating": 6.71,
+    "pcr": 1,
     "pcr_score": null,
-    "Conference": "SEC",
-    "Season": 2027
+    "conference": "SEC",
+    "season": 2027
    },
    {
-    "Team": "Texas",
-    "power_rating": 6.58,
-    "PCR": 2,
+    "team": "Texas",
+    "rating": 6.58,
+    "pcr": 2,
     "pcr_score": null,
-    "Conference": "SEC",
-    "Season": 2027
+    "conference": "SEC",
+    "season": 2027
    },
    {
-    "Team": "Mississippi St.",
-    "power_rating": 6.49,
-    "PCR": 3,
+    "team": "Mississippi St.",
+    "rating": 6.5,
+    "pcr": 3,
     "pcr_score": null,
-    "Conference": "SEC",
-    "Season": 2027
+    "conference": "SEC",
+    "season": 2027
    }
   ],
   "attrs": {
-   "date": "January 01, 2027",
+   "date": "2027-01-01",
    "count": "309"
   }
  },
  "baseball_schedule": {
   "columns": [
    "game_id",
-   "Date",
-   "Time",
+   "date",
+   "time",
    "home_team",
    "away_team",
    "home_score",
    "away_score",
    "home_win_prob",
-   "Spread",
-   "PEAR",
-   "GQI",
-   "is_conference_game",
+   "spread",
+   "line",
+   "gqi",
+   "conference_game",
    "neutral"
   ],
   "head": [
    {
     "game_id": "B1-2027-05275",
-    "Date": "2027-02-19",
-    "Time": "3:00 PM CT",
+    "date": "2027-02-19",
+    "time": "3:00 PM CT",
     "home_team": "Abilene Christian",
     "away_team": "Northern Colo.",
     "home_score": null,
     "away_score": null,
     "home_win_prob": 0.7287,
-    "Spread": 3.09,
-    "PEAR": "Abilene Christian -3.09",
-    "GQI": 3.9,
-    "is_conference_game": false,
+    "spread": 3.09,
+    "line": "Abilene Christian -3.09",
+    "gqi": 3.9,
+    "conference_game": false,
     "neutral": false
    },
    {
     "game_id": "B1-2027-03567",
-    "Date": "2027-02-19",
-    "Time": "5:00 PM CT",
+    "date": "2027-02-19",
+    "time": "5:00 PM CT",
     "home_team": "Air Force",
     "away_team": "Iowa",
     "home_score": null,
     "away_score": null,
     "home_win_prob": 0.3801,
-    "Spread": -1.53,
-    "PEAR": "Iowa -1.53",
-    "GQI": 7.2,
-    "is_conference_game": false,
+    "spread": -1.53,
+    "line": "Iowa -1.53",
+    "gqi": 7.2,
+    "conference_game": false,
     "neutral": true
    },
    {
-    "game_id": "B1-2027-02805",
-    "Date": "2027-02-19",
-    "Time": "11:00 AM CT",
-    "home_team": "Alcorn",
-    "away_team": "UMES",
+    "game_id": "B1-2027-05450",
+    "date": "2027-02-19",
+    "time": "4:00 PM CT",
+    "home_team": "Alabama",
+    "away_team": "Utah Valley",
     "home_score": null,
     "away_score": null,
-    "home_win_prob": 0.3884,
-    "Spread": -1.42,
-    "PEAR": "UMES -1.42",
-    "GQI": 2.6,
-    "is_conference_game": false,
-    "neutral": true
+    "home_win_prob": 0.9003,
+    "spread": 6.88,
+    "line": "Alabama -6.88",
+    "gqi": 5.2,
+    "conference_game": false,
+    "neutral": false
    }
   ],
-  "rows": 5295
+  "rows": 5638
  },
  "softball_ratings": {
   "columns": [
-   "Team",
-   "power_rating",
-   "PCR",
+   "team",
+   "rating",
+   "pcr",
    "pcr_score",
-   "Conference",
-   "Season"
+   "conference",
+   "season"
   ],
   "head": [
    {
-    "Team": "Oklahoma",
-    "power_rating": 10.7,
-    "PCR": 1,
+    "team": "Oklahoma",
+    "rating": 10.7,
+    "pcr": 1,
     "pcr_score": null,
-    "Conference": "SEC",
-    "Season": 2027
+    "conference": "SEC",
+    "season": 2027
    },
    {
-    "Team": "Texas",
-    "power_rating": 10.47,
-    "PCR": 2,
+    "team": "Texas",
+    "rating": 10.47,
+    "pcr": 2,
     "pcr_score": null,
-    "Conference": "SEC",
-    "Season": 2027
+    "conference": "SEC",
+    "season": 2027
    },
    {
-    "Team": "Arkansas",
-    "power_rating": 10.18,
-    "PCR": 3,
+    "team": "Arkansas",
+    "rating": 10.18,
+    "pcr": 3,
     "pcr_score": null,
-    "Conference": "SEC",
-    "Season": 2027
+    "conference": "SEC",
+    "season": 2027
    }
   ],
   "attrs": {
-   "date": "January 01, 2027",
+   "date": "2027-01-01",
    "count": "308"
   }
  },
  "softball_schedule": {
   "columns": [
    "game_id",
-   "Date",
-   "Time",
+   "date",
+   "time",
    "home_team",
    "away_team",
    "home_score",
    "away_score",
    "home_win_prob",
-   "Spread",
-   "PEAR",
-   "GQI",
-   "is_conference_game",
+   "spread",
+   "line",
+   "gqi",
+   "conference_game",
    "neutral"
   ],
   "head": [
    {
     "game_id": "S1-2027-00001",
-    "Date": "2027-02-11",
-    "Time": "12:00 PM CT",
+    "date": "2027-02-11",
+    "time": "12:00 PM CT",
     "home_team": "Alabama",
     "away_team": "Texas St.",
     "home_score": null,
     "away_score": null,
     "home_win_prob": 0.8807,
-    "Spread": 5.21,
-    "PEAR": "Alabama -5.21",
-    "GQI": 7.9,
-    "is_conference_game": false,
+    "spread": 5.21,
+    "line": "Alabama -5.21",
+    "gqi": 7.9,
+    "conference_game": false,
     "neutral": true
    },
    {
     "game_id": "S1-2027-02559",
-    "Date": "2027-02-11",
-    "Time": "7:00 PM CT",
+    "date": "2027-02-11",
+    "time": "7:00 PM CT",
     "home_team": "Arizona",
     "away_team": "Weber St.",
     "home_score": null,
     "away_score": null,
     "home_win_prob": 0.9704,
-    "Spread": 9.09,
-    "PEAR": "Arizona -9.09",
-    "GQI": 4.7,
-    "is_conference_game": false,
+    "spread": 9.09,
+    "line": "Arizona -9.09",
+    "gqi": 4.7,
+    "conference_game": false,
     "neutral": false
    },
    {
     "game_id": "S1-2027-00002",
-    "Date": "2027-02-11",
-    "Time": "5:00 PM CT",
+    "date": "2027-02-11",
+    "time": "5:00 PM CT",
     "home_team": "Auburn",
     "away_team": "Nebraska",
     "home_score": null,
     "away_score": null,
     "home_win_prob": 0.2368,
-    "Spread": -3.05,
-    "PEAR": "Nebraska -3.05",
-    "GQI": 8.5,
-    "is_conference_game": false,
+    "spread": -3.05,
+    "line": "Nebraska -3.05",
+    "gqi": 8.5,
+    "conference_game": false,
     "neutral": true
    }
   ],
-  "rows": 3625
+  "rows": 3922
  }
 }
