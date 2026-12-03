@@ -1,5 +1,5 @@
 window.SITE_PEAR = {
- "fetched": "2026-12-02",
+ "fetched": "2026-12-03",
  "baseball": {
   "asOf": "2027-01-01",
   "tennessee": {
@@ -155,7 +155,7 @@ window.SITE_PEAR = {
     "2027-02-26",
     "vs. Cincinnati",
     34,
-    66.5
+    66.4
    ],
    [
     "2027-02-27",
@@ -227,7 +227,7 @@ window.SITE_PEAR = {
     "2027-03-16",
     "Dayton",
     178,
-    91.4
+    91.3
    ],
    [
     "2027-03-19",
@@ -346,7 +346,7 @@ window.SITE_PEAR = {
    [
     "2027-04-20",
     "Lipscomb",
-    189,
+    190,
     91.8
    ],
    [
@@ -442,7 +442,7 @@ window.SITE_PEAR = {
    [
     "2027-05-18",
     "Belmont",
-    178,
+    179,
     91.4
    ],
    [
