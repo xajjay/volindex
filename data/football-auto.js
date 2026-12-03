@@ -1,7 +1,7 @@
-/* Written by tools/update_data.py on 2026-12-01. Do not edit by hand; rerun the updater. */
+/* Written by tools/update_data.py on 2026-12-03. Do not edit by hand; rerun the updater. */
 window.SITE_AUTO = window.SITE_AUTO || {};
 window.SITE_AUTO.football = {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "team": {
   "record": "10-2",
   "sec": "7-2",
@@ -110,6 +110,110 @@ window.SITE_AUTO.football = {
     "Auburn"
    ]
   ],
+  "cfp": 5,
+  "cfpWeek": "Week 14",
+  "cfpTop25": [
+   [
+    1,
+    "Georgia"
+   ],
+   [
+    2,
+    "Utah"
+   ],
+   [
+    3,
+    "Texas"
+   ],
+   [
+    4,
+    "Notre Dame"
+   ],
+   [
+    5,
+    "Tennessee"
+   ],
+   [
+    6,
+    "Miami"
+   ],
+   [
+    7,
+    "Wake Forest"
+   ],
+   [
+    8,
+    "BYU"
+   ],
+   [
+    9,
+    "Texas Tech"
+   ],
+   [
+    10,
+    "Iowa"
+   ],
+   [
+    11,
+    "Indiana"
+   ],
+   [
+    12,
+    "USC"
+   ],
+   [
+    13,
+    "Alabama"
+   ],
+   [
+    14,
+    "UCLA"
+   ],
+   [
+    15,
+    "Oklahoma"
+   ],
+   [
+    16,
+    "Arizona"
+   ],
+   [
+    17,
+    "Oregon"
+   ],
+   [
+    18,
+    "Houston"
+   ],
+   [
+    19,
+    "Florida"
+   ],
+   [
+    20,
+    "Ohio State"
+   ],
+   [
+    21,
+    "Ole Miss"
+   ],
+   [
+    22,
+    "Washington"
+   ],
+   [
+    23,
+    "Auburn"
+   ],
+   [
+    24,
+    "Kentucky"
+   ],
+   [
+    25,
+    "Wisconsin"
+   ]
+  ],
   "ranks": {
    "ppg": [
     30.6,
@@ -151,111 +255,7 @@ window.SITE_AUTO.football = {
     10,
     2
    ]
-  },
-  "cfp": 5,
-  "cfpWeek": "Week 13",
-  "cfpTop25": [
-   [
-    1,
-    "Georgia"
-   ],
-   [
-    2,
-    "Utah"
-   ],
-   [
-    3,
-    "Texas"
-   ],
-   [
-    4,
-    "Notre Dame"
-   ],
-   [
-    5,
-    "Tennessee"
-   ],
-   [
-    6,
-    "Alabama"
-   ],
-   [
-    7,
-    "Miami"
-   ],
-   [
-    8,
-    "Wake Forest"
-   ],
-   [
-    9,
-    "UCLA"
-   ],
-   [
-    10,
-    "BYU"
-   ],
-   [
-    11,
-    "Texas Tech"
-   ],
-   [
-    12,
-    "Oregon"
-   ],
-   [
-    13,
-    "Iowa"
-   ],
-   [
-    14,
-    "Indiana"
-   ],
-   [
-    15,
-    "USC"
-   ],
-   [
-    16,
-    "Arizona"
-   ],
-   [
-    17,
-    "Oklahoma"
-   ],
-   [
-    18,
-    "Houston"
-   ],
-   [
-    19,
-    "Louisville"
-   ],
-   [
-    20,
-    "Florida"
-   ],
-   [
-    21,
-    "Ohio State"
-   ],
-   [
-    22,
-    "Ole Miss"
-   ],
-   [
-    23,
-    "Missouri"
-   ],
-   [
-    24,
-    "Washington"
-   ],
-   [
-    25,
-    "Nebraska"
-   ]
-  ]
+  }
  },
  "schedule": [
   {
@@ -2290,8 +2290,8 @@ window.SITE_AUTO.football = {
     "committedTo": "Auburn"
    },
    "transfer": {
-    "grade": 88.0,
-    "stars": 3,
+    "grade": 90.0,
+    "stars": 4,
     "origin": "Auburn",
     "season": 2026
    }
@@ -2425,7 +2425,7 @@ window.SITE_AUTO.football = {
     "committedTo": "Penn State"
    },
    "transfer": {
-    "grade": 87.0,
+    "grade": 88.0,
     "stars": 3,
     "origin": "Penn State",
     "season": 2026
@@ -2470,7 +2470,7 @@ window.SITE_AUTO.football = {
     "committedTo": "LSU"
    },
    "transfer": {
-    "grade": 86.0,
+    "grade": 87.0,
     "stars": 3,
     "origin": "LSU",
     "season": 2026
@@ -2579,8 +2579,8 @@ window.SITE_AUTO.football = {
     "committedTo": "North Carolina"
    },
    "transfer": {
-    "grade": 87.0,
-    "stars": 3,
+    "grade": 91.0,
+    "stars": 4,
     "origin": "Penn State",
     "season": 2026
    }
@@ -2876,7 +2876,7 @@ window.SITE_AUTO.football = {
     "committedTo": "Penn State"
    },
    "transfer": {
-    "grade": 94.0,
+    "grade": 93.0,
     "stars": 4,
     "origin": "Penn State",
     "season": 2026
@@ -3085,8 +3085,8 @@ window.SITE_AUTO.football = {
    "num": 28,
    "year": 1,
    "transfer": {
-    "grade": null,
-    "stars": null,
+    "grade": 84.0,
+    "stars": 3,
     "origin": "Louisville",
     "season": 2026
    }
@@ -3340,8 +3340,8 @@ window.SITE_AUTO.football = {
    "num": 53,
    "year": 1,
    "transfer": {
-    "grade": null,
-    "stars": null,
+    "grade": 83.0,
+    "stars": 3,
     "origin": "Eastern Kentucky",
     "season": 2026
    }
