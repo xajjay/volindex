@@ -19,7 +19,7 @@
    },
    {
     "team": "Texas",
-    "rating": 6.58,
+    "rating": 6.57,
     "pcr": 2,
     "pcr_score": null,
     "conference": "SEC",
@@ -27,7 +27,7 @@
    },
    {
     "team": "Mississippi St.",
-    "rating": 6.5,
+    "rating": 6.49,
     "pcr": 3,
     "pcr_score": null,
     "conference": "SEC",
@@ -64,9 +64,9 @@
     "away_team": "Northern Colo.",
     "home_score": null,
     "away_score": null,
-    "home_win_prob": 0.7281,
-    "spread": 3.08,
-    "line": "Abilene Christian -3.08",
+    "home_win_prob": 0.7275,
+    "spread": 3.07,
+    "line": "Abilene Christian -3.07",
     "gqi": 3.9,
     "conference_game": false,
     "neutral": false
@@ -102,7 +102,7 @@
     "neutral": false
    }
   ],
-  "rows": 5866
+  "rows": 6016
  },
  "softball_ratings": {
   "columns": [
@@ -207,6 +207,6 @@
     "neutral": true
    }
   ],
-  "rows": 4039
+  "rows": 4349
  }
 }
