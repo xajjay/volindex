@@ -33,6 +33,9 @@
       if (s.some(g => g.date === t)) out.push([k, t]);
       // yesterday's game: past midnight (before 4 AM), or any time until the data update has its final
       else if (s.some(g => g.date === y && (etHour() < 4 || !g.result))) out.push([k, y]);
+      // postseason games (NCAA Tournament pairings, conference tournaments) are often not on the school's schedule yet:
+      // a sport with games within two weeks gets its scoreboard checked today anyway
+      else if (s.some(g => Math.abs((new Date(g.date) - new Date(t)) / 864e5) <= 14)) out.push([k, t]);
     });
     return out;
   }

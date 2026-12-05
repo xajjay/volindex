@@ -540,6 +540,17 @@ window.SITE.volleyball = {
    "tv": "SECN+",
    "kind": "conf",
    "time": "1 PM"
+  },
+  {
+   "date": "2026-12-04",
+   "opp": "North Carolina",
+   "site": "H",
+   "loc": "Knoxville, Tenn.",
+   "tv": "ESPN+",
+   "kind": "nonconf",
+   "manual": true,
+   "event": "NCAA Tournament second round",
+   "time": null
   }
  ],
  "stats": {

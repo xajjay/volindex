@@ -57,7 +57,14 @@ def game_dates(sport):
         b = read_js_json(os.path.join(DATA, "football.js"), "window.SITE.football = ")
         return {g["date"] for g in (b or {}).get("schedule", [])}
     d = read_js_json(os.path.join(DATA, f"{sport}.js"), f"window.SITE.{sport} = ")
-    return {g["date"] for g in (d or {}).get("schedule", []) if g.get("date")}
+    out = {g["date"] for g in (d or {}).get("schedule", []) if g.get("date")}
+    a = read_js_json(os.path.join(DATA, f"{sport}-auto.js"), f"window.SITE_AUTO['{sport}'] = ")
+    return out | {g["date"] for g in (a or {}).get("schedule", []) if g.get("date")}
+
+def near_games(sport, date, days=14):
+    """True when the sport has a game within two weeks of this date (postseason games are often not on the schedule yet)."""
+    d0 = datetime.date.fromisoformat(date)
+    return any(abs((datetime.date.fromisoformat(x) - d0).days) <= days for x in game_dates(sport))
 
 def load_stamps():
     try:
@@ -163,12 +170,12 @@ def gameday_due(day, now):
     for sport in ESPN_PATH:
         gd = game_dates(sport)
         for date in dates:
-            if date not in gd: continue
+            if date not in gd and not near_games(sport, date): continue
             k = f"{sport}|{date}"; s = st.get(k, {})
             if s.get("done"): continue
             if not s.get("final"):
                 f = espn_final(sport, date)
-                if f is None and time_says_final(sport, date, now): f = True     # ESPN unreadable: go by the clock; the updater reads the school's schedule
+                if f is None and date in gd and time_says_final(sport, date, now): f = True     # ESPN unreadable: go by the clock; the updater reads the school's schedule
                 print(f"   {sport} {date}: {'final' if f else 'not final yet' if f is False else 'not on ESPN'}")
                 if not f: continue
                 s["final"] = now.isoformat(timespec="minutes")
