@@ -1,7 +1,7 @@
-/* Written by tools/update_data.py on 2026-12-03. Do not edit by hand; rerun the updater. */
+/* Written by tools/update_data.py on 2026-12-05. Do not edit by hand; rerun the updater. */
 window.SITE_AUTO = window.SITE_AUTO || {};
 window.SITE_AUTO.football = {
- "updated": "2026-12-03",
+ "updated": "2026-12-05",
  "team": {
   "record": "10-2",
   "sec": "7-2",

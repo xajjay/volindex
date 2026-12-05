@@ -7,7 +7,7 @@ window.SITE_HEALTH = {
   "mbb": 34,
   "soccer": 20,
   "softball": 49,
-  "volleyball": 31,
+  "volleyball": 32,
   "wbb": 33
  },
  "findings": [
@@ -109,60 +109,60 @@ window.SITE_HEALTH = {
  "ok": false,
  "sports": [
   {
-   "ageDays": 1,
+   "ageDays": -1,
    "games": 12,
    "key": "football",
    "poll": null,
    "pollDate": null,
-   "updated": "2026-12-03"
+   "updated": "2026-12-05"
   },
   {
-   "ageDays": 2,
+   "ageDays": -1,
    "games": 34,
    "key": "mbb",
    "poll": "AP Top 25",
    "pollDate": "2026-11-30",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
-   "ageDays": 0,
+   "ageDays": -1,
    "games": 33,
    "key": "wbb",
    "poll": "AP Top 25",
    "pollDate": "2026-11-30",
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
-   "ageDays": 3,
+   "ageDays": -1,
    "games": 57,
    "key": "baseball",
    "poll": null,
    "pollDate": null,
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
-   "ageDays": 2,
+   "ageDays": -1,
    "games": 49,
    "key": "softball",
    "poll": null,
    "pollDate": null,
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   },
   {
-   "ageDays": 3,
-   "games": 31,
+   "ageDays": -1,
+   "games": 32,
    "key": "volleyball",
    "poll": "AVCA Coaches Poll",
    "pollDate": "2026-11-29",
-   "updated": "2026-12-01"
+   "updated": "2026-12-05"
   },
   {
-   "ageDays": 2,
+   "ageDays": -1,
    "games": 20,
    "key": "soccer",
    "poll": "United Soccer Coaches",
    "pollDate": "2026-11-10",
-   "updated": "2026-12-02"
+   "updated": "2026-12-05"
   }
  ],
  "warnings": 3
