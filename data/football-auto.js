@@ -1,13 +1,12 @@
-/* Written by tools/update_data.py on 2026-12-05. Do not edit by hand; rerun the updater. */
+/* Written by tools/update_data.py on 2026-12-07. Do not edit by hand; rerun the updater. */
 window.SITE_AUTO = window.SITE_AUTO || {};
 window.SITE_AUTO.football = {
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "team": {
   "record": "10-2",
   "sec": "7-2",
-  "pollWeek": "Week 14",
-  "coaches": 6,
-  "ap": 6,
+  "pollWeek": "Week 15",
+  "ap": 7,
   "apTop25": [
    [
     1,
@@ -23,7 +22,7 @@ window.SITE_AUTO.football = {
    ],
    [
     4,
-    "Miami"
+    "Wake Forest"
    ],
    [
     5,
@@ -31,23 +30,23 @@ window.SITE_AUTO.football = {
    ],
    [
     6,
-    "Tennessee"
+    "Miami"
    ],
    [
     7,
-    "Wake Forest"
+    "Tennessee"
    ],
    [
     8,
-    "Texas Tech"
+    "Indiana"
    ],
    [
     9,
-    "BYU"
+    "Texas Tech"
    ],
    [
     10,
-    "Indiana"
+    "BYU"
    ],
    [
     11,
@@ -87,19 +86,19 @@ window.SITE_AUTO.football = {
    ],
    [
     20,
-    "Ohio State"
-   ],
-   [
-    21,
     "Oregon"
    ],
    [
+    21,
+    "Boise State"
+   ],
+   [
     22,
-    "Liberty"
+    "Ohio State"
    ],
    [
     23,
-    "Boise State"
+    "Auburn"
    ],
    [
     24,
@@ -107,11 +106,12 @@ window.SITE_AUTO.football = {
    ],
    [
     25,
-    "Auburn"
+    "New Mexico"
    ]
   ],
-  "cfp": 5,
-  "cfpWeek": "Week 14",
+  "coaches": 5,
+  "cfp": 6,
+  "cfpWeek": "Week 15",
   "cfpTop25": [
    [
     1,
@@ -123,23 +123,23 @@ window.SITE_AUTO.football = {
    ],
    [
     3,
-    "Texas"
-   ],
-   [
-    4,
     "Notre Dame"
    ],
    [
+    4,
+    "Wake Forest"
+   ],
+   [
     5,
-    "Tennessee"
+    "Texas"
    ],
    [
     6,
-    "Miami"
+    "Tennessee"
    ],
    [
     7,
-    "Wake Forest"
+    "Miami"
    ],
    [
     8,
@@ -147,15 +147,15 @@ window.SITE_AUTO.football = {
    ],
    [
     9,
-    "Texas Tech"
+    "Indiana"
    ],
    [
     10,
-    "Iowa"
+    "Texas Tech"
    ],
    [
     11,
-    "Indiana"
+    "Iowa"
    ],
    [
     12,
@@ -167,11 +167,11 @@ window.SITE_AUTO.football = {
    ],
    [
     14,
-    "UCLA"
+    "Oklahoma"
    ],
    [
     15,
-    "Oklahoma"
+    "UCLA"
    ],
    [
     16,
@@ -217,12 +217,12 @@ window.SITE_AUTO.football = {
   "ranks": {
    "ppg": [
     30.6,
-    41,
+    42,
     6
    ],
    "oppg": [
     14.0,
-    6,
+    4,
     2
    ],
    "ypg": [
@@ -232,12 +232,12 @@ window.SITE_AUTO.football = {
    ],
    "rushYpg": [
     214.5,
-    12,
+    11,
     1
    ],
    "passYpg": [
     165.4,
-    123,
+    124,
     16
    ],
    "oypg": [
@@ -247,12 +247,12 @@ window.SITE_AUTO.football = {
    ],
    "oRushYpg": [
     106.6,
-    18,
+    17,
     5
    ],
    "oPassYpg": [
     169.6,
-    10,
+    11,
     2
    ]
   }
@@ -1365,39 +1365,39 @@ window.SITE_AUTO.football = {
    "Xavier Gilliam": [
     {
      "stat": "Tackles for loss",
-     "rank": 29
+     "rank": 33
     },
     {
      "stat": "Sacks",
-     "rank": 36
+     "rank": 37
     }
    ],
    "Arion Carter": [
     {
      "stat": "Tackles for loss",
-     "rank": 55
+     "rank": 58
     }
    ],
    "Amare Campbell": [
     {
      "stat": "Tackles for loss",
-     "rank": 39
+     "rank": 43
     },
     {
      "stat": "Sacks",
-     "rank": 58
+     "rank": 60
     }
    ],
    "Mariyon Dye": [
     {
      "stat": "Sacks",
-     "rank": 58
+     "rank": 60
     }
    ],
    "Tyree Weathersby": [
     {
      "stat": "Sacks",
-     "rank": 36
+     "rank": 37
     }
    ],
    "Ty Redmond": [
@@ -1415,29 +1415,29 @@ window.SITE_AUTO.football = {
    "TJ Metcalf": [
     {
      "stat": "Interceptions",
-     "rank": 86
+     "rank": 90
     }
    ],
    "Kayin Lee": [
     {
      "stat": "Interceptions",
-     "rank": 86
+     "rank": 90
     }
    ],
    "Braylon Staley": [
     {
      "stat": "Receptions",
-     "rank": 92
+     "rank": 93
     }
    ],
    "DeSean Bishop": [
     {
      "stat": "Rushing yards",
-     "rank": 13
+     "rank": 14
     },
     {
      "stat": "Rushing TD",
-     "rank": 14
+     "rank": 17
     }
    ]
   }
@@ -1704,7 +1704,7 @@ window.SITE_AUTO.football = {
     "Points per game",
     "Total offense",
     30.6,
-    41,
+    42,
     6,
     false
    ],
@@ -1731,7 +1731,7 @@ window.SITE_AUTO.football = {
     "Passing yards per game",
     "Passing",
     165.4,
-    123,
+    124,
     16,
     false
    ],
@@ -1740,7 +1740,7 @@ window.SITE_AUTO.football = {
     "Completion %",
     "Passing",
     64.0,
-    50,
+    49,
     10,
     false
    ],
@@ -1758,7 +1758,7 @@ window.SITE_AUTO.football = {
     "Passing TDs",
     "Passing",
     14.0,
-    98,
+    100,
     12,
     false
    ],
@@ -1767,7 +1767,7 @@ window.SITE_AUTO.football = {
     "Interceptions thrown",
     "Passing",
     6.0,
-    29,
+    28,
     3,
     true
    ],
@@ -1776,7 +1776,7 @@ window.SITE_AUTO.football = {
     "Sacks allowed",
     "Passing",
     25.0,
-    81,
+    78,
     7,
     true
    ],
@@ -1785,7 +1785,7 @@ window.SITE_AUTO.football = {
     "Rushing yards per game",
     "Rushing",
     214.5,
-    12,
+    11,
     1,
     false
    ],
@@ -1794,7 +1794,7 @@ window.SITE_AUTO.football = {
     "Yards per carry",
     "Rushing",
     4.76,
-    43,
+    42,
     3,
     false
    ],
@@ -1803,7 +1803,7 @@ window.SITE_AUTO.football = {
     "Rushing TDs",
     "Rushing",
     26.0,
-    27,
+    28,
     3,
     false
    ],
@@ -1848,7 +1848,7 @@ window.SITE_AUTO.football = {
     "4th down conversion %",
     "Downs",
     68.2,
-    16,
+    18,
     3,
     false
    ],
@@ -1875,7 +1875,7 @@ window.SITE_AUTO.football = {
     "Turnovers lost",
     "Downs",
     15.0,
-    65,
+    62,
     4,
     true
    ],
@@ -1884,7 +1884,7 @@ window.SITE_AUTO.football = {
     "Points allowed per game",
     "Points allowed",
     14.0,
-    6,
+    4,
     2,
     true
    ],
@@ -1902,7 +1902,7 @@ window.SITE_AUTO.football = {
     "Yards per play allowed",
     "Yards allowed",
     4.53,
-    9,
+    10,
     4,
     true
    ],
@@ -1911,7 +1911,7 @@ window.SITE_AUTO.football = {
     "Opponent 3rd down %",
     "Yards allowed",
     30.6,
-    5,
+    8,
     2,
     true
    ],
@@ -1920,7 +1920,7 @@ window.SITE_AUTO.football = {
     "Passing yards allowed per game",
     "Pass defense",
     169.6,
-    10,
+    11,
     2,
     true
    ],
@@ -1956,7 +1956,7 @@ window.SITE_AUTO.football = {
     "Rushing yards allowed per game",
     "Run defense",
     106.6,
-    18,
+    17,
     5,
     true
    ],
@@ -2019,8 +2019,8 @@ window.SITE_AUTO.football = {
     "Return TDs",
     "Returning",
     1.0,
-    22,
-    5,
+    23,
+    6,
     false
    ]
   ],
