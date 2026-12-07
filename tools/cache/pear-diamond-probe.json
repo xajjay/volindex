@@ -102,7 +102,7 @@
     "neutral": false
    }
   ],
-  "rows": 6179
+  "rows": 6217
  },
  "softball_ratings": {
   "columns": [
@@ -207,6 +207,6 @@
     "neutral": true
    }
   ],
-  "rows": 4828
+  "rows": 4870
  }
 }
