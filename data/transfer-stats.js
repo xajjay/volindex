@@ -573,7 +573,7 @@ window.SITE_AUTO.transfers = {
   },
   "Landon Mack": {
    "dom": "scarletknights.com",
-   "len": 1934211,
+   "len": 1934212,
    "tables": [
     [
      "#",
