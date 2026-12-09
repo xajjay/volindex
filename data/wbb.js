@@ -33,9 +33,10 @@ window.SITE.wbb = {
   ]
  ],
  "quick": [
-  "A near-total rebuild in Kim Caldwell's third year: <b>13 transfers</b> (class ranked 9th nationally) and only one returner, <b>Nya Robertson</b>.",
-  "Preseason: unranked but receiving votes; the SEC media picked Tennessee 8th, with seven SEC teams in the AP top 25.",
-  "Headliners: <b>Kaylene Smikle</b> (17.2 career ppg, All-Big Ten) and <b>Rylie Theuerkauf</b> (40.6% from three at Georgia)."
+  "<b>10-2</b>, unranked: losses at UCLA (90-80, Nov. 22) and to Virginia Tech (75-74, Dec. 3); wins include Houston (103-82), Georgia State (111-54) and North Carolina Central (131-41).",
+  "<b>Kaylene Smikle</b> leads at 21.8 points and 5.7 rebounds a game; <b>Fatmata Janneh</b> averages 8.5 rebounds, <b>Jada Eads</b> 3.8 assists and <b>Kennedy Fauntleroy</b> 3.6.",
+  "A near-total rebuild in Kim Caldwell's third year: <b>13 transfers</b> (class ranked 9th nationally) and one returner, <b>Nya Robertson</b>.",
+  "Next: <b>No. 6 UConn</b> Dec. 12 (2:30 PM ET, FOX), then Alabama A&M Dec. 15."
  ],
  "staff": [
   [

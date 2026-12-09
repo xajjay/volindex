@@ -29,11 +29,10 @@ window.SITE.volleyball = {
   ]
  ],
  "quick": [
-  "The Lady Vols are <b>16-3</b> (7-2 SEC), up to <b>No. 6</b> in the AVCA poll (from No. 9), their highest ranking since 2005, and on a <b>seven-match winning streak</b>.",
-  "Back-to-back ranked wins at home: <b>No. 4 Kentucky</b> in five sets (Oct. 21) and <b>No. 22 Vanderbilt</b> in four (Oct. 25), the program's first wins over consecutive ranked opponents since 2021.",
-  "Middle blocker <b>Chelsea Sutton</b> was named <b>SEC Co-Offensive Player of the Week</b> (Oct. 26): 21 kills on .419 hitting and 7 blocks, including 14 kills at .538 with no errors against Kentucky.",
-  "SMU transfer <b>Kennedi Rogers</b> leads with 4.19 kills per set (18 kills vs. Vanderbilt); three-time All-American setter <b>Caroline Kerr</b> moved into seventh in program history in double-doubles. The team hits <b>.292</b>.",
-  "Losses: No. 2 Pitt, No. 7 Texas (in five) and No. 7 Florida. Next: at <b>No. 19 Texas A&M Oct. 30</b>, then at Missouri Nov. 1 (ESPN2)."
+  "<b>24-6 (11-4 SEC)</b> and No. 11 in the AVCA poll, into the <b>NCAA Sweet 16</b>: swept Winthrop 3-0 (Dec. 3), then beat <b>No. 5 North Carolina 3-1</b> in the second round (Dec. 4).",
+  "Next: the regional semifinal at <b>No. 1 Louisville</b> (28-4) on Thursday, Dec. 10 at 3:30 PM ET.",
+  "<b>Kennedi Rogers</b> leads the team with 450 kills (4.5 per set); <b>Jalyn Stout</b> has 314 kills and <b>Maggie Dostic</b> 195.",
+  "Season highlights: back-to-back ranked home wins over No. 4 Kentucky and No. 22 Vanderbilt in October, and a five-set win over No. 15 Texas in Savannah (Nov. 22)."
  ],
  "staff": [
   [

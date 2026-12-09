@@ -32,10 +32,10 @@ window.SITE.mbb = {
   ]
  ],
  "quick": [
-  "Ranked <b>No. 9</b> in the AP poll (Nov. 23) after a <b>61-46</b> win over No. 2 Michigan State, when the Spartans made just 9 of 50 shots.",
-  "At the Players Era Championship in Las Vegas: wins over <b>Maryland (72-64)</b> and <b>Iowa State (75-64)</b>, then No. 25 Louisville tonight (9 PM ET, ESPN).",
-  "<b>Terrence Hill Jr.</b> leads in scoring (14.4 ppg), <b>Dai Dai Ames</b> adds 12.6 off the bench and <b>DeWayne Brown II</b> averages 9.1 rebounds.",
-  "A near-total reload: seven double-digit scorers added from the portal, led by Wake Forest's <b>Juke Harris</b>. <b>Jalen Washington</b> has been cleared to play and joins the rotation at center."
+  "<b>8-2 and No. 17 in the AP poll</b> (Dec. 7). Wins include <b>No. 2 Michigan State 61-46</b>, Maryland, Iowa State and Florida State (87-75); losses came at the hands of No. 25 Louisville (84-64, Nov. 27) and <b>NC State 79-78</b> (Dec. 6, after leading by 13).",
+  "<b>Jalen Washington</b> debuted Dec. 1 after an Indiana court cleared him (11 points, 8 rebounds vs. Florida State); <b>Miles Rubin</b> blocked 7 shots against NC State.",
+  "<b>Terrence Hill Jr.</b> leads in scoring (14.0 ppg, 4.5 apg), <b>Dai Dai Ames</b> adds 11.2 off the bench and <b>DeWayne Brown II</b> averages 10.1 points and 10.2 rebounds.",
+  "Next: <b>Purdue</b> Dec. 11 (8 PM ET, FOX), then Morehead State Dec. 16."
  ],
  "staff": [
   [

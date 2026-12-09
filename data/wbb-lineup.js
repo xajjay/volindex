@@ -10,7 +10,7 @@ window.LINEUP.wbb = {
   "label": "2026-27 depth chart",
   "updated": "2026-12-01",
   "rev": 6,
-  "basedOn": "The Vol Index depth chart (unofficial), now that the season is under way; backups follow real minutes through 9 games. Smikle (21.6 mpg, 20.7 ppg) has started all 9; Eads (20.3 mpg) and Theuerkauf (19.0) lead the bench, and Moore (15.8 mpg, 6 starts) is the first big off the bench",
+  "basedOn": "The Vol Index depth chart (unofficial), now that the season is under way; backups follow real minutes through 12 games. Smikle (20.8 mpg, 21.8 ppg) has started all 12; Eads (20.7 mpg) and Theuerkauf (18.3) lead the bench, and Moore (16.5 mpg, 7 starts) is the first big off the bench",
   "chart": {
     "Starting five": [
       ["PG", ["Kennedy Fauntleroy","Jada Eads","Shaelyn Steele"]],

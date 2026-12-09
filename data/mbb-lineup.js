@@ -10,7 +10,7 @@ window.LINEUP.mbb = {
   "label": "2026-27 depth chart",
   "updated": "2026-12-01",
   "rev": 10,
-  "basedOn": "The Vol Index depth chart (unofficial), now that the season is under way. Jalen Washington is cleared to play. Brown has started all 8 games; Hill, Harris and Rubin have 7 starts each and Lundblade 6. Ames (22.2 mpg, 12.1 ppg) and Haralson (20.3 mpg) lead the bench",
+  "basedOn": "The Vol Index depth chart (unofficial), now that the season is under way. Jalen Washington is cleared to play. Brown has started all 10 games; Hill, Harris and Rubin have 9 starts each and Lundblade 6. Ames (21.6 mpg, 11.2 ppg) and Haralson (22.0 mpg, 10.5 ppg) lead the bench; Washington has played 2 games (16 mpg)",
   "chart": {
     "Starting five": [
       ["PG", ["Terrence Hill Jr.","Troy Henderson"]],

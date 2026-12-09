@@ -4,7 +4,8 @@ window.SITE.football = {
  "sport": "football",
  "season": 2026,
  "updated": "2026-11-11",
- "injuries": {"asOf": "2026-11-16", "source": "https://www.rockytopinsider.com/2026/11/11/eight-tennessee-football-players-are-now-ruled-out-with-season-ending-injuries/", "source2": "https://www.espn.com/college-football/story/_/id/50496356/tennessee-leading-receiver-mike-matthews-season", "source3": "https://www.knoxtntoday.com/vols-down-aggies-in-slobber-knocker/", "rows": [
+ "injuries": {"asOf": "2026-12-09", "source": "https://www.rockytopinsider.com/2026/11/11/eight-tennessee-football-players-are-now-ruled-out-with-season-ending-injuries/", "source2": "https://www.espn.com/college-football/story/_/id/50496356/tennessee-leading-receiver-mike-matthews-season", "source3": "https://www.knoxtntoday.com/vols-down-aggies-in-slobber-knocker/", "rows": [
+  {"name": "Faizon Brandon", "pos": "QB", "cls": "Fr.", "when": "Nov. 28 at Vanderbilt", "status": "Out for season", "note": "Left knee injury in the first quarter, taken to a hospital by ambulance; season-ending surgery. George MacIntyre is the lone quarterback for the playoff. Brandon is the 12th Vol lost to a season-ending injury."},
   {"name": "Mike Matthews", "pos": "WR", "cls": "Jr.", "when": "Week 11 at Texas A&M", "status": "Out for season", "note": "Right knee injury in the second quarter; Heupel confirmed it Monday. Team leader with 39 catches, 608 yards and 4 TD."}, {"name": "Daune Morris", "pos": "RB", "cls": "So.", "when": "Nov. 13 (off the field)", "status": "Out for season", "note": "Broken leg in a car accident early Friday morning before the Texas A&M game."}, {"name": "Nic Moore", "pos": "OL", "cls": "So.", "when": "Week 11 at Texas A&M", "status": "Out (illness)", "note": "Starting guard; sidelined by illness vs. Texas A&M. Not a season-ending injury; his return timeline isn't announced."},
   {"name": "Tyree Weathersby", "pos": "DE", "cls": "Sr.", "when": "Week 10 vs. Kentucky", "note": "Knee injury; the team's sack leader."}, {"name": "Wendell Moe Jr.", "pos": "OL", "cls": "5th year", "when": "Week 4 vs. Texas", "note": "Starting left guard and preseason All-American."}, {"name": "Ethan Davis", "pos": "TE", "cls": "Sr.", "when": "Week 2 at Georgia Tech", "note": "Reported ACL injury. He has announced he'll return in 2027."}, {"name": "Edrees Farooq", "pos": "S", "cls": "Jr.", "when": "Preseason", "note": "Projected starting safety."}, {"name": "Joakim Dodson", "pos": "WR", "cls": "So.", "when": "Week 1 vs. Furman", "note": "Kick returner and backup slot receiver."}, {"name": "Dylan Lewis", "pos": "S", "cls": "So.", "when": "Week 3 vs. Kennesaw State", "note": "Backup safety."}, {"name": "Jadias Richard", "pos": "CB", "cls": "Sr.", "when": "Preseason", "note": "Backup cornerback; Miami transfer."}, {"name": "Jaedon Harmon", "pos": "LB", "cls": "So.", "when": "Preseason", "note": "Reserve linebacker."}]},
  "team": {
@@ -956,7 +957,7 @@ window.SITE.football = {
    "home": "Montgomery Village, Md.",
    "hs": "Quince Orchard",
    "prev": "Penn State",
-   "honors": ["Midseason First-Team All-American (AP, The Athletic, CBS Sports, On3, Sporting News, Sports Illustrated)", "Bednarik Award semifinalist (one of 18; Nov. 10)", "Lombardi Award semifinalist (one of 12; Nov. 4)"],
+   "honors": ["All-SEC First Team at defensive line (Coaches, USA Today), Dec. 8; 7 sacks", "Midseason First-Team All-American (AP, The Athletic, CBS Sports, On3, Sporting News, Sports Illustrated)", "Bednarik Award semifinalist (one of 18; Nov. 10)", "Lombardi Award semifinalist (one of 12; Nov. 4)"],
    "stats": {
     "def": {
      "gp": 6,
@@ -1520,7 +1521,7 @@ window.SITE.football = {
    "home": "Smyrna, Tenn.",
    "hs": "Smyrna",
    "prev": null,
-   "honors": ["SEC Co-Defensive Player of the Week: LSU (Nov. 23)", "SEC Defensive Player of the Week: Kentucky (13 tkl, 2 sacks, 4 TFL)", "Walter Camp National Defensive Player of the Week, Bednarik and Nagurski Defensive Player of the Week: Kentucky", "Walter Camp Player of the Year semifinalist (Nov. 11)", "Butkus Award semifinalist (Nov. 1)", "Jason Witten Collegiate Man of the Year semifinalist (one of 20; Oct. 21)", "William V. Campbell Trophy finalist (NFF) and member of the NFF National Scholar-Athlete Class", "Butkus Award preseason watch list", "Lott IMPACT Trophy watch list", "No. 6 on Bruce Feldman's Freaks List (The Athletic)", "Preseason Coaches All-SEC 3rd team"],
+   "honors": ["All-SEC First Team at linebacker (Coaches, USA Today), Dec. 8; 76 tackles, 87.7 PFF defensive grade (best in the SEC)", "Butkus Award semifinalist; William V. Campbell Trophy finalist", "SEC Co-Defensive Player of the Week: LSU (Nov. 23)", "SEC Defensive Player of the Week: Kentucky (13 tkl, 2 sacks, 4 TFL)", "Walter Camp National Defensive Player of the Week, Bednarik and Nagurski Defensive Player of the Week: Kentucky", "Walter Camp Player of the Year semifinalist (Nov. 11)", "Butkus Award semifinalist (Nov. 1)", "Jason Witten Collegiate Man of the Year semifinalist (one of 20; Oct. 21)", "William V. Campbell Trophy finalist (NFF) and member of the NFF National Scholar-Athlete Class", "Butkus Award preseason watch list", "Lott IMPACT Trophy watch list", "No. 6 on Bruce Feldman's Freaks List (The Athletic)", "Preseason Coaches All-SEC 3rd team"],
    "stats": {
     "def": {
      "gp": 5,
@@ -1826,7 +1827,7 @@ window.SITE.football = {
    "home": "Jessup, Md.",
    "hs": "Gilman School",
    "prev": "Penn State",
-   "honors": [
+   "honors": ["All-SEC (USA Today Sports Network) at defensive back; tied for the SEC lead with 5 interceptions", 
     "Walter Camp National Defensive Player of the Week — Auburn (9 tkl, 2 sacks, 32-yd INT return)",
     "SEC Co-Defensive Player of the Week — Auburn"
    ],
@@ -2517,7 +2518,7 @@ window.SITE.football = {
    "home": "Knoxville, Tenn.",
    "hs": "Karns",
    "prev": null,
-   "honors": ["Midseason First-Team All-American (The Athletic, CBS Sports, On3, Sporting News)", "Walter Camp Player of the Year semifinalist (Nov. 11)", "Maxwell Award semifinalist (one of 18; Nov. 10)", "Burlsworth Trophy semifinalist, second straight year (one of 10; finalists Nov. 17)", "Maxwell Award, Walter Camp and Burlsworth preseason watch lists", "SEC Co-Offensive Player of the Week: Auburn", "Preseason Coaches All-SEC 3rd team"],
+   "honors": ["All-SEC First Team at running back (Coaches, USA Today) and Third Team all-purpose (Coaches), Dec. 8; led the SEC in rushing (1,215 yards, 13 TD)", "Midseason First-Team All-American (The Athletic, CBS Sports, On3, Sporting News)", "Walter Camp Player of the Year semifinalist (Nov. 11)", "Maxwell Award semifinalist (one of 18; Nov. 10)", "Burlsworth Trophy semifinalist, second straight year (one of 10; finalists Nov. 17)", "Maxwell Award, Walter Camp and Burlsworth preseason watch lists", "SEC Co-Offensive Player of the Week: Auburn", "Preseason Coaches All-SEC 3rd team"],
    "stats": {
     "rush": [
      107,
@@ -3361,7 +3362,7 @@ window.SITE.football = {
    "home": "Lexington, Ky.",
    "hs": "Frederick Douglass",
    "prev": "Louisville",
-   "honors": ["Lou Groza Award preseason watch list", "SEC Special Teams Player of the Week: Alabama"],
+   "honors": ["All-SEC First Team at kicker (Coaches, Dec. 8): first Vol kicker on a first team from any outlet since 2006", "Lou Groza Award preseason watch list", "SEC Special Teams Player of the Week: Alabama"],
    "stats": {
     "kick": [
      6,
@@ -4220,7 +4221,7 @@ window.SITE.football = {
    "home": "Memphis, Tenn.",
    "hs": "Evangelical Christian",
    "prev": null,
-   "honors": ["Mannelly Award preseason watch list (long snapper)"],
+   "honors": ["All-SEC First Team at long snapper (Coaches, Dec. 8)", "Mannelly Award preseason watch list (long snapper)"],
    "stats": {},
    "rating": null,
    "elig": "RS SR",
@@ -4744,7 +4745,7 @@ window.SITE.football = {
    "home": "Charlotte, N.C.",
    "hs": "Providence Day School",
    "prev": null,
-   "honors": [
+   "honors": ["All-SEC First Team at offensive tackle (Coaches, Dec. 8)", 
     "Preseason Coaches All-SEC 3rd team"
    ],
    "stats": {},
@@ -5922,7 +5923,8 @@ window.SITE.football = {
     "win": 84.9
    },
    "time": "6–8 PM ET window"
-  }
+  },
+  {"date":"2026-12-19","opp":"Iowa","site":"H","loc":"Neyland Stadium · Knoxville, Tenn.","sec":false,"tv":"ABC/ESPN","time":"12 PM ET","manual":true,"event":"CFP first round (No. 6 seed hosts No. 11 Iowa)"}
  ],
  "schedule2027": [
   {
