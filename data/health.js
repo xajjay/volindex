@@ -64,16 +64,16 @@ window.SITE_HEALTH = {
   },
   {
    "active": true,
-   "ageDays": 8,
-   "edited": "2026-12-01",
+   "ageDays": 0,
+   "edited": "2026-12-09",
    "file": "data/mbb-lineup.js",
    "label": "Men's basketball lineup",
    "maxDays": 21
   },
   {
    "active": true,
-   "ageDays": 8,
-   "edited": "2026-12-01",
+   "ageDays": 0,
+   "edited": "2026-12-09",
    "file": "data/wbb-lineup.js",
    "label": "Women's basketball lineup",
    "maxDays": 21
@@ -130,12 +130,12 @@ window.SITE_HEALTH = {
    "updated": "2026-12-09"
   },
   {
-   "ageDays": 0,
+   "ageDays": -1,
    "games": 33,
    "key": "wbb",
    "poll": "AP Top 25",
    "pollDate": "2026-12-07",
-   "updated": "2026-12-09"
+   "updated": "2026-12-10"
   },
   {
    "ageDays": 0,
@@ -146,12 +146,12 @@ window.SITE_HEALTH = {
    "updated": "2026-12-09"
   },
   {
-   "ageDays": 0,
+   "ageDays": -1,
    "games": 49,
    "key": "softball",
    "poll": null,
    "pollDate": null,
-   "updated": "2026-12-09"
+   "updated": "2026-12-10"
   },
   {
    "ageDays": 0,
@@ -162,12 +162,12 @@ window.SITE_HEALTH = {
    "updated": "2026-12-09"
   },
   {
-   "ageDays": 0,
+   "ageDays": -1,
    "games": 20,
    "key": "soccer",
    "poll": "United Soccer Coaches",
    "pollDate": "2026-11-10",
-   "updated": "2026-12-09"
+   "updated": "2026-12-10"
   }
  ],
  "warnings": 4
