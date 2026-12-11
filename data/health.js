@@ -1,6 +1,6 @@
 /* Written by tools/health_check.py. Do not edit by hand. */
 window.SITE_HEALTH = {
- "checked": "2026-12-09",
+ "checked": "2026-12-10",
  "counts": {
   "baseball": 57,
   "football": 12,
@@ -19,28 +19,28 @@ window.SITE_HEALTH = {
   {
    "area": "volleyball",
    "level": "warn",
-   "msg": "AVCA Coaches Poll on the site is dated 2026-11-29 (10 days old). A newer poll should be out."
+   "msg": "AVCA Coaches Poll on the site is dated 2026-11-29 (11 days old). A newer poll should be out."
   },
   {
    "area": "manual",
    "level": "warn",
-   "msg": "KenPom / Torvik / EvanMiya ratings last edited 21 days ago (check every 14). Refresh the basketball ratings."
+   "msg": "KenPom / Torvik / EvanMiya ratings last edited 22 days ago (check every 14). Refresh the basketball ratings."
   },
   {
    "area": "manual",
    "level": "warn",
-   "msg": "Football depth chart last edited 20 days ago (check every 14). Re-check the depth chart after the latest game/injury news."
+   "msg": "Football depth chart last edited 21 days ago (check every 14). Re-check the depth chart after the latest game/injury news."
   },
   {
    "area": "manual",
    "level": "warn",
-   "msg": "Volleyball lineup last edited 58 days ago (check every 21). Re-check the projected lineup."
+   "msg": "Volleyball lineup last edited 59 days ago (check every 21). Re-check the projected lineup."
   }
  ],
  "manual": [
   {
    "active": true,
-   "ageDays": 21,
+   "ageDays": 22,
    "edited": "2026-11-18",
    "file": "data/recruiting.js",
    "label": "On3 / recruiting rankings",
@@ -48,7 +48,7 @@ window.SITE_HEALTH = {
   },
   {
    "active": true,
-   "ageDays": 21,
+   "ageDays": 22,
    "edited": "2026-11-18",
    "file": "data/bb-ratings-manual.js",
    "label": "KenPom / Torvik / EvanMiya ratings",
@@ -56,7 +56,7 @@ window.SITE_HEALTH = {
   },
   {
    "active": true,
-   "ageDays": 20,
+   "ageDays": 21,
    "edited": "2026-11-19",
    "file": "data/football-depth.js",
    "label": "Football depth chart",
@@ -64,7 +64,7 @@ window.SITE_HEALTH = {
   },
   {
    "active": true,
-   "ageDays": 0,
+   "ageDays": 1,
    "edited": "2026-12-09",
    "file": "data/mbb-lineup.js",
    "label": "Men's basketball lineup",
@@ -72,7 +72,7 @@ window.SITE_HEALTH = {
   },
   {
    "active": true,
-   "ageDays": 0,
+   "ageDays": 1,
    "edited": "2026-12-09",
    "file": "data/wbb-lineup.js",
    "label": "Women's basketball lineup",
@@ -80,7 +80,7 @@ window.SITE_HEALTH = {
   },
   {
    "active": true,
-   "ageDays": 58,
+   "ageDays": 59,
    "edited": "2026-10-12",
    "file": "data/volleyball-lineup.js",
    "label": "Volleyball lineup",
@@ -88,7 +88,7 @@ window.SITE_HEALTH = {
   },
   {
    "active": false,
-   "ageDays": 58,
+   "ageDays": 59,
    "edited": "2026-10-12",
    "file": "data/soccer-lineup.js",
    "label": "Soccer lineup",
@@ -96,7 +96,7 @@ window.SITE_HEALTH = {
   },
   {
    "active": false,
-   "ageDays": 54,
+   "ageDays": 55,
    "edited": "2026-10-16",
    "file": "data/baseball-lineup.js",
    "label": "Baseball lineup",
@@ -104,7 +104,7 @@ window.SITE_HEALTH = {
   },
   {
    "active": false,
-   "ageDays": 58,
+   "ageDays": 59,
    "edited": "2026-10-12",
    "file": "data/softball-lineup.js",
    "label": "Softball lineup",
@@ -114,15 +114,15 @@ window.SITE_HEALTH = {
  "ok": false,
  "sports": [
   {
-   "ageDays": 0,
+   "ageDays": -1,
    "games": 12,
    "key": "football",
    "poll": null,
    "pollDate": null,
-   "updated": "2026-12-09"
+   "updated": "2026-12-11"
   },
   {
-   "ageDays": 0,
+   "ageDays": 1,
    "games": 34,
    "key": "mbb",
    "poll": "AP Top 25",
@@ -130,7 +130,7 @@ window.SITE_HEALTH = {
    "updated": "2026-12-09"
   },
   {
-   "ageDays": -1,
+   "ageDays": 0,
    "games": 33,
    "key": "wbb",
    "poll": "AP Top 25",
@@ -138,7 +138,7 @@ window.SITE_HEALTH = {
    "updated": "2026-12-10"
   },
   {
-   "ageDays": 0,
+   "ageDays": 1,
    "games": 57,
    "key": "baseball",
    "poll": "D1Baseball.com Top 25",
@@ -146,7 +146,7 @@ window.SITE_HEALTH = {
    "updated": "2026-12-09"
   },
   {
-   "ageDays": -1,
+   "ageDays": 0,
    "games": 49,
    "key": "softball",
    "poll": null,
@@ -154,15 +154,15 @@ window.SITE_HEALTH = {
    "updated": "2026-12-10"
   },
   {
-   "ageDays": 0,
+   "ageDays": -1,
    "games": 33,
    "key": "volleyball",
    "poll": "AVCA Coaches Poll",
    "pollDate": "2026-11-29",
-   "updated": "2026-12-09"
+   "updated": "2026-12-11"
   },
   {
-   "ageDays": -1,
+   "ageDays": 0,
    "games": 20,
    "key": "soccer",
    "poll": "United Soccer Coaches",

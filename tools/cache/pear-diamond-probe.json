@@ -57,6 +57,21 @@
   ],
   "head": [
    {
+    "game_id": "B1-2027-06676",
+    "date": "2027-02-19",
+    "time": "6:30 PM CT",
+    "home_team": "A&M-Corpus Christi",
+    "away_team": "Mississippi Val.",
+    "home_score": null,
+    "away_score": null,
+    "home_win_prob": 0.8997,
+    "spread": 6.86,
+    "line": "A&M-Corpus Christi -6.86",
+    "gqi": 2.2,
+    "conference_game": false,
+    "neutral": false
+   },
+   {
     "game_id": "B1-2027-05275",
     "date": "2027-02-19",
     "time": "3:00 PM CT",
@@ -85,24 +100,9 @@
     "gqi": 7.3,
     "conference_game": false,
     "neutral": true
-   },
-   {
-    "game_id": "B1-2027-05450",
-    "date": "2027-02-19",
-    "time": "4:00 PM CT",
-    "home_team": "Alabama",
-    "away_team": "Utah Valley",
-    "home_score": null,
-    "away_score": null,
-    "home_win_prob": 0.9003,
-    "spread": 6.88,
-    "line": "Alabama -6.88",
-    "gqi": 5.2,
-    "conference_game": false,
-    "neutral": false
    }
   ],
-  "rows": 6366
+  "rows": 6780
  },
  "softball_ratings": {
   "columns": [
@@ -192,21 +192,21 @@
     "neutral": false
    },
    {
-    "game_id": "S1-2027-00002",
+    "game_id": "S1-2027-05598",
     "date": "2027-02-11",
-    "time": "5:00 PM CT",
-    "home_team": "Auburn",
-    "away_team": "Nebraska",
+    "time": "7:30 PM CT",
+    "home_team": "Arizona St.",
+    "away_team": "UCLA",
     "home_score": null,
     "away_score": null,
-    "home_win_prob": 0.2368,
-    "spread": -3.05,
-    "line": "Nebraska -3.05",
-    "gqi": 8.5,
+    "home_win_prob": 0.3591,
+    "spread": -1.51,
+    "line": "UCLA -1.51",
+    "gqi": 9.1,
     "conference_game": false,
-    "neutral": true
+    "neutral": false
    }
   ],
-  "rows": 5243
+  "rows": 5687
  }
 }
