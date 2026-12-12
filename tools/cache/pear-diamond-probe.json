@@ -11,7 +11,7 @@
   "head": [
    {
     "team": "Auburn",
-    "rating": 6.71,
+    "rating": 6.7,
     "pcr": 1,
     "pcr_score": null,
     "conference": "SEC",
@@ -79,9 +79,9 @@
     "away_team": "Northern Colo.",
     "home_score": null,
     "away_score": null,
-    "home_win_prob": 0.7275,
-    "spread": 3.07,
-    "line": "Abilene Christian -3.07",
+    "home_win_prob": 0.7281,
+    "spread": 3.08,
+    "line": "Abilene Christian -3.08",
     "gqi": 3.9,
     "conference_game": false,
     "neutral": false
@@ -97,12 +97,12 @@
     "home_win_prob": 0.3801,
     "spread": -1.53,
     "line": "Iowa -1.53",
-    "gqi": 7.3,
+    "gqi": 7.2,
     "conference_game": false,
     "neutral": true
    }
   ],
-  "rows": 6780
+  "rows": 6978
  },
  "softball_ratings": {
   "columns": [
@@ -207,6 +207,6 @@
     "neutral": false
    }
   ],
-  "rows": 5687
+  "rows": 5993
  }
 }
