@@ -11,7 +11,7 @@
   "head": [
    {
     "team": "Auburn",
-    "rating": 6.7,
+    "rating": 6.71,
     "pcr": 1,
     "pcr_score": null,
     "conference": "SEC",
@@ -19,7 +19,7 @@
    },
    {
     "team": "Texas",
-    "rating": 6.57,
+    "rating": 6.58,
     "pcr": 2,
     "pcr_score": null,
     "conference": "SEC",
@@ -102,7 +102,7 @@
     "neutral": true
    }
   ],
-  "rows": 6978
+  "rows": 7101
  },
  "softball_ratings": {
   "columns": [
@@ -207,6 +207,6 @@
     "neutral": false
    }
   ],
-  "rows": 5993
+  "rows": 6133
  }
 }
