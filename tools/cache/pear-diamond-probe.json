@@ -102,7 +102,7 @@
     "neutral": true
    }
   ],
-  "rows": 7101
+  "rows": 7217
  },
  "softball_ratings": {
   "columns": [
@@ -116,7 +116,7 @@
   "head": [
    {
     "team": "Oklahoma",
-    "rating": 10.7,
+    "rating": 11.6,
     "pcr": 1,
     "pcr_score": null,
     "conference": "SEC",
@@ -124,7 +124,7 @@
    },
    {
     "team": "Texas",
-    "rating": 10.47,
+    "rating": 10.5,
     "pcr": 2,
     "pcr_score": null,
     "conference": "SEC",
@@ -132,7 +132,7 @@
    },
    {
     "team": "Arkansas",
-    "rating": 10.18,
+    "rating": 10.17,
     "pcr": 3,
     "pcr_score": null,
     "conference": "SEC",
@@ -169,10 +169,10 @@
     "away_team": "Texas St.",
     "home_score": null,
     "away_score": null,
-    "home_win_prob": 0.8807,
-    "spread": 5.21,
-    "line": "Alabama -5.21",
-    "gqi": 7.9,
+    "home_win_prob": 0.8919,
+    "spread": 5.5,
+    "line": "Alabama -5.5",
+    "gqi": 7.8,
     "conference_game": false,
     "neutral": true
    },
@@ -184,10 +184,10 @@
     "away_team": "Weber St.",
     "home_score": null,
     "away_score": null,
-    "home_win_prob": 0.9704,
-    "spread": 9.09,
-    "line": "Arizona -9.09",
-    "gqi": 4.7,
+    "home_win_prob": 0.9712,
+    "spread": 9.17,
+    "line": "Arizona -9.17",
+    "gqi": 4.8,
     "conference_game": false,
     "neutral": false
    },
@@ -199,10 +199,10 @@
     "away_team": "UCLA",
     "home_score": null,
     "away_score": null,
-    "home_win_prob": 0.3591,
-    "spread": -1.51,
-    "line": "UCLA -1.51",
-    "gqi": 9.1,
+    "home_win_prob": 0.3433,
+    "spread": -1.69,
+    "line": "UCLA -1.69",
+    "gqi": 9.0,
     "conference_game": false,
     "neutral": false
    }
