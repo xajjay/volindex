@@ -527,26 +527,26 @@
   /* ---------- the selection show ---------- */
   function cfpShow(b) {
     const g = G(), P = g.post, me = g.user, ut = DY.userT(), tree = cfpTree(), n = P.size, r0 = tree[0], byes = n === 12 ? 4 : n === 24 ? 8 : 0;
-    const items = [];
-    items.push(`<div class="cf-item cf-open on"><span class="glabel">College Football Playoff · Selection Day ${g.season}</span><h2>The ${n}-team field is set</h2><p>${P.autos && P.autos.length ? `${P.autos.length} conference champions get automatic bids. ` : ''}The committee ranks the rest by résumé: record, strength of schedule and how teams look.${byes ? ` The top ${byes} seeds get a first-round bye.` : ''}</p></div>`);
-    items.push(`<div class="cf-item cf-h"><h3>${CFP_NAMES[n][0]}${byes ? ': on campus at the higher seed' : ''}</h3></div>`);
-    r0.forEach(m => { const mine = m.a.id === me || m.b.id === me; items.push(`<div class="cf-item cf-match ${mine ? 'mine' : ''}" data-mine="${mine ? 1 : 0}">${cfpTeam(m.a.id, m.a.seed)}<em>vs</em>${cfpTeam(m.b.id, m.b.seed)}${byes ? `<div class="cf-site">at ${esc(T(m.a.id).name)}</div>` : ''}</div>`); });
+    const cfpItems = [], g6Items = [];
+    cfpItems.push(`<div class="cf-item cf-open on"><span class="glabel">College Football Playoff · Selection Day ${g.season}</span><h2>The ${n}-team field is set</h2><p>${P.autos && P.autos.length ? `${P.autos.length} conference champions get automatic bids. ` : ''}The committee ranks the rest by résumé: record, strength of schedule and how teams look.${byes ? ` The top ${byes} seeds get a first-round bye.` : ''}</p></div>`);
+    cfpItems.push(`<div class="cf-item cf-h"><h3>${CFP_NAMES[n][0]}${byes ? ': on campus at the higher seed' : ''}</h3></div>`);
+    r0.forEach(m => { const mine = m.a.id === me || m.b.id === me; cfpItems.push(`<div class="cf-item cf-match ${mine ? 'mine' : ''}" data-mine="${mine ? 1 : 0}">${cfpTeam(m.a.id, m.a.seed)}<em>vs</em>${cfpTeam(m.b.id, m.b.seed)}${byes ? `<div class="cf-site">at ${esc(T(m.a.id).name)}</div>` : ''}</div>`); });
     if (byes) {
-      items.push(`<div class="cf-item cf-h"><h3>First-round byes</h3><p class="small">Counting down to the No. 1 seed.</p></div>`);
+      cfpItems.push(`<div class="cf-item cf-h"><h3>First-round byes</h3><p class="small">Counting down to the No. 1 seed.</p></div>`);
       for (let k = byes - 1; k >= 0; k--) { const id = P.seeds[k], mine = id === me, nx = tree[1].find(m => m.spec.some(x => x.s === k)); const vs = nx ? (() => { const o = nx.spec.find(x => x.w != null); const pm = r0[o.w]; return ` · awaits ${T(pm.a.id).abbr}/${T(pm.b.id).abbr}`; })() : '';
-        items.push(`<div class="cf-item cf-bye ${k === 0 ? 'one' : ''} ${mine ? 'mine' : ''}" data-mine="${mine ? 1 : 0}"><span class="cf-big">${k + 1}</span>${cfpTeam(id, '', vs)}</div>`); }
+        cfpItems.push(`<div class="cf-item cf-bye ${k === 0 ? 'one' : ''} ${mine ? 'mine' : ''}" data-mine="${mine ? 1 : 0}"><span class="cf-big">${k + 1}</span>${cfpTeam(id, '', vs)}</div>`); }
     }
     const bub = P.bubble || { lastIn: [], firstOut: [] };
-    items.push(`<div class="cf-item cf-bub"><div><b>Last in</b>${bub.lastIn.map(id => cfpTeam(id, P.seeds.indexOf(id) + 1)).join('')}</div><div><b>First out</b>${bub.firstOut.map(id => cfpTeam(id, '', P.rank && P.rank[id] ? ' · committee No. ' + P.rank[id] : '')).join('')}</div></div>`);
+    cfpItems.push(`<div class="cf-item cf-bub"><div><b>Last in</b>${bub.lastIn.map(id => cfpTeam(id, P.seeds.indexOf(id) + 1)).join('')}</div><div><b>First out</b>${bub.firstOut.map(id => cfpTeam(id, '', P.rank && P.rank[id] ? ' · committee No. ' + P.rank[id] : '')).join('')}</div></div>`);
     // the Group of 6 + independents playoff gets its own reveal for a G6 coach (or anyone in its field)
     const Q = P.g6, gs = Q ? Q.seeds.indexOf(me) : -1, g6coach = Q && (gs >= 0 || (!DY.P4.includes(ut.conf) && ut.abbr !== 'ND'));
-    if (Q && g6coach) {
+    if (Q) {
       const G6R = [[15, 16], [8, 23], [12, 19], [11, 20], [14, 17], [9, 22], [13, 18], [10, 21]];
-      items.push(`<div class="cf-item cf-open on"><span class="glabel">Group of 6 + independents playoff · Selection Day ${g.season}</span><h2>The 24-team G6 field is set</h2><p>${(Q.autos || []).length} conference champions get automatic bids; the rest of the field is the best of the remaining Group of 6 teams. Notre Dame plays in the CFP bracket only. The top 8 seeds get a first-round bye, and every round is played the same week as the CFP.</p></div>`);
-      items.push(`<div class="cf-item cf-h"><h3>G6 First Round: on campus at the higher seed</h3></div>`);
-      G6R.forEach(([a, c]) => { const mine = Q.seeds[a] === me || Q.seeds[c] === me; items.push(`<div class="cf-item cf-match ${mine ? 'mine' : ''}" data-mine="${mine ? 1 : 0}">${cfpTeam(Q.seeds[a], a + 1)}<em>vs</em>${cfpTeam(Q.seeds[c], c + 1)}<div class="cf-site">at ${esc(T(Q.seeds[a]).name)}</div></div>`); });
-      items.push(`<div class="cf-item cf-h"><h3>G6 first-round byes</h3><p class="small">Counting down to the No. 1 seed.</p></div>`);
-      for (let k = 7; k >= 0; k--) { const id = Q.seeds[k], mine = id === me; items.push(`<div class="cf-item cf-bye ${k === 0 ? 'one' : ''} ${mine ? 'mine' : ''}" data-mine="${mine ? 1 : 0}"><span class="cf-big">${k + 1}</span>${cfpTeam(id, '', (Q.autos || []).includes(id) ? ' · auto bid' : '')}</div>`); }
+      g6Items.push(`<div class="cf-item cf-open on"><span class="glabel">Group of 6 + independents playoff · Selection Day ${g.season}</span><h2>The 24-team G6 field is set</h2><p>${(Q.autos || []).length} conference champions get automatic bids; the rest of the field is the best of the remaining Group of 6 teams. Notre Dame plays in the CFP bracket only. The top 8 seeds get a first-round bye, and every round is played the same week as the CFP.</p></div>`);
+      g6Items.push(`<div class="cf-item cf-h"><h3>G6 First Round: on campus at the higher seed</h3></div>`);
+      G6R.forEach(([a, c]) => { const mine = Q.seeds[a] === me || Q.seeds[c] === me; g6Items.push(`<div class="cf-item cf-match ${mine ? 'mine' : ''}" data-mine="${mine ? 1 : 0}">${cfpTeam(Q.seeds[a], a + 1)}<em>vs</em>${cfpTeam(Q.seeds[c], c + 1)}<div class="cf-site">at ${esc(T(Q.seeds[a]).name)}</div></div>`); });
+      g6Items.push(`<div class="cf-item cf-h"><h3>G6 first-round byes</h3><p class="small">Counting down to the No. 1 seed.</p></div>`);
+      for (let k = 7; k >= 0; k--) { const id = Q.seeds[k], mine = id === me; g6Items.push(`<div class="cf-item cf-bye ${k === 0 ? 'one' : ''} ${mine ? 'mine' : ''}" data-mine="${mine ? 1 : 0}"><span class="cf-big">${k + 1}</span>${cfpTeam(id, '', (Q.autos || []).includes(id) ? ' · auto bid' : '')}</div>`); }
     }
     const sd = P.seeds.indexOf(me), bowl = P.bowls.find(x => x.h === me || x.a === me);
     let fate;
@@ -554,10 +554,14 @@
       fate = `<span class="cf-big">${gs + 1}</span><div><h3>${esc(ut.name)} is in the G6 playoff!</h3><p>${bye ? 'A first-round bye, then the G6 Second Round at home.' : `G6 First Round: ${gs < Q.seeds.indexOf(o) ? '' : 'at '}${esc(T(o).name)} (No. ${Q.seeds.indexOf(o) + 1})`}</p></div>`; }
     else if (sd >= 0) { const m = r0.find(z => z.a.id === me || z.b.id === me), opp = m ? (m.a.id === me ? m.b.id : m.a.id) : null; fate = `<span class="cf-big">${sd + 1}</span><div><h3>${esc(ut.name)} is in!</h3><p>${m ? `${CFP_NAMES[n][0]}: ${m.a.id === me ? '' : 'at '}${esc(T(opp).name)} (No. ${P.seeds.indexOf(opp) + 1})${m.a.id === me ? ', on your field' : ''}` : `A first-round bye, then the ${CFP_NAMES[n][1].toLowerCase()}`}</p></div>`; }
     else fate = `<div><h3>${esc(ut.name)} is out of the playoff</h3><p>${bowl ? `Headed to the ${esc(bowl.title)} vs ${esc(T(bowl.h === me ? bowl.a : bowl.h).name)}.` : 'No bowl this year.'}${P.rank && P.rank[me] ? ` The committee had you No. ${P.rank[me]}.` : ''}</p></div>`;
-    items.push(`<div class="cf-item cf-fate ${sd >= 0 || gs >= 0 ? 'in' : 'out'}">${fate}<button class="btn primary big" data-act="cfpdone">Open the bracket</button></div>`);
-    b.innerHTML = `<div class="cf-show" id="cfShow"><div class="cf-skip"><button class="btn" data-act="cfpdone">Skip to the bracket ›</button></div><div class="cf-stage">${items.join('')}</div>
+    // the reveal is for the playoff your team is in (a G6 team that is not in the CFP gets the G6 show); the other field is one click away afterwards
+    const userG6 = sd < 0 && gs >= 0, mineItems = userG6 ? g6Items : cfpItems, otherItems = Q ? (userG6 ? cfpItems : g6Items) : [];
+    const items = mineItems.slice();
+    items.push(`<div class="cf-item cf-fate ${sd >= 0 || gs >= 0 ? 'in' : 'out'}">${fate}<button class="btn primary big" data-act="cfpdone">Open the bracket</button>${otherItems.length ? `<button class="btn" id="cfOther">See the ${userG6 ? 'CFP' : 'Group of 6'} playoff field</button>` : ''}</div>`);
+    b.innerHTML = `<div class="cf-show" id="cfShow"><div class="cf-skip"><button class="btn" data-act="cfpdone">Skip to the bracket ›</button></div><div class="cf-stage">${items.join('')}<div class="cf-otherwrap" hidden>${otherItems.map(h => h.replace('class="cf-item ', 'class="cf-item on ')).join('')}</div></div>
       <div class="cf-ctrl"><button class="btn primary big" id="cfNext">Reveal next</button><button class="btn" id="cfAuto" aria-pressed="true">Auto</button><button class="btn" id="cfAll">Show everything</button><span class="cf-prog" id="cfProg"></span></div></div>`;
-    const root0 = b.querySelector('#cfShow'), its = [...root0.querySelectorAll('.cf-item')];
+    const root0 = b.querySelector('#cfShow'), its = [...root0.querySelectorAll('.cf-stage > .cf-item')];
+    const ob = root0.querySelector('#cfOther'); if (ob) ob.onclick = () => { const w = root0.querySelector('.cf-otherwrap'); w.hidden = !w.hidden; ob.textContent = w.hidden ? ob.textContent.replace('Hide', 'See') : ob.textContent.replace('See', 'Hide'); if (!w.hidden && w.scrollIntoView) w.scrollIntoView({ block: 'start', behavior: 'smooth' }); };
     let k = 1, auto = true, tmr = null;
     const prog = () => { const pe = root0.querySelector('#cfProg'); if (pe) pe.textContent = `${Math.min(k, its.length)} / ${its.length}`; };
     const reveal = () => {
