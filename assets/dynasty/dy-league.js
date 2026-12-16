@@ -702,7 +702,7 @@
     const all = g.teams.filter(t => !t.dorm).sort((a, b) => DY.cfpKey(b, true) - DY.cfpKey(a, true));
     const champs = all.filter(t => t.champ === g.season);
     const p4c = champs.filter(t => DY.P4.includes(t.conf));
-    let g6c = champs.filter(t => !DY.P4.includes(t.conf)).slice(0, 1);
+    let g6c = champs.filter(t => !DY.P4.includes(t.conf) && t.abbr !== 'ND').slice(0, 1);
     // optional G6 + independents 24-team playoff: the user's G6 champion may choose it over the CFP (the CPU always takes the CFP)
     const g6on = DY.g6On();
     if (g6on && g6c.length && g6c[0].id === g.user && g.settings.g6pref === 'g6') g6c = [];
@@ -737,12 +737,15 @@
   DY.g6On = () => { const g = G(), v = g.settings.g6po; return v === 'always' || (v === 'on' && g.season >= 2027); };
   // the G6 + independents 24-team playoff, played out alongside the CFP (seeds 1-8 get byes; the same bracket as the 24-team CFP)
   DY.runG6 = (field, all) => {
-    const g = G(), S = all.filter(t => !DY.P4.includes(t.conf) && !field.includes(t)).slice(0, 24).map(t => t.id);
+    const g = G(), isG6 = t => !DY.P4.includes(t.conf) && t.abbr !== 'ND';      // Notre Dame is in the P4 bracket only
+    // every G6 conference champion is in (the user's included), then the best of the rest; seeded by the committee order
+    const champs = all.filter(t => isG6(t) && !field.includes(t) && t.champ === g.season);
+    const rest = all.filter(t => isG6(t) && !field.includes(t) && !champs.includes(t));
+    const S = champs.concat(rest).slice(0, 24).sort((a, b) => all.indexOf(a) - all.indexOf(b)).map(t => t.id);
     if (S.length < 24) return;
-    g.post.g6 = { seeds: S, rounds: [], cur: [], champ: null };
+    g.post.g6 = { seeds: S, rounds: [], cur: [], champ: null, autos: champs.map(t => t.id) };
     DY.buildG6();
-    // unless the user's own team is in the field, the whole G6 bracket plays out in the background, no waiting on it
-    if (!S.includes(g.user)) { let n = 0; while (g.post.g6.champ == null && n++ < 8) DY.advanceG6(true); }
+    // the G6 bracket is played round by round on the same weeks as the CFP (see finishRound), never in the background
   };
   // one round at a time, alongside the CFP, so the user's G6 games are played like any other playoff game
   DY.buildG6 = () => {
