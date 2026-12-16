@@ -66,7 +66,7 @@
     if (DY.initRecruiting) DY.initRecruiting(true);
     DY.initRecords();
     DY.coachInit();
-    DY.news('league', `${g.coach.name} takes over at ${DY.UN()}`, `The ${g.season} season opens ${DY.dateStr(DY.weekDate(g.season, 1))} against ${tname(DY.userGames(1)[0] ? DY.oppOf(DY.userGames(1)[0]) : 0)}. The Vols start the year No. ${DY.apRank(ut.id) || 'NR'} in the preseason AP poll.`);
+    DY.news('league', `${g.coach.name} takes over at ${DY.UN()}`, `The ${g.season} season opens ${DY.dateStr(DY.weekDate(g.season, 1))} against ${tname(DY.userGames(1)[0] ? DY.oppOf(DY.userGames(1)[0]) : 0)}. ${DY.isTN() ? 'The Vols start' : ut.name + ' starts'} the year No. ${DY.apRank(ut.id) || 'NR'} in the preseason AP poll.`);
     return g;
   };
   DY.initNil = t => {
@@ -538,7 +538,7 @@
     if (tc) DY.news('commit', `The 2027 class: ${tc.committed} real commits, ${tc.open} still uncommitted`, `${tc.mine ? 'Your class starts with ' + tc.mine + ' real commits. ' : ''}Recruiting is open: the uncommitted players can go anywhere, and commits can still flip.`);
     g.startToday = { asOf: TD.asOf, week: lastWk, src: TD.source };
     if (out.length && DY.isTN()) DY.news('injury', `${out.length} Vols are out for the season`, out.map(p => `${p.n} (${p.pos}, ${p.inj.what})`).join(', ') + '.');
-    DY.news('poll', `You take over ${me.name} at ${me.w}-${me.l} (${me.cw}-${me.cl} ${me.conf})`, `${DY.isTN() ? 'The Vols are' : me.name + ' is'} ${me.ap ? 'No. ' + me.ap + ' in the AP poll' : 'unranked'} with ${DY.userGames().filter(x => !x.res && x.wk > lastWk).length} regular-season games left. Records, scores and Tennessee's stats are real through ${DY.dateStr(new Date(played[played.length - 1].date + 'T12:00:00Z'))}.`);
+    DY.news('poll', `You take over ${me.name} at ${me.w}-${me.l} (${me.cw}-${me.cl} ${me.conf})`, `${DY.isTN() ? 'The Vols are' : me.name + ' is'} ${me.ap ? 'No. ' + me.ap + ' in the AP poll' : 'unranked'} with ${DY.userGames().filter(x => !x.res && x.wk > lastWk).length} regular-season games left. Records, scores and player stats are real through ${DY.dateStr(new Date(played[played.length - 1].date + 'T12:00:00Z'))}.`);
     return null;
   };
   DY.simGame = x => { const GM = DY.startGame(x, false); DY.playFull(GM); DY.bankGame(x, GM); return GM; };
@@ -657,11 +657,19 @@
     g.teams.forEach(t => { t.ap = null; }); g.polls.ap.forEach((x, i) => { DY.T(x.t).ap = i + 1; });
     g.polls.hist[g.season + '-' + wk] = g.polls.ap.map(x => x.t);
   }
+  // the Group of 6 Top 25: only G6 and independents (no Power 4, no Notre Dame), ranked by the same strength formula as the AP poll
+  DY.g6Poll = (peek) => {
+    const g = G(), prev = {}; (g.polls.g6 || []).forEach((x, i) => prev[x.t] = i + 1);
+    const rows = g.teams.filter(t => !t.dorm && t.fbs !== false && !DY.P4.includes(t.conf) && t.abbr !== 'ND').sort((a, b) => DY.apKey(b) - DY.apKey(a)).slice(0, 25).map(t => ({ t: t.id, prev: prev[t.id] || null }));
+    if (!peek) g.polls.g6 = rows;
+    return rows;
+  };
   DY.apRank = tid => { const t = G().teams[tid]; return t && t.ap || null; };
   DY.cfpRank = tid => { const c = G().polls.cfp; if (!c) return null; const i = c.findIndex(x => x.t === tid); return i >= 0 ? i + 1 : null; };
   DY.updatePolls = wk => {
     const g = G();
     setPoll(g.teams.filter(t => !t.dorm).sort((a, b) => DY.apKey(b) - DY.apKey(a)), wk);
+    DY.g6Poll();
     if (DY.CFP_WEEKS.includes(wk) || wk === 14) {
       const prev = {}; (g.polls.cfp || []).forEach((x, i) => prev[x.t] = i + 1);
       const fb = g.teams.filter(t => !t.dorm), M = {}; fb.forEach(t => { M[t.id] = DY.cfpMetrics(t); });
