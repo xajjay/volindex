@@ -724,7 +724,8 @@
     g.post = { label: 'Selection Day', stage: 'selection', size, seeds: field.map(t => t.id), games: g.post.games, rounds: [], bowls: [], seen: false, autos: autoIds,
       bubble: { lastIn: atLarge.slice(-3).map(t => t.id), firstOut: out.slice(0, 4).map(t => t.id) }, rank: Object.fromEntries(all.slice(0, 40).map((t, i) => [t.id, i + 1])) };
     // bowls for the rest of the bowl-eligible teams
-    const elig = all.filter(t => t.w >= 6 && !field.includes(t));
+    const g6pre = g6on ? DY.g6Seeds(field, all) : null;     // teams in the G6 playoff do not also play a bowl
+    const elig = all.filter(t => t.w >= 6 && !field.includes(t) && !(g6pre && g6pre.S.includes(t.id)));
     const bowls = [], used = new Set();
     // two- and four-team playoffs: the New Year's Six bowls that are not semifinals take the next-best teams
     const semis = size === 4 ? [['Rose Bowl', 'Sugar Bowl'], ['Orange Bowl', 'Cotton Bowl'], ['Fiesta Bowl', 'Peach Bowl']][(((g.season - 2014) % 3) + 3) % 3] : [];
@@ -740,20 +741,22 @@
     DY.news('cfp', `Selection Day: ${size}-team playoff field set`, `No. 1 seed ${field[0].name}. ${inField >= 0 ? `${DY.UN()} is the No. ${inField + 1} seed.` : `${DY.UN()} is not in the field${bowls.find(x => x.h === g.user || x.a === g.user) ? ' and is headed to the ' + bowls.find(x => x.h === g.user || x.a === g.user).title : ''}.`}`);
     g.phase = 'post';
     DY.buildRound();
-    if (g6on) DY.runG6(field, all);
+    if (g6on) DY.runG6(field, all, g6pre);
   };
   DY.g6On = () => { const g = G(), v = g.settings.g6po; return v === 'always' || (v === 'on' && g.season >= 2027); };
   // the G6 + independents 24-team playoff, played out alongside the CFP (seeds 1-8 get byes; the same bracket as the 24-team CFP)
-  DY.runG6 = (field, all) => {
-    const g = G(), isG6 = t => !DY.P4.includes(t.conf) && t.abbr !== 'ND';      // Notre Dame is in the P4 bracket only
-    // every G6 conference champion is in (the user's included), then the best of the rest; seeded by the committee order
+  // the 24 G6 seeds: every G6 conference champion (the user's included), then the best of the rest, seeded by committee order; Notre Dame is P4-only
+  DY.g6Seeds = (field, all) => {
+    const g = G(), isG6 = t => !DY.P4.includes(t.conf) && t.abbr !== 'ND';
     const champs = all.filter(t => isG6(t) && !field.includes(t) && t.champ === g.season);
     const rest = all.filter(t => isG6(t) && !field.includes(t) && !champs.includes(t));
     const S = champs.concat(rest).slice(0, 24).sort((a, b) => all.indexOf(a) - all.indexOf(b)).map(t => t.id);
-    if (S.length < 24) return;
-    g.post.g6 = { seeds: S, rounds: [], cur: [], champ: null, autos: champs.map(t => t.id) };
-    DY.buildG6();
-    // the G6 bracket is played round by round on the same weeks as the CFP (see finishRound), never in the background
+    return S.length < 24 ? null : { S, autos: champs.map(t => t.id) };
+  };
+  DY.runG6 = (field, all, pre) => {
+    const g = G(), sd0 = pre || DY.g6Seeds(field, all); if (!sd0) return;
+    g.post.g6 = { seeds: sd0.S, rounds: [], cur: [], champ: null, autos: sd0.autos };
+    DY.buildG6();     // played round by round on the same weeks as the CFP (see finishRound), never in the background
   };
   // one round at a time, alongside the CFP, so the user's G6 games are played like any other playoff game
   DY.buildG6 = () => {
@@ -829,10 +832,9 @@
     DY.clearFcs(); DY.healWeek();
     if (!P.waitG6) P.rounds.push(P.cur);
     const last = P.waitG6 || P.cur.length === 1;
-    if (P.g6 && P.g6.champ == null) {          // the G6 bracket moves one round with the CFP; if the CFP is over, finish it (stopping for the user's games)
-      let more = true; DY.advanceG6();
-      while (last && P.g6.champ == null && more) { if (P.g6.cur.find(x => !x.res && (x.h === g.user || x.a === g.user))) { more = false; } else DY.advanceG6(); }
-      if (last && P.g6.champ == null) { P.waitG6 = true; P.cur = []; g.teams.forEach(t => DY.refreshDepth(t)); return; }
+    if (P.g6 && P.g6.champ == null) {          // the G6 bracket moves exactly one round with the CFP (never ahead, never auto-finished)
+      DY.advanceG6();
+      if (last && P.g6.champ == null) { P.waitG6 = true; P.cur = []; g.teams.forEach(t => DY.refreshDepth(t)); return; }   // the CFP is over but the G6 bracket has a round left: it is played next
     }
     P.waitG6 = false;
     if (last) {
