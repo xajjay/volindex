@@ -27,7 +27,7 @@
    },
    {
     "team": "Mississippi St.",
-    "rating": 6.49,
+    "rating": 6.5,
     "pcr": 3,
     "pcr_score": null,
     "conference": "SEC",
@@ -102,7 +102,7 @@
     "neutral": true
    }
   ],
-  "rows": 7217
+  "rows": 7235
  },
  "softball_ratings": {
   "columns": [
@@ -207,6 +207,6 @@
     "neutral": false
    }
   ],
-  "rows": 6133
+  "rows": 6332
  }
 }

@@ -17,6 +17,11 @@ window.SITE_HEALTH = {
    "msg": "Update step skipped: PEAR ratings: HTTP Error 403: Forbidden"
   },
   {
+   "area": "wbb",
+   "level": "warn",
+   "msg": "Women's box scores run through 2026-12-12, but the site has a result from 2026-12-15. The source is behind."
+  },
+  {
    "area": "manual",
    "level": "warn",
    "msg": "KenPom / Torvik / EvanMiya ratings last edited 27 days ago (check every 14). Refresh the basketball ratings."
@@ -117,28 +122,28 @@ window.SITE_HEALTH = {
    "updated": "2026-12-11"
   },
   {
-   "ageDays": 0,
+   "ageDays": -1,
    "games": 34,
    "key": "mbb",
    "poll": "AP Top 25",
    "pollDate": "2026-12-14",
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
-   "ageDays": 0,
+   "ageDays": -1,
    "games": 33,
    "key": "wbb",
    "poll": "AP Top 25",
    "pollDate": "2026-12-14",
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
-   "ageDays": 0,
+   "ageDays": -1,
    "games": 57,
    "key": "baseball",
    "poll": "D1Baseball.com Top 25",
    "pollDate": "2026-06-23",
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "ageDays": 5,
@@ -149,12 +154,12 @@ window.SITE_HEALTH = {
    "updated": "2026-12-10"
   },
   {
-   "ageDays": 0,
+   "ageDays": -1,
    "games": 33,
    "key": "volleyball",
    "poll": "AVCA Coaches Poll",
    "pollDate": "2026-11-29",
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "ageDays": 5,
@@ -165,5 +170,5 @@ window.SITE_HEALTH = {
    "updated": "2026-12-10"
   }
  ],
- "warnings": 3
+ "warnings": 4
 };

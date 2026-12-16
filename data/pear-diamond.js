@@ -1,5 +1,5 @@
 window.SITE_PEAR = {
- "fetched": "2026-12-15",
+ "fetched": "2026-12-16",
  "baseball": {
   "asOf": "2027-01-01",
   "tennessee": {
@@ -30,7 +30,7 @@ window.SITE_PEAR = {
    [
     "Mississippi St.",
     3,
-    6.49,
+    6.5,
     3.0,
     null
    ],
@@ -121,7 +121,7 @@ window.SITE_PEAR = {
    [
     "Missouri",
     52,
-    2.94,
+    2.95,
     52.0,
     null
    ]
@@ -148,7 +148,7 @@ window.SITE_PEAR = {
    [
     "2027-02-23",
     "High Point",
-    115,
+    114,
     86.7
    ],
    [
@@ -226,7 +226,7 @@ window.SITE_PEAR = {
    [
     "2027-03-16",
     "Dayton",
-    178,
+    177,
     91.4
    ],
    [
@@ -401,19 +401,19 @@ window.SITE_PEAR = {
     "2027-05-07",
     "Mississippi St.",
     3,
-    52.6
+    52.5
    ],
    [
     "2027-05-08",
     "Mississippi St.",
     3,
-    52.6
+    52.5
    ],
    [
     "2027-05-09",
     "Mississippi St.",
     3,
-    52.6
+    52.5
    ],
    [
     "2027-05-11",
