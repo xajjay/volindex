@@ -1,7 +1,7 @@
-/* Written by tools/update_data.py on 2026-12-11. Do not edit by hand; rerun the updater. */
+/* Written by tools/update_data.py on 2026-12-17. Do not edit by hand; rerun the updater. */
 window.SITE_AUTO = window.SITE_AUTO || {};
 window.SITE_AUTO.football = {
- "updated": "2026-12-11",
+ "updated": "2026-12-17",
  "team": {
   "record": "10-2",
   "sec": "7-2",
@@ -237,7 +237,7 @@ window.SITE_AUTO.football = {
    ],
    "passYpg": [
     165.4,
-    124,
+    125,
     16
    ],
    "oypg": [
@@ -1365,39 +1365,39 @@ window.SITE_AUTO.football = {
    "Xavier Gilliam": [
     {
      "stat": "Tackles for loss",
-     "rank": 33
+     "rank": 34
     },
     {
      "stat": "Sacks",
-     "rank": 37
+     "rank": 38
     }
    ],
    "Arion Carter": [
     {
      "stat": "Tackles for loss",
-     "rank": 58
+     "rank": 59
     }
    ],
    "Amare Campbell": [
     {
      "stat": "Tackles for loss",
-     "rank": 43
+     "rank": 44
     },
     {
      "stat": "Sacks",
-     "rank": 60
+     "rank": 61
     }
    ],
    "Mariyon Dye": [
     {
      "stat": "Sacks",
-     "rank": 60
+     "rank": 61
     }
    ],
    "Tyree Weathersby": [
     {
      "stat": "Sacks",
-     "rank": 37
+     "rank": 38
     }
    ],
    "Ty Redmond": [
@@ -1427,7 +1427,7 @@ window.SITE_AUTO.football = {
    "Braylon Staley": [
     {
      "stat": "Receptions",
-     "rank": 93
+     "rank": 94
     }
    ],
    "DeSean Bishop": [
@@ -1646,53 +1646,14 @@ window.SITE_AUTO.football = {
   "2028": []
  },
  "espn": {
-  "Furman": {
-   "tv": "SECN+",
-   "kick": "2026-09-05T19:30Z"
-  },
-  "Georgia Tech": {
-   "tv": "ESPN",
-   "kick": "2026-09-12T23:00Z"
-  },
-  "Kennesaw State": {
-   "tv": "SECN+",
-   "kick": "2026-09-19T23:45Z"
-  },
-  "Texas": {
-   "tv": "ABC",
-   "kick": "2026-09-26T16:00Z"
-  },
-  "Auburn": {
-   "tv": "ESPN/ERADM",
-   "kick": "2026-10-03T19:30Z"
-  },
-  "Arkansas": {
-   "tv": "SEC Network",
-   "kick": "2026-10-10T20:15Z"
-  },
-  "Alabama": {
-   "tv": "ABC/ERADM",
-   "kick": "2026-10-17T19:30Z"
-  },
-  "South Carolina": {
-   "tv": "ESPN/Disney+",
-   "kick": "2026-10-24T19:30Z"
-  },
-  "Kentucky": {
-   "tv": "ESPN",
-   "kick": "2026-11-07T23:15Z"
-  },
-  "Texas A&M": {
-   "tv": "ESPN",
-   "kick": "2026-11-14T20:00Z"
-  },
-  "LSU": {
-   "tv": "ABC",
-   "kick": "2026-11-21T20:30Z"
-  },
-  "Vanderbilt": {
-   "tv": "ESPN",
-   "kick": "2026-11-29T00:00Z"
+  "Iowa": {
+   "tv": "ABC/ERADM/ESPN",
+   "kick": "2026-12-19T17:00Z",
+   "line": "TENN -4.5",
+   "ou": 36.5,
+   "ml": "-198",
+   "book": "Draft Kings",
+   "win": 61.2
   }
  },
  "teamSheet": {
@@ -1731,7 +1692,7 @@ window.SITE_AUTO.football = {
     "Passing yards per game",
     "Passing",
     165.4,
-    124,
+    125,
     16,
     false
    ],
@@ -1758,7 +1719,7 @@ window.SITE_AUTO.football = {
     "Passing TDs",
     "Passing",
     14.0,
-    100,
+    101,
     12,
     false
    ],
@@ -1794,7 +1755,7 @@ window.SITE_AUTO.football = {
     "Yards per carry",
     "Rushing",
     4.76,
-    42,
+    41,
     3,
     false
    ],
@@ -1830,7 +1791,7 @@ window.SITE_AUTO.football = {
     "First downs per game",
     "Downs",
     21.0,
-    44,
+    43,
     6,
     false
    ],
@@ -1857,7 +1818,7 @@ window.SITE_AUTO.football = {
     "Penalty yards per game",
     "Downs",
     60.2,
-    97,
+    98,
     11,
     true
    ],
@@ -1866,7 +1827,7 @@ window.SITE_AUTO.football = {
     "Time of possession per game (min)",
     "Downs",
     32.2,
-    18,
+    17,
     4,
     false
    ],
@@ -1875,7 +1836,7 @@ window.SITE_AUTO.football = {
     "Turnovers lost",
     "Downs",
     15.0,
-    62,
+    61,
     4,
     true
    ],
@@ -1929,7 +1890,7 @@ window.SITE_AUTO.football = {
     "Opponent completion %",
     "Pass defense",
     61.6,
-    73,
+    72,
     7,
     true
    ],
@@ -1938,7 +1899,7 @@ window.SITE_AUTO.football = {
     "Interceptions",
     "Pass defense",
     11.0,
-    30,
+    31,
     5,
     false
    ],
@@ -1983,7 +1944,7 @@ window.SITE_AUTO.football = {
     "Takeaways",
     "Run defense",
     22.0,
-    8,
+    9,
     2,
     false
    ],
@@ -1992,7 +1953,7 @@ window.SITE_AUTO.football = {
     "Turnover margin",
     "Run defense",
     7.0,
-    17,
+    18,
     3,
     false
    ],
@@ -3676,6 +3637,90 @@ window.SITE_AUTO.football = {
    ]
   ]
  },
+ "fpi": {
+  "Arkansas": [
+   3.8,
+   51
+  ],
+  "Georgia": [
+   28.1,
+   1
+  ],
+  "Ole Miss": [
+   18.4,
+   13
+  ],
+  "Vanderbilt": [
+   1.3,
+   65
+  ],
+  "Alabama": [
+   24.8,
+   4
+  ],
+  "South Carolina": [
+   10.7,
+   33
+  ],
+  "Tennessee": [
+   19.6,
+   11
+  ],
+  "LSU": [
+   22.1,
+   7
+  ],
+  "Kentucky": [
+   10.3,
+   34
+  ],
+  "Oklahoma": [
+   12.9,
+   23
+  ],
+  "Florida": [
+   12.7,
+   26
+  ],
+  "Texas": [
+   24.0,
+   6
+  ],
+  "Missouri": [
+   11.9,
+   28
+  ],
+  "Texas A&M": [
+   11.8,
+   29
+  ],
+  "Mississippi State": [
+   4.0,
+   50
+  ],
+  "Auburn": [
+   10.1,
+   35
+  ]
+ },
+ "log": [
+  "OK   games, results and record",
+  "OK   AP and Coaches polls",
+  "OK   team per-game numbers and national/SEC ranks",
+  "OK   player season stats",
+  "OK   national (FBS) ranks for Tennessee players",
+  "OK   recruiting classes",
+  "OK   ESPN lines, TV and win chances",
+  "OK   full team stat sheet with national and SEC ranks",
+  "OK   247 ratings for the full roster (HS composite + transfer) and team talent",
+  "OK   box scores for finished games (ESPN)",
+  "OK   matchup previews for remaining games (CFBD)",
+  "OK   season-by-season schedules and team leaders (cached after the first run)",
+  "OK   predictor calibration (data/predict-cal.js)",
+  "SKIP PEAR ratings: HTTP Error 403: Forbidden",
+  "     PEAR probe saved to tools/cache/pear-probe.json",
+  "OK   FPI ratings and ranks for the SEC (CFBD)"
+ ],
  "box": {
   "Furman": {
    "id": "401856666",
@@ -17265,90 +17310,6 @@ window.SITE_AUTO.football = {
    ]
   }
  },
- "fpi": {
-  "Arkansas": [
-   3.8,
-   51
-  ],
-  "Georgia": [
-   28.1,
-   1
-  ],
-  "Ole Miss": [
-   18.4,
-   13
-  ],
-  "Vanderbilt": [
-   1.3,
-   65
-  ],
-  "Alabama": [
-   24.8,
-   4
-  ],
-  "South Carolina": [
-   10.7,
-   33
-  ],
-  "Tennessee": [
-   19.6,
-   11
-  ],
-  "LSU": [
-   22.1,
-   7
-  ],
-  "Kentucky": [
-   10.3,
-   34
-  ],
-  "Oklahoma": [
-   12.9,
-   23
-  ],
-  "Florida": [
-   12.7,
-   26
-  ],
-  "Texas": [
-   24.0,
-   6
-  ],
-  "Missouri": [
-   11.9,
-   28
-  ],
-  "Texas A&M": [
-   11.8,
-   29
-  ],
-  "Mississippi State": [
-   4.0,
-   50
-  ],
-  "Auburn": [
-   10.1,
-   35
-  ]
- },
- "log": [
-  "OK   games, results and record",
-  "OK   AP and Coaches polls",
-  "OK   team per-game numbers and national/SEC ranks",
-  "OK   player season stats",
-  "OK   national (FBS) ranks for Tennessee players",
-  "OK   recruiting classes",
-  "OK   ESPN lines, TV and win chances",
-  "OK   full team stat sheet with national and SEC ranks",
-  "OK   247 ratings for the full roster (HS composite + transfer) and team talent",
-  "OK   box scores for finished games (ESPN)",
-  "OK   matchup previews for remaining games (CFBD)",
-  "OK   season-by-season schedules and team leaders (cached after the first run)",
-  "OK   predictor calibration (data/predict-cal.js)",
-  "SKIP PEAR ratings: HTTP Error 403: Forbidden",
-  "     PEAR probe saved to tools/cache/pear-probe.json",
-  "OK   FPI ratings and ranks for the SEC (CFBD)"
- ],
  "previews": {
   "Vanderbilt": {
    "record": "4-7",
