@@ -53,7 +53,11 @@
    "line",
    "gqi",
    "conference_game",
-   "neutral"
+   "neutral",
+   "venue_id",
+   "venue",
+   "city",
+   "state"
   ],
   "head": [
    {
@@ -69,7 +73,11 @@
     "line": "A&M-Corpus Christi -6.86",
     "gqi": 2.2,
     "conference_game": false,
-    "neutral": false
+    "neutral": false,
+    "venue_id": "V00005",
+    "venue": "Chapman Field",
+    "city": "Corpus Christi",
+    "state": "TX"
    },
    {
     "game_id": "B1-2027-05275",
@@ -84,7 +92,11 @@
     "line": "Abilene Christian -3.08",
     "gqi": 3.9,
     "conference_game": false,
-    "neutral": false
+    "neutral": false,
+    "venue_id": "V00010",
+    "venue": "Crutcher Scott Field",
+    "city": "Abilene",
+    "state": "TX"
    },
    {
     "game_id": "B1-2027-03567",
@@ -99,10 +111,14 @@
     "line": "Iowa -1.53",
     "gqi": 7.2,
     "conference_game": false,
-    "neutral": true
+    "neutral": true,
+    "venue_id": null,
+    "venue": null,
+    "city": null,
+    "state": null
    }
   ],
-  "rows": 7393
+  "rows": 7566
  },
  "softball_ratings": {
   "columns": [
@@ -158,7 +174,11 @@
    "line",
    "gqi",
    "conference_game",
-   "neutral"
+   "neutral",
+   "venue_id",
+   "venue",
+   "city",
+   "state"
   ],
   "head": [
    {
@@ -174,7 +194,11 @@
     "line": "Alabama -5.5",
     "gqi": 7.8,
     "conference_game": false,
-    "neutral": true
+    "neutral": true,
+    "venue_id": null,
+    "venue": null,
+    "city": null,
+    "state": null
    },
    {
     "game_id": "S1-2027-02559",
@@ -189,7 +213,11 @@
     "line": "Arizona -9.17",
     "gqi": 4.8,
     "conference_game": false,
-    "neutral": false
+    "neutral": false,
+    "venue_id": "V00064",
+    "venue": "Hillenbrand Stadium",
+    "city": "Tucson",
+    "state": "AZ"
    },
    {
     "game_id": "S1-2027-05598",
@@ -204,9 +232,13 @@
     "line": "UCLA -1.69",
     "gqi": 9.0,
     "conference_game": false,
-    "neutral": false
+    "neutral": false,
+    "venue_id": "V00071",
+    "venue": "Alberta B. Farrington Softball Stadium",
+    "city": "Tempe",
+    "state": "AZ"
    }
   ],
-  "rows": 6477
+  "rows": 6761
  }
 }

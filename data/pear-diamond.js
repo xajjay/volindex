@@ -1,5 +1,5 @@
 window.SITE_PEAR = {
- "fetched": "2026-12-17",
+ "fetched": "2026-12-18",
  "baseball": {
   "asOf": "2027-01-01",
   "tennessee": {
@@ -662,6 +662,12 @@ window.SITE_PEAR = {
     "vs. Hawaii",
     121,
     97.2
+   ],
+   [
+    "2027-02-27",
+    "vs. UCLA",
+    7,
+    53.3
    ],
    [
     "2027-03-05",
