@@ -11,7 +11,7 @@
   "head": [
    {
     "team": "Auburn",
-    "rating": 6.71,
+    "rating": 6.69,
     "pcr": 1,
     "pcr_score": null,
     "conference": "SEC",
@@ -19,7 +19,7 @@
    },
    {
     "team": "Texas",
-    "rating": 6.58,
+    "rating": 6.57,
     "pcr": 2,
     "pcr_score": null,
     "conference": "SEC",
@@ -27,7 +27,7 @@
    },
    {
     "team": "Mississippi St.",
-    "rating": 6.5,
+    "rating": 6.48,
     "pcr": 3,
     "pcr_score": null,
     "conference": "SEC",
@@ -68,9 +68,9 @@
     "away_team": "Mississippi Val.",
     "home_score": null,
     "away_score": null,
-    "home_win_prob": 0.8997,
-    "spread": 6.86,
-    "line": "A&M-Corpus Christi -6.86",
+    "home_win_prob": 0.8994,
+    "spread": 6.85,
+    "line": "A&M-Corpus Christi -6.85",
     "gqi": 2.2,
     "conference_game": false,
     "neutral": false,
@@ -118,7 +118,7 @@
     "state": null
    }
   ],
-  "rows": 7566
+  "rows": 7764
  },
  "softball_ratings": {
   "columns": [
@@ -239,6 +239,6 @@
     "state": "AZ"
    }
   ],
-  "rows": 6761
+  "rows": 7026
  }
 }
