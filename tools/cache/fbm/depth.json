@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17",
+ "fetched": "2026-12-20",
  "source": "ourlads.com",
  "teams": {
   "tennessee": {
@@ -165,15 +165,15 @@
        "rank": 1
       },
       {
-       "no": 11,
-       "name": "Faizon Brandon",
-       "cls": "FR",
-       "rank": 2
-      },
-      {
        "no": 8,
        "name": "Ryan Staub",
        "cls": "RS JR/TR",
+       "rank": 2
+      },
+      {
+       "no": 13,
+       "name": "Mason Phillips",
+       "cls": "RS FR",
        "rank": 3
       }
      ],
@@ -335,15 +335,15 @@
        "rank": 2
       },
       {
-       "no": 11,
-       "name": "Jordan Burns",
-       "cls": "RS SO",
-       "rank": 3
-      },
-      {
        "no": 51,
        "name": "TJ White",
        "cls": "FR",
+       "rank": 3
+      },
+      {
+       "no": 11,
+       "name": "Jordan Burns",
+       "cls": "RS SO",
        "rank": 4
       }
      ],
@@ -375,8 +375,8 @@
        "rank": 1
       },
       {
-       "no": 23,
-       "name": "Sidney Walton",
+       "no": 24,
+       "name": "Dylan Lewis",
        "cls": "SO",
        "rank": 2
       },
@@ -399,6 +399,12 @@
        "name": "DJ Burks",
        "cls": "RS SR/TR",
        "rank": 2
+      },
+      {
+       "no": 23,
+       "name": "Sidney Walton",
+       "cls": "SO",
+       "rank": 3
       }
      ],
      "RCB": [
@@ -467,12 +473,6 @@
        "name": "Josh Turbyville",
        "cls": "RS SR",
        "rank": 2
-      },
-      {
-       "no": 93,
-       "name": "Grady Dangerfield",
-       "cls": "RS FR",
-       "rank": 3
       }
      ],
      "KO": [
@@ -487,12 +487,6 @@
        "name": "Jackson Ross",
        "cls": "RS SR",
        "rank": 2
-      },
-      {
-       "no": 93,
-       "name": "Grady Dangerfield",
-       "cls": "RS FR",
-       "rank": 3
       }
      ],
      "LS": [
@@ -523,6 +517,12 @@
        "name": "Qua Moss",
        "cls": "SR/TR",
        "rank": 1
+      },
+      {
+       "no": 81,
+       "name": "Ian Duarte",
+       "cls": "RS JR/TR",
+       "rank": 2
       }
      ],
      "KR": [
@@ -531,13 +531,19 @@
        "name": "Qua Moss",
        "cls": "SR/TR",
        "rank": 1
+      },
+      {
+       "no": 81,
+       "name": "Ian Duarte",
+       "cls": "RS JR/TR",
+       "rank": 2
       }
      ],
      "RES": [
       {
-       "no": 4,
-       "name": "Mike Matthews",
-       "cls": "JR",
+       "no": 11,
+       "name": "Faizon Brandon",
+       "cls": "FR",
        "rank": 1
       }
      ]
