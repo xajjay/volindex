@@ -132,7 +132,7 @@
   "head": [
    {
     "team": "Oklahoma",
-    "rating": 11.6,
+    "rating": 11.71,
     "pcr": 1,
     "pcr_score": null,
     "conference": "SEC",
@@ -140,7 +140,7 @@
    },
    {
     "team": "Texas",
-    "rating": 10.5,
+    "rating": 10.6,
     "pcr": 2,
     "pcr_score": null,
     "conference": "SEC",
@@ -148,7 +148,7 @@
    },
    {
     "team": "Arkansas",
-    "rating": 10.17,
+    "rating": 10.25,
     "pcr": 3,
     "pcr_score": null,
     "conference": "SEC",
@@ -189,9 +189,9 @@
     "away_team": "Texas St.",
     "home_score": null,
     "away_score": null,
-    "home_win_prob": 0.8919,
-    "spread": 5.5,
-    "line": "Alabama -5.5",
+    "home_win_prob": 0.8908,
+    "spread": 5.47,
+    "line": "Alabama -5.47",
     "gqi": 7.8,
     "conference_game": false,
     "neutral": true,
@@ -208,9 +208,9 @@
     "away_team": "Weber St.",
     "home_score": null,
     "away_score": null,
-    "home_win_prob": 0.9712,
-    "spread": 9.17,
-    "line": "Arizona -9.17",
+    "home_win_prob": 0.9718,
+    "spread": 9.22,
+    "line": "Arizona -9.22",
     "gqi": 4.8,
     "conference_game": false,
     "neutral": false,
@@ -227,10 +227,10 @@
     "away_team": "UCLA",
     "home_score": null,
     "away_score": null,
-    "home_win_prob": 0.3433,
-    "spread": -1.69,
-    "line": "UCLA -1.69",
-    "gqi": 9.0,
+    "home_win_prob": 0.3503,
+    "spread": -1.61,
+    "line": "UCLA -1.61",
+    "gqi": 9.1,
     "conference_game": false,
     "neutral": false,
     "venue_id": "V00071",
@@ -239,6 +239,6 @@
     "state": "AZ"
    }
   ],
-  "rows": 7070
+  "rows": 7080
  }
 }
