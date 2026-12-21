@@ -1,7 +1,7 @@
-/* Written by tools/update_data.py on 2026-12-17. Do not edit by hand; rerun the updater. */
+/* Written by tools/update_data.py on 2026-12-21. Do not edit by hand; rerun the updater. */
 window.SITE_AUTO = window.SITE_AUTO || {};
 window.SITE_AUTO.football = {
- "updated": "2026-12-17",
+ "updated": "2026-12-21",
  "team": {
   "record": "10-2",
   "sec": "7-2",
@@ -226,32 +226,32 @@ window.SITE_AUTO.football = {
     2
    ],
    "ypg": [
-    379.9,
+    381.2,
     67,
     10
    ],
    "rushYpg": [
-    214.5,
-    11,
+    209.7,
+    12,
     1
    ],
    "passYpg": [
-    165.4,
-    125,
+    171.5,
+    120,
     16
    ],
    "oypg": [
-    276.2,
-    7,
+    280.2,
+    9,
     3
    ],
    "oRushYpg": [
-    106.6,
-    17,
+    110.0,
+    18,
     5
    ],
    "oPassYpg": [
-    169.6,
+    170.2,
     11,
     2
    ]
@@ -374,9 +374,9 @@ window.SITE_AUTO.football = {
   },
   "Trent Thomas": {
    "rec": [
-    6,
-    45,
-    7.5,
+    7,
+    49,
+    7.0,
     17,
     1
    ],
@@ -423,20 +423,6 @@ window.SITE_AUTO.football = {
     7
    ]
   },
-  "Jordan Norman": {
-   "def": {
-    "solo": 9,
-    "ast": 15,
-    "tot": 24,
-    "tfl": 6.0,
-    "sacks": 4.0,
-    "int": 0,
-    "pbu": 0,
-    "qbh": 6,
-    "fr": 0,
-    "ff": 0
-   }
-  },
   "Mar'Quavious Moss": {
    "def": {
     "solo": 35,
@@ -448,14 +434,53 @@ window.SITE_AUTO.football = {
     "pbu": 3,
     "qbh": 7,
     "fr": 0,
-    "ff": 2
+    "ff": 3
    },
    "pr": [
-    17,
-    214,
-    12.6,
+    19,
+    210,
+    11.1,
     1,
     57
+   ]
+  },
+  "George MacIntyre": {
+   "pass": [
+    149,
+    230,
+    1451,
+    7,
+    5,
+    null,
+    null
+   ],
+   "rush": [
+    23,
+    -19,
+    -0.8,
+    12,
+    0
+   ],
+   "def": {
+    "solo": 0,
+    "ast": 1,
+    "tot": 1,
+    "tfl": 0.0,
+    "sacks": 0.0,
+    "int": 0,
+    "pbu": 0,
+    "qbh": 0,
+    "fr": 0,
+    "ff": 4
+   }
+  },
+  "Ian Duarte": {
+   "kr": [
+    1,
+    9,
+    9.0,
+    0,
+    9
    ]
   },
   "Isaiah Campbell": {
@@ -474,9 +499,9 @@ window.SITE_AUTO.football = {
   },
   "Xavier Gilliam": {
    "def": {
-    "solo": 13,
-    "ast": 15,
-    "tot": 28,
+    "solo": 15,
+    "ast": 18,
+    "tot": 33,
     "tfl": 12.5,
     "sacks": 7.0,
     "int": 0,
@@ -503,8 +528,8 @@ window.SITE_AUTO.football = {
   "DJ Burks": {
    "def": {
     "solo": 2,
-    "ast": 2,
-    "tot": 4,
+    "ast": 3,
+    "tot": 5,
     "tfl": 0.0,
     "sacks": 0.0,
     "int": 0,
@@ -514,25 +539,57 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
+  "Braylon Staley": {
+   "pass": [
+    1,
+    1,
+    20,
+    0,
+    0,
+    null,
+    null
+   ],
+   "rush": [
+    3,
+    9,
+    3.0,
+    9,
+    0
+   ],
+   "rec": [
+    60,
+    513,
+    8.6,
+    35,
+    4
+   ]
+  },
   "Cooper Ranvier": {
    "kick": [
-    24,
     25,
-    40,
-    40,
+    28,
+    43,
+    43,
     52
    ]
   },
-  "JJ Finch": {
+  "Radarious Jackson": {
+   "rec": [
+    26,
+    344,
+    13.2,
+    51,
+    1
+   ],
    "def": {
-    "solo": 3,
-    "ast": 5,
-    "tot": 8,
-    "tfl": 2.0,
-    "sacks": 1.0,
+    "solo": 0,
+    "ast": 1,
+    "tot": 1,
+    "tfl": 0.0,
+    "sacks": 0.0,
     "int": 0,
     "pbu": 0,
-    "qbh": 2,
+    "qbh": 0,
     "fr": 0,
     "ff": 0
    }
@@ -551,11 +608,25 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
+  "Arion Carter": {
+   "def": {
+    "solo": 47,
+    "ast": 38,
+    "tot": 85,
+    "tfl": 11.5,
+    "sacks": 5.0,
+    "int": 0,
+    "pbu": 2,
+    "qbh": 8,
+    "fr": 3,
+    "ff": 0
+   }
+  },
   "Nathan Robinson": {
    "def": {
-    "solo": 4,
+    "solo": 6,
     "ast": 11,
-    "tot": 15,
+    "tot": 17,
     "tfl": 1.5,
     "sacks": 0.5,
     "int": 0,
@@ -567,14 +638,14 @@ window.SITE_AUTO.football = {
   },
   "Dejuan Lane": {
    "def": {
-    "solo": 38,
-    "ast": 18,
-    "tot": 56,
+    "solo": 40,
+    "ast": 21,
+    "tot": 61,
     "tfl": 8.0,
     "sacks": 3.0,
-    "int": 5,
+    "int": 6,
     "pbu": 4,
-    "qbh": 1,
+    "qbh": 2,
     "fr": 2,
     "ff": 0
    }
@@ -636,6 +707,20 @@ window.SITE_AUTO.football = {
     0
    ]
   },
+  "TJ Metcalf": {
+   "def": {
+    "solo": 37,
+    "ast": 44,
+    "tot": 81,
+    "tfl": 1.0,
+    "sacks": 0.5,
+    "int": 2,
+    "pbu": 1,
+    "qbh": 3,
+    "fr": 0,
+    "ff": 0
+   }
+  },
   "Justin Baker": {
    "rush": [
     17,
@@ -652,32 +737,25 @@ window.SITE_AUTO.football = {
     0
    ]
   },
+  "Daevin Hobbs": {
+   "def": {
+    "solo": 5,
+    "ast": 16,
+    "tot": 21,
+    "tfl": 3.0,
+    "sacks": 0.0,
+    "int": 0,
+    "pbu": 0,
+    "qbh": 4,
+    "fr": 0,
+    "ff": 0
+   }
+  },
   "Sidney Walton": {
    "def": {
     "solo": 1,
     "ast": 1,
     "tot": 2,
-    "tfl": 0.0,
-    "sacks": 0.0,
-    "int": 0,
-    "pbu": 0,
-    "qbh": 0,
-    "fr": 0,
-    "ff": 0
-   }
-  },
-  "Radarious Jackson": {
-   "rec": [
-    21,
-    260,
-    12.4,
-    45,
-    1
-   ],
-   "def": {
-    "solo": 0,
-    "ast": 1,
-    "tot": 1,
     "tfl": 0.0,
     "sacks": 0.0,
     "int": 0,
@@ -805,75 +883,6 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
-  "TJ Metcalf": {
-   "def": {
-    "solo": 36,
-    "ast": 40,
-    "tot": 76,
-    "tfl": 1.0,
-    "sacks": 0.5,
-    "int": 2,
-    "pbu": 1,
-    "qbh": 2,
-    "fr": 0,
-    "ff": 0
-   }
-  },
-  "George MacIntyre": {
-   "pass": [
-    122,
-    184,
-    1206,
-    5,
-    4,
-    null,
-    null
-   ],
-   "rush": [
-    22,
-    -26,
-    -1.2,
-    12,
-    0
-   ],
-   "def": {
-    "solo": 0,
-    "ast": 1,
-    "tot": 1,
-    "tfl": 0.0,
-    "sacks": 0.0,
-    "int": 0,
-    "pbu": 0,
-    "qbh": 0,
-    "fr": 0,
-    "ff": 3
-   }
-  },
-  "Braylon Staley": {
-   "pass": [
-    1,
-    1,
-    20,
-    0,
-    0,
-    null,
-    null
-   ],
-   "rush": [
-    2,
-    10,
-    5.0,
-    9,
-    0
-   ],
-   "rec": [
-    51,
-    434,
-    8.5,
-    35,
-    3
-   ]
-  },
   "Mariyon Dye": {
    "def": {
     "solo": 11,
@@ -882,7 +891,7 @@ window.SITE_AUTO.football = {
     "tfl": 7.0,
     "sacks": 6.0,
     "int": 0,
-    "pbu": 1,
+    "pbu": 2,
     "qbh": 1,
     "fr": 1,
     "ff": 0
@@ -897,16 +906,16 @@ window.SITE_AUTO.football = {
     2
    ],
    "rec": [
-    25,
-    248,
-    9.9,
+    30,
+    272,
+    9.1,
     68,
     2
    ],
    "def": {
-    "solo": 1,
+    "solo": 2,
     "ast": 0,
-    "tot": 1,
+    "tot": 2,
     "tfl": 0.0,
     "sacks": 0.0,
     "int": 0,
@@ -930,17 +939,17 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
-  "Daevin Hobbs": {
+  "Jordan Norman": {
    "def": {
-    "solo": 5,
-    "ast": 14,
-    "tot": 19,
-    "tfl": 3.0,
-    "sacks": 0.0,
+    "solo": 10,
+    "ast": 16,
+    "tot": 26,
+    "tfl": 6.0,
+    "sacks": 4.0,
     "int": 0,
     "pbu": 0,
-    "qbh": 4,
-    "fr": 0,
+    "qbh": 7,
+    "fr": 1,
     "ff": 0
    }
   },
@@ -958,28 +967,28 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
-  "Joel Wyatt": {
+  "JJ Finch": {
    "def": {
-    "solo": 1,
-    "ast": 1,
-    "tot": 2,
-    "tfl": 0.0,
-    "sacks": 0.0,
+    "solo": 5,
+    "ast": 6,
+    "tot": 11,
+    "tfl": 3.0,
+    "sacks": 1.0,
     "int": 0,
     "pbu": 0,
-    "qbh": 0,
+    "qbh": 2,
     "fr": 0,
     "ff": 0
    }
   },
   "Jackson Ross": {
    "punt": [
-    52,
-    2316,
-    44.5,
+    56,
+    2475,
+    44.2,
     66,
     null,
-    24,
+    26,
     null
    ]
   },
@@ -997,42 +1006,33 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
-  "Arion Carter": {
+  "Joel Wyatt": {
    "def": {
-    "solo": 45,
-    "ast": 31,
-    "tot": 76,
-    "tfl": 11.0,
-    "sacks": 5.0,
+    "solo": 2,
+    "ast": 2,
+    "tot": 4,
+    "tfl": 0.0,
+    "sacks": 0.0,
     "int": 0,
-    "pbu": 1,
-    "qbh": 7,
-    "fr": 3,
+    "pbu": 0,
+    "qbh": 0,
+    "fr": 0,
     "ff": 0
    }
   },
   "Ty Redmond": {
    "def": {
-    "solo": 31,
+    "solo": 35,
     "ast": 20,
-    "tot": 51,
+    "tot": 55,
     "tfl": 2.0,
     "sacks": 1.0,
     "int": 0,
-    "pbu": 14,
+    "pbu": 16,
     "qbh": 1,
     "fr": 0,
     "ff": 0
    }
-  },
-  "TK Keys": {
-   "rec": [
-    7,
-    60,
-    8.6,
-    22,
-    1
-   ]
   },
   "Ryan Scott": {
    "def": {
@@ -1085,34 +1085,6 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
-  "Javin Gordon": {
-   "rush": [
-    80,
-    390,
-    4.9,
-    24,
-    0
-   ],
-   "rec": [
-    8,
-    56,
-    7.0,
-    18,
-    0
-   ],
-   "def": {
-    "solo": 1,
-    "ast": 0,
-    "tot": 1,
-    "tfl": 0.0,
-    "sacks": 0.0,
-    "int": 0,
-    "pbu": 0,
-    "qbh": 0,
-    "fr": 0,
-    "ff": 0
-   }
-  },
   "Darryl Rivers": {
    "def": {
     "solo": 1,
@@ -1123,20 +1095,6 @@ window.SITE_AUTO.football = {
     "int": 0,
     "pbu": 0,
     "qbh": 0,
-    "fr": 0,
-    "ff": 0
-   }
-  },
-  "Amare Campbell": {
-   "def": {
-    "solo": 44,
-    "ast": 29,
-    "tot": 73,
-    "tfl": 12.0,
-    "sacks": 6.0,
-    "int": 0,
-    "pbu": 4,
-    "qbh": 1,
     "fr": 0,
     "ff": 0
    }
@@ -1169,12 +1127,40 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
+  "Javin Gordon": {
+   "rush": [
+    103,
+    504,
+    4.9,
+    24,
+    1
+   ],
+   "rec": [
+    11,
+    54,
+    4.9,
+    18,
+    0
+   ],
+   "def": {
+    "solo": 1,
+    "ast": 0,
+    "tot": 1,
+    "tfl": 0.0,
+    "sacks": 0.0,
+    "int": 0,
+    "pbu": 0,
+    "qbh": 0,
+    "fr": 0,
+    "ff": 0
+   }
+  },
   "Carson Gentle": {
    "def": {
     "solo": 5,
-    "ast": 5,
-    "tot": 10,
-    "tfl": 0.0,
+    "ast": 9,
+    "tot": 14,
+    "tfl": 0.5,
     "sacks": 0.0,
     "int": 0,
     "pbu": 0,
@@ -1185,8 +1171,8 @@ window.SITE_AUTO.football = {
   },
   "DeSean Bishop": {
    "rush": [
-    248,
-    1215,
+    251,
+    1234,
     4.9,
     59,
     13
@@ -1210,9 +1196,9 @@ window.SITE_AUTO.football = {
   },
   "Kayin Lee": {
    "def": {
-    "solo": 17,
-    "ast": 6,
-    "tot": 23,
+    "solo": 19,
+    "ast": 7,
+    "tot": 26,
     "tfl": 0.0,
     "sacks": 0.0,
     "int": 2,
@@ -1222,14 +1208,19 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
-  "Hunter Barnes": {
-   "rush": [
-    16,
-    88,
-    5.5,
-    38,
-    1
-   ]
+  "Amare Campbell": {
+   "def": {
+    "solo": 48,
+    "ast": 33,
+    "tot": 81,
+    "tfl": 12.0,
+    "sacks": 6.0,
+    "int": 0,
+    "pbu": 4,
+    "qbh": 1,
+    "fr": 0,
+    "ff": 0
+   }
   },
   "David Sanders Jr.": {
    "def": {
@@ -1259,11 +1250,29 @@ window.SITE_AUTO.football = {
     "ff": 0
    }
   },
+  "TK Keys": {
+   "rec": [
+    11,
+    116,
+    10.5,
+    22,
+    2
+   ]
+  },
+  "Hunter Barnes": {
+   "rush": [
+    19,
+    101,
+    5.3,
+    38,
+    1
+   ]
+  },
   "Tevis Metcalf": {
    "def": {
-    "solo": 5,
-    "ast": 2,
-    "tot": 7,
+    "solo": 9,
+    "ast": 3,
+    "tot": 12,
     "tfl": 0.0,
     "sacks": 0.0,
     "int": 1,
@@ -1312,9 +1321,9 @@ window.SITE_AUTO.football = {
   },
   "Edwin Spillman": {
    "def": {
-    "solo": 22,
-    "ast": 24,
-    "tot": 46,
+    "solo": 23,
+    "ast": 25,
+    "tot": 48,
     "tfl": 4.0,
     "sacks": 3.5,
     "int": 0,
@@ -1362,42 +1371,42 @@ window.SITE_AUTO.football = {
    "Interceptions"
   ],
   "players": {
-   "Xavier Gilliam": [
-    {
-     "stat": "Tackles for loss",
-     "rank": 34
-    },
-    {
-     "stat": "Sacks",
-     "rank": 38
-    }
-   ],
    "Arion Carter": [
     {
      "stat": "Tackles for loss",
-     "rank": 59
+     "rank": 54
+    }
+   ],
+   "Xavier Gilliam": [
+    {
+     "stat": "Tackles for loss",
+     "rank": 35
+    },
+    {
+     "stat": "Sacks",
+     "rank": 39
     }
    ],
    "Amare Campbell": [
     {
      "stat": "Tackles for loss",
-     "rank": 44
+     "rank": 46
     },
     {
      "stat": "Sacks",
-     "rank": 61
+     "rank": 62
     }
    ],
    "Mariyon Dye": [
     {
      "stat": "Sacks",
-     "rank": 61
+     "rank": 62
     }
    ],
    "Tyree Weathersby": [
     {
      "stat": "Sacks",
-     "rank": 38
+     "rank": 39
     }
    ],
    "Ty Redmond": [
@@ -1406,28 +1415,28 @@ window.SITE_AUTO.football = {
      "rank": 2
     }
    ],
+   "TJ Metcalf": [
+    {
+     "stat": "Interceptions",
+     "rank": 93
+    }
+   ],
+   "Kayin Lee": [
+    {
+     "stat": "Interceptions",
+     "rank": 93
+    }
+   ],
    "Dejuan Lane": [
     {
      "stat": "Interceptions",
      "rank": 2
     }
    ],
-   "TJ Metcalf": [
-    {
-     "stat": "Interceptions",
-     "rank": 90
-    }
-   ],
-   "Kayin Lee": [
-    {
-     "stat": "Interceptions",
-     "rank": 90
-    }
-   ],
    "Braylon Staley": [
     {
      "stat": "Receptions",
-     "rank": 94
+     "rank": 64
     }
    ],
    "DeSean Bishop": [
@@ -1648,12 +1657,7 @@ window.SITE_AUTO.football = {
  "espn": {
   "Iowa": {
    "tv": "ABC/ERADM/ESPN",
-   "kick": "2026-12-19T17:00Z",
-   "line": "TENN -4.5",
-   "ou": 36.5,
-   "ml": "-198",
-   "book": "Draft Kings",
-   "win": 61.2
+   "kick": "2026-12-19T17:00Z"
   }
  },
  "teamSheet": {
@@ -1673,7 +1677,7 @@ window.SITE_AUTO.football = {
     "ypg",
     "Total yards per game",
     "Total offense",
-    379.9,
+    381.2,
     67,
     10,
     false
@@ -1682,8 +1686,8 @@ window.SITE_AUTO.football = {
     "ypp",
     "Yards per play",
     "Total offense",
-    5.44,
-    99,
+    5.42,
+    100,
     11,
     false
    ],
@@ -1691,8 +1695,8 @@ window.SITE_AUTO.football = {
     "passYpg",
     "Passing yards per game",
     "Passing",
-    165.4,
-    125,
+    171.5,
+    120,
     16,
     false
    ],
@@ -1700,36 +1704,36 @@ window.SITE_AUTO.football = {
     "cmpPct",
     "Completion %",
     "Passing",
-    64.0,
-    49,
-    10,
+    63.3,
+    62,
+    11,
     false
    ],
    [
     "ypa",
     "Yards per pass attempt",
     "Passing",
-    6.68,
-    112,
-    14,
+    6.5,
+    114,
+    15,
     false
    ],
    [
     "passTD",
     "Passing TDs",
     "Passing",
-    14.0,
-    101,
-    12,
+    16.0,
+    79,
+    11,
     false
    ],
    [
     "intThrown",
     "Interceptions thrown",
     "Passing",
-    6.0,
-    28,
-    3,
+    7.0,
+    34,
+    4,
     true
    ],
    [
@@ -1737,7 +1741,7 @@ window.SITE_AUTO.football = {
     "Sacks allowed",
     "Passing",
     25.0,
-    78,
+    77,
     7,
     true
    ],
@@ -1745,8 +1749,8 @@ window.SITE_AUTO.football = {
     "rushYpg",
     "Rushing yards per game",
     "Rushing",
-    214.5,
-    11,
+    209.7,
+    12,
     1,
     false
    ],
@@ -1754,8 +1758,8 @@ window.SITE_AUTO.football = {
     "ypc",
     "Yards per carry",
     "Rushing",
-    4.76,
-    41,
+    4.77,
+    37,
     3,
     false
    ],
@@ -1763,8 +1767,8 @@ window.SITE_AUTO.football = {
     "rushTD",
     "Rushing TDs",
     "Rushing",
-    26.0,
-    28,
+    27.0,
+    26,
     3,
     false
    ],
@@ -1772,8 +1776,8 @@ window.SITE_AUTO.football = {
     "recPg",
     "Receptions per game",
     "Receiving",
-    15.8,
-    109,
+    16.7,
+    102,
     16,
     false
    ],
@@ -1781,8 +1785,8 @@ window.SITE_AUTO.football = {
     "ypr",
     "Yards per reception",
     "Receiving",
-    10.45,
-    123,
+    10.28,
+    124,
     16,
     false
    ],
@@ -1790,26 +1794,26 @@ window.SITE_AUTO.football = {
     "fdPg",
     "First downs per game",
     "Downs",
-    21.0,
-    43,
-    6,
+    21.1,
+    44,
+    7,
     false
    ],
    [
     "thirdPct",
     "3rd down conversion %",
     "Downs",
-    36.0,
-    103,
-    15,
+    36.8,
+    96,
+    14,
     false
    ],
    [
     "fourthPct",
     "4th down conversion %",
     "Downs",
-    68.2,
-    18,
+    66.7,
+    19,
     3,
     false
    ],
@@ -1817,17 +1821,17 @@ window.SITE_AUTO.football = {
     "penYpg",
     "Penalty yards per game",
     "Downs",
-    60.2,
-    98,
-    11,
+    57.8,
+    90,
+    9,
     true
    ],
    [
     "top",
     "Time of possession per game (min)",
     "Downs",
-    32.2,
-    17,
+    32.0,
+    20,
     4,
     false
    ],
@@ -1835,9 +1839,9 @@ window.SITE_AUTO.football = {
     "toLost",
     "Turnovers lost",
     "Downs",
-    15.0,
-    61,
-    4,
+    18.0,
+    95,
+    9,
     true
    ],
    [
@@ -1853,8 +1857,8 @@ window.SITE_AUTO.football = {
     "oypg",
     "Yards allowed per game",
     "Yards allowed",
-    276.2,
-    7,
+    280.2,
+    9,
     3,
     true
    ],
@@ -1862,8 +1866,8 @@ window.SITE_AUTO.football = {
     "oypp",
     "Yards per play allowed",
     "Yards allowed",
-    4.53,
-    10,
+    4.58,
+    11,
     4,
     true
    ],
@@ -1871,16 +1875,16 @@ window.SITE_AUTO.football = {
     "othirdPct",
     "Opponent 3rd down %",
     "Yards allowed",
-    30.6,
+    30.9,
     8,
-    2,
+    3,
     true
    ],
    [
     "oPassYpg",
     "Passing yards allowed per game",
     "Pass defense",
-    169.6,
+    170.2,
     11,
     2,
     true
@@ -1889,8 +1893,8 @@ window.SITE_AUTO.football = {
     "oCmpPct",
     "Opponent completion %",
     "Pass defense",
-    61.6,
-    72,
+    60.9,
+    66,
     7,
     true
    ],
@@ -1898,9 +1902,9 @@ window.SITE_AUTO.football = {
     "defInt",
     "Interceptions",
     "Pass defense",
-    11.0,
-    31,
-    5,
+    12.0,
+    20,
+    3,
     false
    ],
    [
@@ -1916,8 +1920,8 @@ window.SITE_AUTO.football = {
     "oRushYpg",
     "Rushing yards allowed per game",
     "Run defense",
-    106.6,
-    17,
+    110.0,
+    18,
     5,
     true
    ],
@@ -1925,16 +1929,16 @@ window.SITE_AUTO.football = {
     "oYpc",
     "Yards per carry allowed",
     "Run defense",
-    3.53,
-    29,
-    7,
+    3.56,
+    31,
+    8,
     true
    ],
    [
     "tfl",
     "Tackles for loss",
     "Run defense",
-    94.0,
+    96.0,
     6,
     1,
     false
@@ -1943,17 +1947,17 @@ window.SITE_AUTO.football = {
     "takeaways",
     "Takeaways",
     "Run defense",
-    22.0,
-    9,
-    2,
+    24.0,
+    6,
+    1,
     false
    ],
    [
     "toMargin",
     "Turnover margin",
     "Run defense",
-    7.0,
-    18,
+    6.0,
+    23,
     3,
     false
    ],
@@ -1961,8 +1965,8 @@ window.SITE_AUTO.football = {
     "krAvg",
     "Kick return average",
     "Returning",
-    16.2,
-    125,
+    15.4,
+    130,
     16,
     false
    ],
@@ -1970,9 +1974,9 @@ window.SITE_AUTO.football = {
     "prAvg",
     "Punt return average",
     "Returning",
-    11.3,
-    39,
-    7,
+    10.0,
+    56,
+    9,
     false
    ],
    [
@@ -1989,15 +1993,15 @@ window.SITE_AUTO.football = {
    "kicking": [
     [
      "Field Goal Made",
-     "24"
-    ],
-    [
-     "Field Goal Attempts",
      "25"
     ],
     [
+     "Field Goal Attempts",
+     "28"
+    ],
+    [
      "Field Goal Percentage",
-     "96.0"
+     "89.3"
     ],
     [
      "Long Field Goal Made",
@@ -2013,11 +2017,11 @@ window.SITE_AUTO.football = {
     ],
     [
      "Field Goal Attempts 30-39",
-     "9"
+     "10"
     ],
     [
      "Field Goal Attempts 40-49",
-     "7"
+     "9"
     ],
     [
      "Field Goal Attempts 50+",
@@ -2025,11 +2029,11 @@ window.SITE_AUTO.football = {
     ],
     [
      "Extra Points Made",
-     "41"
+     "44"
     ],
     [
      "Extra Point Attempts",
-     "41"
+     "44"
     ],
     [
      "Extra Point Percentage",
@@ -2049,7 +2053,7 @@ window.SITE_AUTO.football = {
     ],
     [
      "Field Goals Made 40-49",
-     "7"
+     "8"
     ],
     [
      "Field Goals Made 50+",
@@ -2057,15 +2061,15 @@ window.SITE_AUTO.football = {
     ],
     [
      "Total Kicking Points",
-     "113"
+     "119"
     ],
     [
      "Team Games Played",
-     "12"
+     "13"
     ],
     [
      "Touchback Percentage",
-     "83"
+     "81"
     ],
     [
      "Average Kickoff Return Yards",
@@ -2085,17 +2089,17 @@ window.SITE_AUTO.football = {
     ],
     [
      "FG: Good-Attempts",
-     "24-25"
+     "25-28"
     ]
    ],
    "punting": [
     [
      "Punts",
-     "53"
+     "57"
     ],
     [
      "Punt Yards",
-     "2,316"
+     "2,475"
     ],
     [
      "Long Punt",
@@ -2103,11 +2107,11 @@ window.SITE_AUTO.football = {
     ],
     [
      "Gross Average Punt Yards",
-     "43.7"
+     "43.4"
     ],
     [
      "Net Average Punt Yards",
-     "43.7"
+     "43.4"
     ],
     [
      "Punts Blocked",
@@ -2115,7 +2119,7 @@ window.SITE_AUTO.football = {
     ],
     [
      "Punts Inside 20",
-     "26"
+     "28"
     ],
     [
      "Touchbacks",
@@ -2123,11 +2127,11 @@ window.SITE_AUTO.football = {
     ],
     [
      "Fair Catches",
-     "26"
+     "27"
     ],
     [
      "Punt Returns",
-     "11"
+     "13"
     ],
     [
      "Punt Return Yards",
@@ -2139,11 +2143,11 @@ window.SITE_AUTO.football = {
     ],
     [
      "Team Games Played",
-     "12"
+     "13"
     ],
     [
      "Punt: Total Yards",
-     "53-2,316"
+     "57-2,475"
     ]
    ]
   }
@@ -3637,6 +3641,1190 @@ window.SITE_AUTO.football = {
    ]
   ]
  },
+ "box": {
+  "Iowa": {
+   "id": "401874296",
+   "venue": "Neyland Stadium",
+   "attendance": 101915,
+   "teams": [
+    {
+     "abbr": "TENN",
+     "name": "Tennessee",
+     "home": true,
+     "score": "24",
+     "lines": [
+      "0",
+      "7",
+      "10",
+      "7"
+     ]
+    },
+    {
+     "abbr": "IOWA",
+     "name": "Iowa",
+     "home": false,
+     "score": "25",
+     "lines": [
+      "9",
+      "7",
+      "0",
+      "9"
+     ]
+    }
+   ],
+   "stats": {
+    "IOWA": [
+     [
+      "1st Downs",
+      "16"
+     ],
+     [
+      "3rd down efficiency",
+      "5-15"
+     ],
+     [
+      "4th down efficiency",
+      "0-0"
+     ],
+     [
+      "Total Yards",
+      "328"
+     ],
+     [
+      "Passing",
+      "177"
+     ],
+     [
+      "Comp/Att",
+      "12/24"
+     ],
+     [
+      "Yards per pass",
+      "7.4"
+     ],
+     [
+      "Rushing",
+      "151"
+     ],
+     [
+      "Rushing Attempts",
+      "40"
+     ],
+     [
+      "Yards per rush",
+      "3.8"
+     ],
+     [
+      "Penalties",
+      "5-50"
+     ],
+     [
+      "Turnovers",
+      "2"
+     ],
+     [
+      "Fumbles lost",
+      "1"
+     ],
+     [
+      "Interceptions thrown",
+      "1"
+     ],
+     [
+      "Possession",
+      "30:08"
+     ]
+    ],
+    "TENN": [
+     [
+      "1st Downs",
+      "22"
+     ],
+     [
+      "3rd down efficiency",
+      "8-18"
+     ],
+     [
+      "4th down efficiency",
+      "1-2"
+     ],
+     [
+      "Total Yards",
+      "397"
+     ],
+     [
+      "Passing",
+      "245"
+     ],
+     [
+      "Comp/Att",
+      "27/46"
+     ],
+     [
+      "Yards per pass",
+      "5.3"
+     ],
+     [
+      "Rushing",
+      "152"
+     ],
+     [
+      "Rushing Attempts",
+      "31"
+     ],
+     [
+      "Yards per rush",
+      "4.9"
+     ],
+     [
+      "Penalties",
+      "3-28"
+     ],
+     [
+      "Turnovers",
+      "3"
+     ],
+     [
+      "Fumbles lost",
+      "2"
+     ],
+     [
+      "Interceptions thrown",
+      "1"
+     ],
+     [
+      "Possession",
+      "29:52"
+     ]
+    ]
+   },
+   "players": {
+    "IOWA": {
+     "passing": {
+      "labels": [
+       "C/ATT",
+       "YDS",
+       "AVG",
+       "TD",
+       "INT",
+       "QBR"
+      ],
+      "rows": [
+       [
+        "Hank Brown",
+        "12/24",
+        "177",
+        "7.4",
+        "1",
+        "1",
+        "79.3"
+       ]
+      ]
+     },
+     "rushing": {
+      "labels": [
+       "CAR",
+       "YDS",
+       "AVG",
+       "TD",
+       "LONG"
+      ],
+      "rows": [
+       [
+        "L.J. Phillips Jr.",
+        "22",
+        "109",
+        "5.0",
+        "1",
+        "50"
+       ],
+       [
+        "Hank Brown",
+        "6",
+        "32",
+        "5.3",
+        "1",
+        "17"
+       ],
+       [
+        "Evan James",
+        "2",
+        "11",
+        "5.5",
+        "0",
+        "6"
+       ],
+       [
+        "Braeden Jackson",
+        "3",
+        "2",
+        "0.7",
+        "0",
+        "1"
+       ],
+       [
+        "Xavier Williams",
+        "1",
+        "1",
+        "1.0",
+        "0",
+        "1"
+       ],
+       [
+        "Tony Diaz",
+        "2",
+        "1",
+        "0.5",
+        "0",
+        "1"
+       ],
+       [
+        " Team",
+        "4",
+        "-5",
+        "-1.3",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "receiving": {
+      "labels": [
+       "REC",
+       "YDS",
+       "AVG",
+       "TD",
+       "LONG"
+      ],
+      "rows": [
+       [
+        "Reece Vander Zee",
+        "3",
+        "49",
+        "16.3",
+        "0",
+        "31"
+       ],
+       [
+        "Tony Diaz",
+        "3",
+        "47",
+        "15.7",
+        "1",
+        "32"
+       ],
+       [
+        "DJ Vonnahme",
+        "3",
+        "39",
+        "13.0",
+        "0",
+        "27"
+       ],
+       [
+        "Braeden Jackson",
+        "1",
+        "34",
+        "34.0",
+        "0",
+        "34"
+       ],
+       [
+        "Zach Ortwerth",
+        "1",
+        "7",
+        "7.0",
+        "0",
+        "7"
+       ],
+       [
+        "Xavier Williams",
+        "1",
+        "1",
+        "1.0",
+        "0",
+        "1"
+       ]
+      ]
+     },
+     "fumbles": {
+      "labels": [
+       "FUM",
+       "LOST",
+       "REC"
+      ],
+      "rows": [
+       [
+        "L.J. Phillips Jr.",
+        "1",
+        "1",
+        "0"
+       ],
+       [
+        "Hank Brown",
+        "1",
+        "0",
+        "0"
+       ],
+       [
+        "Evan James",
+        "1",
+        "0",
+        "0"
+       ],
+       [
+        "Brevin Doll",
+        "0",
+        "0",
+        "1"
+       ],
+       [
+        "Kahmari Brown",
+        "0",
+        "0",
+        "1"
+       ]
+      ]
+     },
+     "defensive": {
+      "labels": [
+       "TOT",
+       "SOLO",
+       "SACKS",
+       "TFL",
+       "PD",
+       "QB HUR",
+       "TD"
+      ],
+      "rows": [
+       [
+        "Cam Buffington",
+        "18",
+        "5",
+        "0",
+        "1",
+        "0",
+        "1",
+        "0"
+       ],
+       [
+        "Zach Lutmer",
+        "13",
+        "8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Jayden Montgomery",
+        "10",
+        "2",
+        "0",
+        "1",
+        "1",
+        "0",
+        "0"
+       ],
+       [
+        "Anthony Hawkins",
+        "6",
+        "4",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+       ],
+       [
+        "Landyn Van Kekerix",
+        "5",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Deshaun Lee",
+        "4",
+        "2",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0"
+       ],
+       [
+        "Jaylen Watson",
+        "3",
+        "3",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Jacob Wallace",
+        "3",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Kenneth Merrieweather",
+        "3",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Bryce Hawthorne",
+        "2",
+        "2",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+       ],
+       [
+        "Drew Campbell",
+        "2",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Zach Ortwerth",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Reece Vander Zee",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Iose Epenesa",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Brevin Doll",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Rashad Godfrey Jr.",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Darion Jones",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Tony Diaz",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Will Hubert",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Kahmari Brown",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+       ]
+      ]
+     },
+     "interceptions": {
+      "labels": [
+       "INT",
+       "YDS",
+       "TD"
+      ],
+      "rows": [
+       [
+        "Deshaun Lee",
+        "1",
+        "7",
+        "0"
+       ]
+      ]
+     },
+     "kickReturns": {
+      "labels": [
+       "NO",
+       "YDS",
+       "AVG",
+       "LONG",
+       "TD"
+      ],
+      "rows": [
+       [
+        "Xavier Williams",
+        "1",
+        "19",
+        "19.0",
+        "19",
+        "0"
+       ]
+      ]
+     },
+     "puntReturns": {
+      "labels": [
+       "NO",
+       "YDS",
+       "AVG",
+       "LONG",
+       "TD"
+      ],
+      "rows": [
+       [
+        "Evan James",
+        "2",
+        "0",
+        "0.0",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "kicking": {
+      "labels": [
+       "FG",
+       "PCT",
+       "LONG",
+       "XP",
+       "PTS"
+      ],
+      "rows": [
+       [
+        "Caden Buhr",
+        "2/3",
+        "67.0",
+        "45",
+        "1/2",
+        "7"
+       ]
+      ]
+     },
+     "punting": {
+      "labels": [
+       "NO",
+       "YDS",
+       "AVG",
+       "TB",
+       "In 20",
+       "LONG"
+      ],
+      "rows": [
+       [
+        "Boston Everitt",
+        "4",
+        "184",
+        "46.0",
+        "0",
+        "1",
+        "56"
+       ],
+       [
+        "Hank Brown",
+        "1",
+        "5",
+        "5.0",
+        "0",
+        "0",
+        "5"
+       ]
+      ]
+     }
+    },
+    "TENN": {
+     "passing": {
+      "labels": [
+       "C/ATT",
+       "YDS",
+       "AVG",
+       "TD",
+       "INT",
+       "QBR"
+      ],
+      "rows": [
+       [
+        "George MacIntyre",
+        "27/46",
+        "245",
+        "5.3",
+        "2",
+        "1",
+        "60.6"
+       ]
+      ]
+     },
+     "rushing": {
+      "labels": [
+       "CAR",
+       "YDS",
+       "AVG",
+       "TD",
+       "LONG"
+      ],
+      "rows": [
+       [
+        "Javin Gordon",
+        "23",
+        "114",
+        "5.0",
+        "1",
+        "14"
+       ],
+       [
+        "DeSean Bishop",
+        "3",
+        "19",
+        "6.3",
+        "0",
+        "13"
+       ],
+       [
+        "Hunter Barnes",
+        "3",
+        "13",
+        "4.3",
+        "0",
+        "10"
+       ],
+       [
+        "George MacIntyre",
+        "1",
+        "7",
+        "7.0",
+        "0",
+        "7"
+       ],
+       [
+        "Braylon Staley",
+        "1",
+        "-1",
+        "-1.0",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "receiving": {
+      "labels": [
+       "REC",
+       "YDS",
+       "AVG",
+       "TD",
+       "LONG"
+      ],
+      "rows": [
+       [
+        "Radarious Jackson",
+        "5",
+        "84",
+        "16.8",
+        "0",
+        "51"
+       ],
+       [
+        "Braylon Staley",
+        "9",
+        "79",
+        "8.8",
+        "1",
+        "22"
+       ],
+       [
+        "TK Keys",
+        "4",
+        "56",
+        "14.0",
+        "1",
+        "18"
+       ],
+       [
+        "DaSaahn Brame",
+        "5",
+        "24",
+        "4.8",
+        "0",
+        "8"
+       ],
+       [
+        "Trent Thomas",
+        "1",
+        "4",
+        "4.0",
+        "0",
+        "4"
+       ],
+       [
+        "Javin Gordon",
+        "3",
+        "-2",
+        "-0.7",
+        "0",
+        "2"
+       ]
+      ]
+     },
+     "fumbles": {
+      "labels": [
+       "FUM",
+       "LOST",
+       "REC"
+      ],
+      "rows": [
+       [
+        "George MacIntyre",
+        "1",
+        "1",
+        "0"
+       ],
+       [
+        "Qua Moss",
+        "1",
+        "1",
+        "0"
+       ],
+       [
+        "Jordan Norman",
+        "0",
+        "0",
+        "1"
+       ]
+      ]
+     },
+     "defensive": {
+      "labels": [
+       "TOT",
+       "SOLO",
+       "SACKS",
+       "TFL",
+       "PD",
+       "QB HUR",
+       "TD"
+      ],
+      "rows": [
+       [
+        "Arion Carter",
+        "9",
+        "2",
+        "0",
+        "0.5",
+        "1",
+        "1",
+        "0"
+       ],
+       [
+        "Amare Campbell",
+        "8",
+        "4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Tevis Metcalf",
+        "5",
+        "4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Dejuan Lane",
+        "5",
+        "2",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+       ],
+       [
+        "Xavier Gilliam",
+        "5",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "TJ Metcalf",
+        "5",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+       ],
+       [
+        "Ty Redmond",
+        "4",
+        "4",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0"
+       ],
+       [
+        "Carson Gentle",
+        "4",
+        "0",
+        "0",
+        "0.5",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Kayin Lee",
+        "3",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "JJ Finch",
+        "3",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Nathan Robinson",
+        "2",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Edwin Spillman",
+        "2",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Jordan Norman",
+        "2",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+       ],
+       [
+        "Joel Wyatt",
+        "2",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Daevin Hobbs",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "DaSaahn Brame",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "DJ Burks",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+       ],
+       [
+        "Mariyon Dye",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+       ]
+      ]
+     },
+     "interceptions": {
+      "labels": [
+       "INT",
+       "YDS",
+       "TD"
+      ],
+      "rows": [
+       [
+        "Dejuan Lane",
+        "1",
+        "-2",
+        "0"
+       ]
+      ]
+     },
+     "kickReturns": {
+      "labels": [
+       "NO",
+       "YDS",
+       "AVG",
+       "LONG",
+       "TD"
+      ],
+      "rows": [
+       [
+        "Ian Duarte",
+        "1",
+        "9",
+        "9.0",
+        "9",
+        "0"
+       ]
+      ]
+     },
+     "puntReturns": {
+      "labels": [
+       "NO",
+       "YDS",
+       "AVG",
+       "LONG",
+       "TD"
+      ],
+      "rows": [
+       [
+        "Qua Moss",
+        "2",
+        "-4",
+        "-2.0",
+        "1",
+        "0"
+       ]
+      ]
+     },
+     "kicking": {
+      "labels": [
+       "FG",
+       "PCT",
+       "LONG",
+       "XP",
+       "PTS"
+      ],
+      "rows": [
+       [
+        "Cooper Ranvier",
+        "1/3",
+        "33.0",
+        "49",
+        "3/3",
+        "6"
+       ]
+      ]
+     },
+     "punting": {
+      "labels": [
+       "NO",
+       "YDS",
+       "AVG",
+       "TB",
+       "In 20",
+       "LONG"
+      ],
+      "rows": [
+       [
+        "Jackson Ross",
+        "4",
+        "159",
+        "39.8",
+        "0",
+        "2",
+        "44"
+       ]
+      ]
+     }
+    }
+   },
+   "scoring": [
+    [
+     1,
+     "11:43",
+     "IOWA",
+     "Caden Buhr 31 Yd Field Goal  ",
+     3,
+     0
+    ],
+    [
+     1,
+     "5:56",
+     "IOWA",
+     "L.J. Phillips Jr. 15 Yd Run (Caden Buhr PAT failed)",
+     9,
+     0
+    ],
+    [
+     2,
+     "14:17",
+     "IOWA",
+     "Tony Diaz 32 Yd pass from Hank Brown (Caden Buhr Kick)",
+     16,
+     0
+    ],
+    [
+     2,
+     "9:25",
+     "TENN",
+     "TK Keys 18 Yd pass from George MacIntyre (Cooper Ranvier Kick)",
+     16,
+     7
+    ],
+    [
+     3,
+     "4:49",
+     "TENN",
+     "Cooper Ranvier 49 Yd Field Goal  ",
+     16,
+     10
+    ],
+    [
+     3,
+     "2:52",
+     "TENN",
+     "Javin Gordon 14 Yd Run (Cooper Ranvier Kick)",
+     16,
+     17
+    ],
+    [
+     4,
+     "11:05",
+     "IOWA",
+     "Caden Buhr 45 Yd Field Goal  ",
+     19,
+     17
+    ],
+    [
+     4,
+     "7:39",
+     "TENN",
+     "Braylon Staley 22 Yd pass from George MacIntyre (Cooper Ranvier Kick)",
+     19,
+     24
+    ],
+    [
+     4,
+     "2:35",
+     "IOWA",
+     "Hank Brown 17 Yd Run, fumbled and recovered in end zone for TD (Two-Point Pass Conversion Failed)",
+     25,
+     24
+    ]
+   ]
+  }
+ },
  "fpi": {
   "Arkansas": [
    3.8,
@@ -3721,13595 +4909,6 @@ window.SITE_AUTO.football = {
   "     PEAR probe saved to tools/cache/pear-probe.json",
   "OK   FPI ratings and ranks for the SEC (CFBD)"
  ],
- "box": {
-  "Furman": {
-   "id": "401856666",
-   "venue": "Neyland Stadium",
-   "attendance": 101915,
-   "teams": [
-    {
-     "abbr": "TENN",
-     "name": "Tennessee",
-     "home": true,
-     "score": "56",
-     "lines": [
-      "7",
-      "21",
-      "21",
-      "7"
-     ]
-    },
-    {
-     "abbr": "FUR",
-     "name": "Furman",
-     "home": false,
-     "score": "9",
-     "lines": [
-      "0",
-      "0",
-      "3",
-      "6"
-     ]
-    }
-   ],
-   "stats": {
-    "FUR": [
-     [
-      "1st Downs",
-      "10"
-     ],
-     [
-      "3rd down efficiency",
-      "4-15"
-     ],
-     [
-      "4th down efficiency",
-      "0-2"
-     ],
-     [
-      "Total Yards",
-      "220"
-     ],
-     [
-      "Passing",
-      "43"
-     ],
-     [
-      "Comp/Att",
-      "11/22"
-     ],
-     [
-      "Yards per pass",
-      "2.0"
-     ],
-     [
-      "Rushing",
-      "177"
-     ],
-     [
-      "Rushing Attempts",
-      "36"
-     ],
-     [
-      "Yards per rush",
-      "4.9"
-     ],
-     [
-      "Penalties",
-      "5-45"
-     ],
-     [
-      "Turnovers",
-      "0"
-     ],
-     [
-      "Fumbles lost",
-      "0"
-     ],
-     [
-      "Interceptions thrown",
-      "0"
-     ],
-     [
-      "Possession",
-      "27:51"
-     ]
-    ],
-    "TENN": [
-     [
-      "1st Downs",
-      "29"
-     ],
-     [
-      "3rd down efficiency",
-      "5-11"
-     ],
-     [
-      "4th down efficiency",
-      "2-3"
-     ],
-     [
-      "Total Yards",
-      "638"
-     ],
-     [
-      "Passing",
-      "309"
-     ],
-     [
-      "Comp/Att",
-      "21/27"
-     ],
-     [
-      "Yards per pass",
-      "11.4"
-     ],
-     [
-      "Rushing",
-      "329"
-     ],
-     [
-      "Rushing Attempts",
-      "47"
-     ],
-     [
-      "Yards per rush",
-      "7.0"
-     ],
-     [
-      "Penalties",
-      "7-60"
-     ],
-     [
-      "Turnovers",
-      "2"
-     ],
-     [
-      "Fumbles lost",
-      "2"
-     ],
-     [
-      "Interceptions thrown",
-      "0"
-     ],
-     [
-      "Possession",
-      "32:09"
-     ]
-    ]
-   },
-   "players": {
-    "FUR": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "Jake Garcia",
-        "8/17",
-        "36",
-        "2.1",
-        "0",
-        "0",
-        "--"
-       ],
-       [
-        "Connor Ackerley",
-        "3/5",
-        "7",
-        "1.4",
-        "0",
-        "0",
-        "--"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Isaiah Davis",
-        "8",
-        "113",
-        "14.1",
-        "1",
-        "34"
-       ],
-       [
-        "Jerrod Williams Jr.",
-        "1",
-        "20",
-        "20.0",
-        "0",
-        "20"
-       ],
-       [
-        "CJ Nettles",
-        "4",
-        "15",
-        "3.8",
-        "0",
-        "7"
-       ],
-       [
-        "Emmett Grzebin",
-        "3",
-        "13",
-        "4.3",
-        "0",
-        "7"
-       ],
-       [
-        "Ben Croasdale",
-        "2",
-        "7",
-        "3.5",
-        "0",
-        "4"
-       ],
-       [
-        "C.J. Stokes",
-        "2",
-        "5",
-        "2.5",
-        "0",
-        "6"
-       ],
-       [
-        "Connor Ackerley",
-        "2",
-        "3",
-        "1.5",
-        "0",
-        "4"
-       ],
-       [
-        "Jake Garcia",
-        "12",
-        "2",
-        "0.2",
-        "0",
-        "17"
-       ],
-       [
-        "Daniel Haughton",
-        "1",
-        "1",
-        "1.0",
-        "0",
-        "1"
-       ],
-       [
-        " Team",
-        "1",
-        "-2",
-        "-2.0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Daniel Haughton",
-        "4",
-        "13",
-        "3.3",
-        "0",
-        "9"
-       ],
-       [
-        "Preston Ross",
-        "2",
-        "11",
-        "5.5",
-        "0",
-        "6"
-       ],
-       [
-        "CJ Nettles",
-        "0",
-        "9",
-        "0.0",
-        "0",
-        "9"
-       ],
-       [
-        "Ethan Harris",
-        "1",
-        "6",
-        "6.0",
-        "0",
-        "6"
-       ],
-       [
-        "Devin Hester Jr.",
-        "1",
-        "3",
-        "3.0",
-        "0",
-        "3"
-       ],
-       [
-        "Isaiah Davis",
-        "1",
-        "3",
-        "3.0",
-        "0",
-        "3"
-       ],
-       [
-        "Connor Morin",
-        "1",
-        "1",
-        "1.0",
-        "0",
-        "1"
-       ],
-       [
-        "C.J. Stokes",
-        "1",
-        "-3",
-        "-3.0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        "Jake Garcia",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Ryan Earl",
-        "0",
-        "0",
-        "1"
-       ],
-       [
-        "Eli Lipscomb",
-        "0",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Braylon Peebles",
-        "9",
-        "4",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Miller",
-        "7",
-        "5",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Eli Lipscomb",
-        "6",
-        "2",
-        "1",
-        "2",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Billy Lewis",
-        "6",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Joshua Tarver",
-        "5",
-        "4",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "AK Burrell",
-        "5",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Caleb Ellison",
-        "5",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ryan Earl",
-        "4",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Raleigh Herbert",
-        "4",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Javaris Jones",
-        "3",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Malaki Dobbins",
-        "3",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Caleb Easterling",
-        "3",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ethan Washington",
-        "3",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Demetrius Baldwin",
-        "3",
-        "0",
-        "0",
-        "0.5",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Aaron Davis",
-        "2",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Michael Woods Jr.",
-        "2",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Trae Williams",
-        "2",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Garrison Butler",
-        "2",
-        "1",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Joshua Stoneking",
-        "2",
-        "1",
-        "0",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Tanner Schuck",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Bruce Knauber",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Johnny Okolo",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Caldwell Bussey",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Trevor Short",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "kickReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Joshua Tarver",
-        "1",
-        "19",
-        "19.0",
-        "19",
-        "0"
-       ],
-       [
-        "Devin Hester Jr.",
-        "1",
-        "16",
-        "16.0",
-        "16",
-        "0"
-       ],
-       [
-        "Caleb Easterling",
-        "1",
-        "16",
-        "16.0",
-        "16",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Nathan Chapman",
-        "1/1",
-        "100.0",
-        "50",
-        "0/0",
-        "3"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "William Pendergrass",
-        "6",
-        "247",
-        "41.2",
-        "1",
-        "1",
-        "47"
-       ],
-       [
-        "Dylan Gomez",
-        "2",
-        "86",
-        "43.0",
-        "0",
-        "0",
-        "48"
-       ]
-      ]
-     }
-    },
-    "TENN": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "Faizon Brandon",
-        "13/17",
-        "226",
-        "13.3",
-        "3",
-        "0",
-        "86.9"
-       ],
-       [
-        "George MacIntyre",
-        "5/7",
-        "56",
-        "8.0",
-        "1",
-        "0",
-        "33.3"
-       ],
-       [
-        "Ryan Staub",
-        "3/3",
-        "27",
-        "9.0",
-        "0",
-        "0",
-        "24.5"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "DeSean Bishop",
-        "14",
-        "97",
-        "6.9",
-        "1",
-        "20"
-       ],
-       [
-        "Justin Baker",
-        "3",
-        "89",
-        "29.7",
-        "1",
-        "73"
-       ],
-       [
-        "Faizon Brandon",
-        "10",
-        "68",
-        "6.8",
-        "2",
-        "22"
-       ],
-       [
-        "Javin Gordon",
-        "10",
-        "47",
-        "4.7",
-        "0",
-        "24"
-       ],
-       [
-        "Daune Morris",
-        "5",
-        "20",
-        "4.0",
-        "0",
-        "8"
-       ],
-       [
-        "Hunter Barnes",
-        "4",
-        "12",
-        "3.0",
-        "0",
-        "6"
-       ],
-       [
-        " Team",
-        "1",
-        "-4",
-        "-4.0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Mike Matthews",
-        "4",
-        "132",
-        "33.0",
-        "2",
-        "57"
-       ],
-       [
-        "Radarious Jackson",
-        "3",
-        "38",
-        "12.7",
-        "0",
-        "25"
-       ],
-       [
-        "TK Keys",
-        "2",
-        "29",
-        "14.5",
-        "1",
-        "22"
-       ],
-       [
-        "Travis Smith Jr.",
-        "2",
-        "22",
-        "11.0",
-        "0",
-        "15"
-       ],
-       [
-        "Javin Gordon",
-        "1",
-        "18",
-        "18.0",
-        "0",
-        "18"
-       ],
-       [
-        "Ethan Davis",
-        "1",
-        "17",
-        "17.0",
-        "1",
-        "17"
-       ],
-       [
-        "Nathan Roberts",
-        "2",
-        "16",
-        "8.0",
-        "0",
-        "11"
-       ],
-       [
-        "Trent Thomas",
-        "2",
-        "13",
-        "6.5",
-        "0",
-        "7"
-       ],
-       [
-        "Deon Hardin",
-        "1",
-        "11",
-        "11.0",
-        "0",
-        "11"
-       ],
-       [
-        "Braylon Staley",
-        "2",
-        "8",
-        "4.0",
-        "0",
-        "5"
-       ],
-       [
-        "Tyreek King",
-        "1",
-        "5",
-        "5.0",
-        "0",
-        "5"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        " Team",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "DeSean Bishop",
-        "1",
-        "1",
-        "0"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Xavier Gilliam",
-        "6",
-        "5",
-        "3",
-        "5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Amare Campbell",
-        "6",
-        "4",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jeremiah Telander",
-        "5",
-        "2",
-        "0",
-        "0",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "Qua Moss",
-        "3",
-        "3",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jadon Perlotte",
-        "3",
-        "2",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ryan Scott",
-        "3",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "TJ White",
-        "3",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Edwin Spillman",
-        "2",
-        "2",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Tevis Metcalf",
-        "2",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Isaiah Hardge",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Nathan Robinson",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Tre Poteat III",
-        "2",
-        "1",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Dereon Albert",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Tyree Weathersby",
-        "1",
-        "1",
-        "1",
-        "1",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "Hezekiah Harris",
-        "1",
-        "1",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Mariyon Dye",
-        "1",
-        "1",
-        "1",
-        "1",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "DJ Burks",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "TJ Metcalf",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Norman",
-        "1",
-        "1",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Kedric Golston II",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Dylan Lewis",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Darryl Rivers",
-        "1",
-        "1",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jamyan Theodore",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Dejuan Lane",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ty Redmond",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Burns",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Daevin Hobbs",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ]
-      ]
-     },
-     "kickReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Daune Morris",
-        "1",
-        "23",
-        "23.0",
-        "23",
-        "0"
-       ],
-       [
-        "Joakim Dodson",
-        "1",
-        "20",
-        "20.0",
-        "20",
-        "0"
-       ]
-      ]
-     },
-     "puntReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Qua Moss",
-        "1",
-        "12",
-        "12.0",
-        "12",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Cooper Ranvier",
-        "0/0",
-        "0.0",
-        "0",
-        "7/7",
-        "7"
-       ],
-       [
-        "Josh Turbyville",
-        "0/0",
-        "0.0",
-        "0",
-        "1/1",
-        "1"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Jackson Ross",
-        "2",
-        "89",
-        "44.5",
-        "0",
-        "1",
-        "52"
-       ]
-      ]
-     }
-    }
-   },
-   "scoring": [
-    [
-     1,
-     "10:42",
-     "TENN",
-     "Ethan Davis 17 Yd pass from Faizon Brandon (Cooper Ranvier Kick)",
-     0,
-     7
-    ],
-    [
-     2,
-     "11:14",
-     "TENN",
-     "Faizon Brandon 6 Yd Run (Cooper Ranvier Kick)",
-     0,
-     14
-    ],
-    [
-     2,
-     "3:05",
-     "TENN",
-     "DeSean Bishop 1 Yd Run (Cooper Ranvier Kick)",
-     0,
-     21
-    ],
-    [
-     2,
-     "0:17",
-     "TENN",
-     "Faizon Brandon 7 Yd Run (Cooper Ranvier Kick)",
-     0,
-     28
-    ],
-    [
-     3,
-     "13:54",
-     "TENN",
-     "Mike Matthews 55 Yd pass from Faizon Brandon (Cooper Ranvier Kick)",
-     0,
-     35
-    ],
-    [
-     3,
-     "11:38",
-     "TENN",
-     "Mike Matthews 57 Yd pass from Faizon Brandon (Cooper Ranvier Kick)",
-     0,
-     42
-    ],
-    [
-     3,
-     "5:55",
-     "FUR",
-     "Nathan Chapman 50 Yd Field Goal  ",
-     3,
-     42
-    ],
-    [
-     3,
-     "1:50",
-     "TENN",
-     "TK Keys 22 Yd pass from George MacIntyre (Cooper Ranvier Kick)",
-     3,
-     49
-    ],
-    [
-     4,
-     "13:13",
-     "FUR",
-     "Isaiah Davis 23 Yd Run (Two-Point Run Conversion Failed)",
-     9,
-     49
-    ],
-    [
-     4,
-     "11:40",
-     "TENN",
-     "Justin Baker 73 Yd Run (Josh Turbyville Kick)",
-     9,
-     56
-    ]
-   ]
-  },
-  "Georgia Tech": {
-   "id": "401856681",
-   "venue": "Bobby Dodd Stadium",
-   "attendance": 52113,
-   "teams": [
-    {
-     "abbr": "GT",
-     "name": "Georgia Tech",
-     "home": true,
-     "score": "24",
-     "lines": [
-      "10",
-      "0",
-      "7",
-      "7"
-     ]
-    },
-    {
-     "abbr": "TENN",
-     "name": "Tennessee",
-     "home": false,
-     "score": "45",
-     "lines": [
-      "7",
-      "17",
-      "7",
-      "14"
-     ]
-    }
-   ],
-   "stats": {
-    "TENN": [
-     [
-      "1st Downs",
-      "24"
-     ],
-     [
-      "3rd down efficiency",
-      "8-14"
-     ],
-     [
-      "4th down efficiency",
-      "1-1"
-     ],
-     [
-      "Total Yards",
-      "447"
-     ],
-     [
-      "Passing",
-      "148"
-     ],
-     [
-      "Comp/Att",
-      "10/21"
-     ],
-     [
-      "Yards per pass",
-      "7.0"
-     ],
-     [
-      "Rushing",
-      "299"
-     ],
-     [
-      "Rushing Attempts",
-      "45"
-     ],
-     [
-      "Yards per rush",
-      "6.6"
-     ],
-     [
-      "Penalties",
-      "14-142"
-     ],
-     [
-      "Turnovers",
-      "0"
-     ],
-     [
-      "Fumbles lost",
-      "0"
-     ],
-     [
-      "Interceptions thrown",
-      "0"
-     ],
-     [
-      "Possession",
-      "28:48"
-     ]
-    ],
-    "GT": [
-     [
-      "1st Downs",
-      "25"
-     ],
-     [
-      "3rd down efficiency",
-      "7-13"
-     ],
-     [
-      "4th down efficiency",
-      "0-2"
-     ],
-     [
-      "Total Yards",
-      "356"
-     ],
-     [
-      "Passing",
-      "221"
-     ],
-     [
-      "Comp/Att",
-      "26/40"
-     ],
-     [
-      "Yards per pass",
-      "5.5"
-     ],
-     [
-      "Rushing",
-      "135"
-     ],
-     [
-      "Rushing Attempts",
-      "31"
-     ],
-     [
-      "Yards per rush",
-      "4.4"
-     ],
-     [
-      "Penalties",
-      "5-46"
-     ],
-     [
-      "Turnovers",
-      "2"
-     ],
-     [
-      "Fumbles lost",
-      "0"
-     ],
-     [
-      "Interceptions thrown",
-      "2"
-     ],
-     [
-      "Possession",
-      "31:12"
-     ]
-    ]
-   },
-   "players": {
-    "TENN": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "Faizon Brandon",
-        "10/21",
-        "148",
-        "7.0",
-        "2",
-        "0",
-        "75.1"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "DeSean Bishop",
-        "20",
-        "147",
-        "7.4",
-        "2",
-        "33"
-       ],
-       [
-        "Daune Morris",
-        "10",
-        "98",
-        "9.8",
-        "1",
-        "47"
-       ],
-       [
-        "Javin Gordon",
-        "10",
-        "32",
-        "3.2",
-        "0",
-        "8"
-       ],
-       [
-        "Faizon Brandon",
-        "5",
-        "22",
-        "4.4",
-        "0",
-        "11"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Radarious Jackson",
-        "3",
-        "64",
-        "21.3",
-        "0",
-        "45"
-       ],
-       [
-        "Ethan Davis",
-        "2",
-        "26",
-        "13.0",
-        "1",
-        "25"
-       ],
-       [
-        "Braylon Staley",
-        "1",
-        "20",
-        "20.0",
-        "1",
-        "20"
-       ],
-       [
-        "Mike Matthews",
-        "2",
-        "16",
-        "8.0",
-        "0",
-        "12"
-       ],
-       [
-        "DeSean Bishop",
-        "1",
-        "15",
-        "15.0",
-        "0",
-        "15"
-       ],
-       [
-        "DaSaahn Brame",
-        "1",
-        "7",
-        "7.0",
-        "0",
-        "7"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        "Qua Moss",
-        "1",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Arion Carter",
-        "8",
-        "6",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Amare Campbell",
-        "8",
-        "4",
-        "0",
-        "1",
-        "2",
-        "0",
-        "0"
-       ],
-       [
-        "Ty Redmond",
-        "7",
-        "5",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "TJ Metcalf",
-        "7",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Qua Moss",
-        "5",
-        "4",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Edwin Spillman",
-        "5",
-        "2",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Norman",
-        "4",
-        "2",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Mariyon Dye",
-        "3",
-        "2",
-        "2",
-        "2",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Dejuan Lane",
-        "3",
-        "2",
-        "0",
-        "0",
-        "2",
-        "0",
-        "1"
-       ],
-       [
-        "Jeremiah Telander",
-        "3",
-        "1",
-        "1",
-        "1.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Dylan Lewis",
-        "3",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Kayin Lee",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Nathan Robinson",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Tyree Weathersby",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Xavier Gilliam",
-        "2",
-        "1",
-        "0",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Tim Merritt",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Josh Turbyville",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ethan Utley",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Tre Poteat III",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "interceptions": {
-      "labels": [
-       "INT",
-       "YDS",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Dejuan Lane",
-        "1",
-        "41",
-        "1"
-       ],
-       [
-        "Jeremiah Telander",
-        "1",
-        "12",
-        "0"
-       ]
-      ]
-     },
-     "puntReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Qua Moss",
-        "2",
-        "1",
-        "0.5",
-        "1",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Cooper Ranvier",
-        "1/1",
-        "100.0",
-        "32",
-        "6/6",
-        "9"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Jackson Ross",
-        "3",
-        "134",
-        "44.7",
-        "1",
-        "1",
-        "48"
-       ],
-       [
-        " Team",
-        "1",
-        "0",
-        "0.0",
-        "0",
-        "0",
-        "0"
-       ]
-      ]
-     }
-    },
-    "GT": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "Alberto Mendoza",
-        "26/40",
-        "221",
-        "5.5",
-        "1",
-        "2",
-        "40.8"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Justice Haynes",
-        "14",
-        "81",
-        "5.8",
-        "1",
-        "20"
-       ],
-       [
-        "Malachi Hosley",
-        "6",
-        "40",
-        "6.7",
-        "0",
-        "13"
-       ],
-       [
-        "Trelain Maddox",
-        "4",
-        "27",
-        "6.8",
-        "0",
-        "12"
-       ],
-       [
-        "Alberto Mendoza",
-        "7",
-        "-13",
-        "-1.9",
-        "0",
-        "8"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Kevin Roche Jr.",
-        "6",
-        "66",
-        "11.0",
-        "0",
-        "22"
-       ],
-       [
-        "Dalen Penson",
-        "6",
-        "58",
-        "9.7",
-        "0",
-        "17"
-       ],
-       [
-        "Justice Haynes",
-        "6",
-        "36",
-        "6.0",
-        "1",
-        "19"
-       ],
-       [
-        "Jordan Allen",
-        "4",
-        "26",
-        "6.5",
-        "0",
-        "16"
-       ],
-       [
-        "Chris Corbo",
-        "2",
-        "21",
-        "10.5",
-        "0",
-        "18"
-       ],
-       [
-        "Trelain Maddox",
-        "1",
-        "9",
-        "9.0",
-        "0",
-        "9"
-       ],
-       [
-        "Gavin Harris",
-        "1",
-        "5",
-        "5.0",
-        "0",
-        "5"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "E.J. Lightsey",
-        "11",
-        "4",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Kyle Efford",
-        "8",
-        "3",
-        "1",
-        "1",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Tawfiq Thomas",
-        "7",
-        "4",
-        "0",
-        "2",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Savion Riley",
-        "6",
-        "6",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Christian Speakman",
-        "5",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Taje McCoy",
-        "4",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Vincent Carroll-Jackson",
-        "4",
-        "1",
-        "0",
-        "1",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Tae Harris",
-        "4",
-        "1",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Trae Stevenson Jr.",
-        "2",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Daiquan White",
-        "2",
-        "1",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Shymeik Jones",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Brayden Manley",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Kelvin Hill",
-        "2",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Zachary Tobe",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jaylen Mbakwe",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Boyd",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Allen",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Cayman Spaulding",
-        "1",
-        "1",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Walker",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Amontrae Bradford",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Elgin Sessions",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "kickReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Rahkeem Smith",
-        "1",
-        "42",
-        "42.0",
-        "42",
-        "0"
-       ]
-      ]
-     },
-     "puntReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Trae Stevenson Jr.",
-        "1",
-        "21",
-        "21.0",
-        "21",
-        "0"
-       ],
-       [
-        "Elgin Sessions",
-        "0",
-        "3",
-        "0.0",
-        "3",
-        "1"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Aidan Birr",
-        "1/1",
-        "100.0",
-        "30",
-        "3/3",
-        "6"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Alex Bacchetta",
-        "2",
-        "87",
-        "43.5",
-        "0",
-        "0",
-        "54"
-       ],
-       [
-        " Team",
-        "1",
-        "35",
-        "35.0",
-        "0",
-        "0",
-        "35"
-       ]
-      ]
-     }
-    }
-   },
-   "scoring": [
-    [
-     1,
-     "12:22",
-     "TENN",
-     "Ethan Davis 25 Yd pass from Faizon Brandon (Cooper Ranvier Kick)",
-     7,
-     0
-    ],
-    [
-     1,
-     "6:33",
-     "GT",
-     "Aidan Birr 30 Yd Field Goal  ",
-     7,
-     3
-    ],
-    [
-     1,
-     "5:49",
-     "GT",
-     "Elgin Sessions 3 Yd Return of Blocked Punt (Aidan Birr Kick)",
-     7,
-     10
-    ],
-    [
-     2,
-     "14:01",
-     "TENN",
-     "Cooper Ranvier 32 Yd Field Goal  ",
-     10,
-     10
-    ],
-    [
-     2,
-     "11:24",
-     "TENN",
-     "Dejuan Lane 41 Yd Interception Return (Cooper Ranvier Kick)",
-     17,
-     10
-    ],
-    [
-     2,
-     "4:21",
-     "TENN",
-     "Braylon Staley 20 Yd pass from Faizon Brandon (Cooper Ranvier Kick)",
-     24,
-     10
-    ],
-    [
-     3,
-     "11:41",
-     "TENN",
-     "DeSean Bishop 17 Yd Run (Cooper Ranvier Kick)",
-     31,
-     10
-    ],
-    [
-     3,
-     "7:10",
-     "GT",
-     "Justice Haynes 2 Yd pass from Alberto Mendoza (Aidan Birr Kick)",
-     31,
-     17
-    ],
-    [
-     4,
-     "4:25",
-     "TENN",
-     "DeSean Bishop 29 Yd Run (Cooper Ranvier Kick)",
-     38,
-     17
-    ],
-    [
-     4,
-     "1:39",
-     "GT",
-     "Justice Haynes 2 Yd Run (Aidan Birr Kick)",
-     38,
-     24
-    ],
-    [
-     4,
-     "1:30",
-     "TENN",
-     "Daune Morris 47 Yd Run (Cooper Ranvier Kick)",
-     45,
-     24
-    ]
-   ]
-  },
-  "Kennesaw State": {
-   "id": "401856692",
-   "venue": "Neyland Stadium",
-   "attendance": 101915,
-   "teams": [
-    {
-     "abbr": "TENN",
-     "name": "Tennessee",
-     "home": true,
-     "score": "42",
-     "lines": [
-      "15",
-      "6",
-      "14",
-      "7"
-     ]
-    },
-    {
-     "abbr": "KENN",
-     "name": "Kennesaw State",
-     "home": false,
-     "score": "9",
-     "lines": [
-      "3",
-      "0",
-      "0",
-      "6"
-     ]
-    }
-   ],
-   "stats": {
-    "KENN": [
-     [
-      "1st Downs",
-      "18"
-     ],
-     [
-      "3rd down efficiency",
-      "5-13"
-     ],
-     [
-      "4th down efficiency",
-      "0-0"
-     ],
-     [
-      "Total Yards",
-      "291"
-     ],
-     [
-      "Passing",
-      "189"
-     ],
-     [
-      "Comp/Att",
-      "22/34"
-     ],
-     [
-      "Yards per pass",
-      "5.6"
-     ],
-     [
-      "Rushing",
-      "102"
-     ],
-     [
-      "Rushing Attempts",
-      "30"
-     ],
-     [
-      "Yards per rush",
-      "3.4"
-     ],
-     [
-      "Penalties",
-      "9-90"
-     ],
-     [
-      "Turnovers",
-      "1"
-     ],
-     [
-      "Fumbles lost",
-      "1"
-     ],
-     [
-      "Interceptions thrown",
-      "0"
-     ],
-     [
-      "Possession",
-      "30:57"
-     ]
-    ],
-    "TENN": [
-     [
-      "1st Downs",
-      "26"
-     ],
-     [
-      "3rd down efficiency",
-      "4-10"
-     ],
-     [
-      "4th down efficiency",
-      "0-0"
-     ],
-     [
-      "Total Yards",
-      "446"
-     ],
-     [
-      "Passing",
-      "178"
-     ],
-     [
-      "Comp/Att",
-      "18/26"
-     ],
-     [
-      "Yards per pass",
-      "6.8"
-     ],
-     [
-      "Rushing",
-      "268"
-     ],
-     [
-      "Rushing Attempts",
-      "41"
-     ],
-     [
-      "Yards per rush",
-      "6.5"
-     ],
-     [
-      "Penalties",
-      "3-20"
-     ],
-     [
-      "Turnovers",
-      "1"
-     ],
-     [
-      "Fumbles lost",
-      "1"
-     ],
-     [
-      "Interceptions thrown",
-      "0"
-     ],
-     [
-      "Possession",
-      "29:03"
-     ]
-    ]
-   },
-   "players": {
-    "KENN": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "Rickie Collins",
-        "22/34",
-        "189",
-        "5.6",
-        "0",
-        "0",
-        "40.6"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Rickie Collins",
-        "14",
-        "36",
-        "2.6",
-        "0",
-        "18"
-       ],
-       [
-        "Latrelle Murrell",
-        "6",
-        "31",
-        "5.2",
-        "0",
-        "14"
-       ],
-       [
-        "Triston Morgan",
-        "4",
-        "20",
-        "5.0",
-        "0",
-        "12"
-       ],
-       [
-        "Boogie Woods III",
-        "5",
-        "13",
-        "2.6",
-        "0",
-        "6"
-       ],
-       [
-        "Devin Ingram",
-        "1",
-        "2",
-        "2.0",
-        "0",
-        "2"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Zion Booker",
-        "10",
-        "78",
-        "7.8",
-        "0",
-        "13"
-       ],
-       [
-        "Brayden Munroe",
-        "2",
-        "34",
-        "17.0",
-        "0",
-        "26"
-       ],
-       [
-        "Dylan Gary",
-        "2",
-        "27",
-        "13.5",
-        "0",
-        "14"
-       ],
-       [
-        "Jamari Harrold",
-        "3",
-        "25",
-        "8.3",
-        "0",
-        "13"
-       ],
-       [
-        "Javon Rogers",
-        "2",
-        "20",
-        "10.0",
-        "0",
-        "11"
-       ],
-       [
-        "Navelle Dean",
-        "1",
-        "9",
-        "9.0",
-        "0",
-        "9"
-       ],
-       [
-        "Latrelle Murrell",
-        "1",
-        "0",
-        "0.0",
-        "0",
-        "0"
-       ],
-       [
-        "Boogie Woods III",
-        "1",
-        "-4",
-        "-4.0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        "Rickie Collins",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "Jamari Harrold",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Jaiden Grimes",
-        "0",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Alfred Thomas",
-        "10",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Tywon Christopher",
-        "9",
-        "6",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Cam Miller",
-        "9",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Karson Moss",
-        "8",
-        "4",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Perry Fisher",
-        "8",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Kai Russell",
-        "7",
-        "3",
-        "1",
-        "1",
-        "2",
-        "0",
-        "0"
-       ],
-       [
-        "Josh Anglin",
-        "6",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Luke Evans",
-        "4",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Tay'vion Lawson",
-        "4",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jaiden Grimes",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Marcus Patterson",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Kody Jones",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Isaac Paul",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jackson Cooper",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Holmes",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Zay Wilson",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ugonna Nwoha",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jeremy Greaves Jr.",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jaiden Crawford",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "kickReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Triston Morgan",
-        "1",
-        "20",
-        "20.0",
-        "20",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Daniel Kinney",
-        "3/3",
-        "100.0",
-        "35",
-        "0/0",
-        "9"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Matt McKenzie",
-        "5",
-        "213",
-        "42.6",
-        "0",
-        "0",
-        "51"
-       ]
-      ]
-     }
-    },
-    "TENN": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "Faizon Brandon",
-        "18/26",
-        "178",
-        "6.8",
-        "1",
-        "0",
-        "41.3"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Daune Morris",
-        "14",
-        "116",
-        "8.3",
-        "1",
-        "42"
-       ],
-       [
-        "Hunter Barnes",
-        "7",
-        "63",
-        "9.0",
-        "1",
-        "38"
-       ],
-       [
-        "Faizon Brandon",
-        "11",
-        "47",
-        "4.3",
-        "1",
-        "13"
-       ],
-       [
-        "DeSean Bishop",
-        "9",
-        "42",
-        "4.7",
-        "1",
-        "10"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Braylon Staley",
-        "4",
-        "59",
-        "14.8",
-        "1",
-        "35"
-       ],
-       [
-        "Mike Matthews",
-        "4",
-        "41",
-        "10.3",
-        "0",
-        "18"
-       ],
-       [
-        "Trent Thomas",
-        "1",
-        "17",
-        "17.0",
-        "0",
-        "17"
-       ],
-       [
-        "DeSean Bishop",
-        "1",
-        "15",
-        "15.0",
-        "0",
-        "15"
-       ],
-       [
-        "TK Keys",
-        "2",
-        "12",
-        "6.0",
-        "0",
-        "7"
-       ],
-       [
-        "Radarious Jackson",
-        "2",
-        "11",
-        "5.5",
-        "0",
-        "8"
-       ],
-       [
-        "Luca Wolf",
-        "1",
-        "9",
-        "9.0",
-        "0",
-        "9"
-       ],
-       [
-        "Daune Morris",
-        "2",
-        "9",
-        "4.5",
-        "0",
-        "5"
-       ],
-       [
-        "Travis Smith Jr.",
-        "1",
-        "5",
-        "5.0",
-        "0",
-        "5"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        "Faizon Brandon",
-        "2",
-        "1",
-        "0"
-       ],
-       [
-        "Tyree Weathersby",
-        "0",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Arion Carter",
-        "8",
-        "6",
-        "1",
-        "2",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Kayin Lee",
-        "5",
-        "4",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Edwin Spillman",
-        "5",
-        "3",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Xavier Gilliam",
-        "4",
-        "0",
-        "0",
-        "0",
-        "0",
-        "2",
-        "0"
-       ],
-       [
-        "Amare Campbell",
-        "3",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "TJ Metcalf",
-        "3",
-        "2",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Qua Moss",
-        "3",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jeremiah Telander",
-        "3",
-        "1",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Brayden Rouse",
-        "3",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Tim Merritt",
-        "2",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Norman",
-        "2",
-        "1",
-        "1",
-        "1",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Tre Poteat III",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Mariyon Dye",
-        "2",
-        "1",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Sidney Walton",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Carson Gentle",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Dylan Lewis",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Tyree Weathersby",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Ryan Scott",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "JJ Finch",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Dejuan Lane",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Isaiah Campbell",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ty Redmond",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ethan Utley",
-        "1",
-        "0",
-        "0",
-        "0",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "Tevis Metcalf",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Kedric Golston II",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Carter Gooden",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Breeze Carter",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ]
-      ]
-     },
-     "kickReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Daune Morris",
-        "1",
-        "25",
-        "25.0",
-        "25",
-        "0"
-       ]
-      ]
-     },
-     "puntReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Qua Moss",
-        "1",
-        "24",
-        "24.0",
-        "24",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Cooper Ranvier",
-        "2/2",
-        "100.0",
-        "43",
-        "4/4",
-        "10"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Jackson Ross",
-        "2",
-        "92",
-        "46.0",
-        "0",
-        "1",
-        "47"
-       ]
-      ]
-     }
-    }
-   },
-   "scoring": [
-    [
-     1,
-     "11:32",
-     "TENN",
-     "DeSean Bishop 3 Yd Run (Cooper Ranvier Kick)",
-     0,
-     7
-    ],
-    [
-     1,
-     "3:51",
-     "KENN",
-     "Daniel Kinney 35 Yd Field Goal  ",
-     3,
-     7
-    ],
-    [
-     1,
-     "0:26",
-     "TENN",
-     "Braylon Staley 13 Yd pass from Faizon Brandon (Luca Wolf Run for Two-Point Conversion)",
-     3,
-     15
-    ],
-    [
-     2,
-     "10:34",
-     "TENN",
-     "Cooper Ranvier 40 Yd Field Goal  ",
-     3,
-     18
-    ],
-    [
-     2,
-     "0:23",
-     "TENN",
-     "Cooper Ranvier 43 Yd Field Goal  ",
-     3,
-     21
-    ],
-    [
-     3,
-     "11:17",
-     "TENN",
-     "Daune Morris 42 Yd Run (Cooper Ranvier Kick)",
-     3,
-     28
-    ],
-    [
-     3,
-     "4:25",
-     "TENN",
-     "Faizon Brandon 5 Yd Run (Cooper Ranvier Kick)",
-     3,
-     35
-    ],
-    [
-     4,
-     "12:49",
-     "KENN",
-     "Daniel Kinney 25 Yd Field Goal  ",
-     6,
-     35
-    ],
-    [
-     4,
-     "8:49",
-     "TENN",
-     "Hunter Barnes 3 Yd Run (Cooper Ranvier Kick)",
-     6,
-     42
-    ],
-    [
-     4,
-     "2:45",
-     "KENN",
-     "Daniel Kinney 20 Yd Field Goal  ",
-     9,
-     42
-    ]
-   ]
-  },
-  "Texas": {
-   "id": "401856704",
-   "venue": "Neyland Stadium",
-   "attendance": 101915,
-   "teams": [
-    {
-     "abbr": "TENN",
-     "name": "Tennessee",
-     "home": true,
-     "score": "17",
-     "lines": [
-      "3",
-      "0",
-      "7",
-      "7"
-     ]
-    },
-    {
-     "abbr": "TEX",
-     "name": "Texas",
-     "home": false,
-     "score": "20",
-     "lines": [
-      "7",
-      "3",
-      "3",
-      "7"
-     ]
-    }
-   ],
-   "stats": {
-    "TEX": [
-     [
-      "1st Downs",
-      "14"
-     ],
-     [
-      "3rd down efficiency",
-      "3-12"
-     ],
-     [
-      "4th down efficiency",
-      "0-0"
-     ],
-     [
-      "Total Yards",
-      "262"
-     ],
-     [
-      "Passing",
-      "201"
-     ],
-     [
-      "Comp/Att",
-      "14/19"
-     ],
-     [
-      "Yards per pass",
-      "10.6"
-     ],
-     [
-      "Rushing",
-      "61"
-     ],
-     [
-      "Rushing Attempts",
-      "36"
-     ],
-     [
-      "Yards per rush",
-      "1.7"
-     ],
-     [
-      "Penalties",
-      "11-115"
-     ],
-     [
-      "Turnovers",
-      "2"
-     ],
-     [
-      "Fumbles lost",
-      "1"
-     ],
-     [
-      "Interceptions thrown",
-      "1"
-     ],
-     [
-      "Possession",
-      "28:37"
-     ]
-    ],
-    "TENN": [
-     [
-      "1st Downs",
-      "22"
-     ],
-     [
-      "3rd down efficiency",
-      "4-16"
-     ],
-     [
-      "4th down efficiency",
-      "2-4"
-     ],
-     [
-      "Total Yards",
-      "221"
-     ],
-     [
-      "Passing",
-      "151"
-     ],
-     [
-      "Comp/Att",
-      "18/32"
-     ],
-     [
-      "Yards per pass",
-      "4.7"
-     ],
-     [
-      "Rushing",
-      "70"
-     ],
-     [
-      "Rushing Attempts",
-      "44"
-     ],
-     [
-      "Yards per rush",
-      "1.6"
-     ],
-     [
-      "Penalties",
-      "7-55"
-     ],
-     [
-      "Turnovers",
-      "0"
-     ],
-     [
-      "Fumbles lost",
-      "0"
-     ],
-     [
-      "Interceptions thrown",
-      "0"
-     ],
-     [
-      "Possession",
-      "31:23"
-     ]
-    ]
-   },
-   "players": {
-    "TEX": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "Arch Manning",
-        "14/19",
-        "201",
-        "10.6",
-        "0",
-        "1",
-        "51.8"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Raleek Brown",
-        "17",
-        "67",
-        "3.9",
-        "2",
-        "10"
-       ],
-       [
-        "Derrek Cooper",
-        "7",
-        "7",
-        "1.0",
-        "0",
-        "9"
-       ],
-       [
-        "Arch Manning",
-        "11",
-        "-1",
-        "-0.1",
-        "0",
-        "11"
-       ],
-       [
-        " Team",
-        "1",
-        "-12",
-        "-12.0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Ryan Wingo",
-        "6",
-        "74",
-        "12.3",
-        "0",
-        "18"
-       ],
-       [
-        "Emmett Mosley V",
-        "1",
-        "43",
-        "43.0",
-        "0",
-        "43"
-       ],
-       [
-        "Jermaine Bishop Jr.",
-        "2",
-        "34",
-        "17.0",
-        "0",
-        "29"
-       ],
-       [
-        "Cam Coleman",
-        "1",
-        "30",
-        "30.0",
-        "0",
-        "30"
-       ],
-       [
-        "Raleek Brown",
-        "2",
-        "8",
-        "4.0",
-        "0",
-        "6"
-       ],
-       [
-        "Emaree Winston",
-        "1",
-        "6",
-        "6.0",
-        "0",
-        "6"
-       ],
-       [
-        "Derrek Cooper",
-        "1",
-        "6",
-        "6.0",
-        "0",
-        "6"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        " Team",
-        "2",
-        "1",
-        "0"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Rasheem Biles",
-        "13",
-        "7",
-        "1",
-        "2",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Colin Simmons",
-        "9",
-        "6",
-        "5.5",
-        "5.5",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Justin Cryer",
-        "9",
-        "4",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Jelani McDonald",
-        "8",
-        "3",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Maraad Watson",
-        "5",
-        "2",
-        "1",
-        "1",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Derek Williams Jr.",
-        "5",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Kade Phillips",
-        "4",
-        "2",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Lance Jackson",
-        "4",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Zina Umeozulu",
-        "4",
-        "1",
-        "1",
-        "1",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Hero Kanu",
-        "4",
-        "0",
-        "0.5",
-        "0.5",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Bo Mascoe",
-        "3",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Graceson Littleton",
-        "3",
-        "2",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Kobe Black",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Alex January",
-        "1",
-        "1",
-        "1",
-        "1",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Ryan Niblett",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Warren Roberson",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Cam Coleman",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Rett Andersen",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Kosi Okpala",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Brad Spence",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ian Geffrard",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ]
-      ]
-     },
-     "kickReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Ryan Niblett",
-        "1",
-        "21",
-        "21.0",
-        "21",
-        "0"
-       ],
-       [
-        " Team",
-        "1",
-        "-2",
-        "-2.0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "puntReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Ryan Niblett",
-        "4",
-        "57",
-        "14.3",
-        "20",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Gianni Spetic",
-        "2/2",
-        "100.0",
-        "44",
-        "2/2",
-        "8"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Mac Chiumento",
-        "7",
-        "323",
-        "46.1",
-        "1",
-        "2",
-        "54"
-       ]
-      ]
-     }
-    },
-    "TENN": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "Faizon Brandon",
-        "17/29",
-        "145",
-        "5.0",
-        "1",
-        "0",
-        "50.6"
-       ],
-       [
-        "George MacIntyre",
-        "1/3",
-        "6",
-        "2.0",
-        "0",
-        "0",
-        "6.9"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "DeSean Bishop",
-        "11",
-        "34",
-        "3.1",
-        "0",
-        "7"
-       ],
-       [
-        "Daune Morris",
-        "9",
-        "33",
-        "3.7",
-        "0",
-        "13"
-       ],
-       [
-        "Faizon Brandon",
-        "23",
-        "2",
-        "0.1",
-        "0",
-        "16"
-       ],
-       [
-        "George MacIntyre",
-        "1",
-        "1",
-        "1.0",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Mike Matthews",
-        "4",
-        "72",
-        "18.0",
-        "1",
-        "30"
-       ],
-       [
-        "Braylon Staley",
-        "7",
-        "45",
-        "6.4",
-        "0",
-        "11"
-       ],
-       [
-        "DaSaahn Brame",
-        "3",
-        "24",
-        "8.0",
-        "0",
-        "11"
-       ],
-       [
-        "DeSean Bishop",
-        "3",
-        "8",
-        "2.7",
-        "0",
-        "13"
-       ],
-       [
-        "Daune Morris",
-        "1",
-        "2",
-        "2.0",
-        "0",
-        "2"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        "Faizon Brandon",
-        "2",
-        "0",
-        "0"
-       ],
-       [
-        "Arion Carter",
-        "0",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Arion Carter",
-        "11",
-        "5",
-        "0",
-        "0.5",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Tyree Weathersby",
-        "6",
-        "1",
-        "2.5",
-        "2.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Carson Gentle",
-        "5",
-        "4",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Qua Moss",
-        "5",
-        "4",
-        "0",
-        "0",
-        "1",
-        "0",
-        "1"
-       ],
-       [
-        "Amare Campbell",
-        "5",
-        "3",
-        "1",
-        "2",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Daevin Hobbs",
-        "5",
-        "3",
-        "0",
-        "1.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "TJ Metcalf",
-        "5",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Xavier Gilliam",
-        "4",
-        "1",
-        "1",
-        "2",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Jeremiah Telander",
-        "3",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Dejuan Lane",
-        "3",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Kayin Lee",
-        "2",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ty Redmond",
-        "2",
-        "1",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Norman",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Mariyon Dye",
-        "1",
-        "1",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "DJ Burks",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Edwin Spillman",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Isaiah Campbell",
-        "1",
-        "0",
-        "0.5",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Travis Smith Jr.",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Joel Wyatt",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "interceptions": {
-      "labels": [
-       "INT",
-       "YDS",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Kayin Lee",
-        "1",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "kickReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Daune Morris",
-        "2",
-        "36",
-        "18.0",
-        "19",
-        "0"
-       ]
-      ]
-     },
-     "puntReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Qua Moss",
-        "3",
-        "58",
-        "19.3",
-        "57",
-        "1"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Cooper Ranvier",
-        "1/1",
-        "100.0",
-        "33",
-        "2/2",
-        "5"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Jackson Ross",
-        "7",
-        "324",
-        "46.3",
-        "0",
-        "1",
-        "51"
-       ]
-      ]
-     }
-    }
-   },
-   "scoring": [
-    [
-     1,
-     "10:58",
-     "TEX",
-     "Raleek Brown 9 Yd Run (Gianni Spetic Kick)",
-     7,
-     0
-    ],
-    [
-     1,
-     "7:40",
-     "TENN",
-     "Cooper Ranvier 33 Yd Field Goal  ",
-     7,
-     3
-    ],
-    [
-     2,
-     "14:29",
-     "TEX",
-     "Gianni Spetic 22 Yd Field Goal  ",
-     10,
-     3
-    ],
-    [
-     3,
-     "11:14",
-     "TENN",
-     "Qua Moss 57 Yd Punt Return (Cooper Ranvier Kick)",
-     10,
-     10
-    ],
-    [
-     3,
-     "9:00",
-     "TEX",
-     "Gianni Spetic 44 Yd Field Goal  ",
-     13,
-     10
-    ],
-    [
-     4,
-     "5:41",
-     "TEX",
-     "Raleek Brown 4 Yd Run (Gianni Spetic Kick)",
-     20,
-     10
-    ],
-    [
-     4,
-     "1:22",
-     "TENN",
-     "Mike Matthews 30 Yd pass from Faizon Brandon (Cooper Ranvier Kick)",
-     20,
-     17
-    ]
-   ]
-  },
-  "Auburn": {
-   "id": "401856710",
-   "venue": "Neyland Stadium",
-   "attendance": 101915,
-   "teams": [
-    {
-     "abbr": "TENN",
-     "name": "Tennessee",
-     "home": true,
-     "score": "24",
-     "lines": [
-      "0",
-      "3",
-      "14",
-      "7"
-     ]
-    },
-    {
-     "abbr": "AUB",
-     "name": "Auburn",
-     "home": false,
-     "score": "14",
-     "lines": [
-      "0",
-      "7",
-      "0",
-      "7"
-     ]
-    }
-   ],
-   "stats": {
-    "AUB": [
-     [
-      "1st Downs",
-      "17"
-     ],
-     [
-      "3rd down efficiency",
-      "5-14"
-     ],
-     [
-      "4th down efficiency",
-      "0-1"
-     ],
-     [
-      "Total Yards",
-      "345"
-     ],
-     [
-      "Passing",
-      "159"
-     ],
-     [
-      "Comp/Att",
-      "22/33"
-     ],
-     [
-      "Yards per pass",
-      "4.8"
-     ],
-     [
-      "Rushing",
-      "186"
-     ],
-     [
-      "Rushing Attempts",
-      "32"
-     ],
-     [
-      "Yards per rush",
-      "5.8"
-     ],
-     [
-      "Penalties",
-      "11-94"
-     ],
-     [
-      "Turnovers",
-      "3"
-     ],
-     [
-      "Fumbles lost",
-      "1"
-     ],
-     [
-      "Interceptions thrown",
-      "2"
-     ],
-     [
-      "Possession",
-      "28:23"
-     ]
-    ],
-    "TENN": [
-     [
-      "1st Downs",
-      "17"
-     ],
-     [
-      "3rd down efficiency",
-      "3-14"
-     ],
-     [
-      "4th down efficiency",
-      "2-2"
-     ],
-     [
-      "Total Yards",
-      "323"
-     ],
-     [
-      "Passing",
-      "86"
-     ],
-     [
-      "Comp/Att",
-      "11/18"
-     ],
-     [
-      "Yards per pass",
-      "4.8"
-     ],
-     [
-      "Rushing",
-      "237"
-     ],
-     [
-      "Rushing Attempts",
-      "49"
-     ],
-     [
-      "Yards per rush",
-      "4.8"
-     ],
-     [
-      "Penalties",
-      "4-30"
-     ],
-     [
-      "Turnovers",
-      "2"
-     ],
-     [
-      "Fumbles lost",
-      "1"
-     ],
-     [
-      "Interceptions thrown",
-      "1"
-     ],
-     [
-      "Possession",
-      "31:37"
-     ]
-    ]
-   },
-   "players": {
-    "AUB": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "Byrum Brown",
-        "22/33",
-        "159",
-        "4.8",
-        "1",
-        "2",
-        "61.6"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Byrum Brown",
-        "19",
-        "107",
-        "5.6",
-        "1",
-        "57"
-       ],
-       [
-        "Omar Mabson II",
-        "9",
-        "62",
-        "6.9",
-        "0",
-        "21"
-       ],
-       [
-        "Jeremiah Cobb",
-        "4",
-        "17",
-        "4.3",
-        "0",
-        "11"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Keshaun Singleton",
-        "7",
-        "54",
-        "7.7",
-        "0",
-        "16"
-       ],
-       [
-        "Chas Nimrod",
-        "3",
-        "33",
-        "11.0",
-        "0",
-        "16"
-       ],
-       [
-        "Christian Neptune",
-        "3",
-        "20",
-        "6.7",
-        "0",
-        "9"
-       ],
-       [
-        "Arlis Boardingham",
-        "2",
-        "18",
-        "9.0",
-        "1",
-        "16"
-       ],
-       [
-        "Jeremiah Cobb",
-        "2",
-        "14",
-        "7.0",
-        "0",
-        "7"
-       ],
-       [
-        "Jonathan Echols",
-        "2",
-        "8",
-        "4.0",
-        "0",
-        "9"
-       ],
-       [
-        "Omar Mabson II",
-        "2",
-        "7",
-        "3.5",
-        "0",
-        "11"
-       ],
-       [
-        "Jeremiah Koger",
-        "1",
-        "5",
-        "5.0",
-        "0",
-        "5"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        "Byrum Brown",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "Jared Smith",
-        "0",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Xavier Atkins",
-        "11",
-        "4",
-        "0",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Elijah Melendez",
-        "9",
-        "5",
-        "1",
-        "2",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "Eric Winters",
-        "8",
-        "6",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Da'Shawn Womack",
-        "5",
-        "4",
-        "2",
-        "3",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Rayshawn Pleasant",
-        "5",
-        "3",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Dallas Walker IV",
-        "5",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Sylvester Smith-Reed",
-        "3",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Champ Anthony",
-        "3",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Nate Johnson",
-        "3",
-        "2",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Kaleb Harris",
-        "3",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Bryce Deas",
-        "3",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Chris Murray",
-        "2",
-        "2",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Cody Sigler",
-        "2",
-        "2",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Walter Mathis Jr.",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "AnQuon Fegans",
-        "2",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Chas Nimrod",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jourdin Crawford",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Kenneth McManus IV",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "De'Marcus Riddick",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Hudson Powell",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Malik Autry",
-        "1",
-        "0",
-        "0",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Andre Jordan Jr.",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Darrion Smith",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ]
-      ]
-     },
-     "interceptions": {
-      "labels": [
-       "INT",
-       "YDS",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Xavier Atkins",
-        "1",
-        "1",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Alex McPherson",
-        "0/0",
-        "0.0",
-        "0",
-        "2/2",
-        "2"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Hudson Kaak",
-        "7",
-        "291",
-        "41.6",
-        "0",
-        "3",
-        "47"
-       ]
-      ]
-     }
-    },
-    "TENN": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "George MacIntyre",
-        "8/10",
-        "86",
-        "8.6",
-        "0",
-        "0",
-        "89.5"
-       ],
-       [
-        "Faizon Brandon",
-        "3/8",
-        "0",
-        "0.0",
-        "0",
-        "1",
-        "0.1"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "DeSean Bishop",
-        "34",
-        "220",
-        "6.5",
-        "3",
-        "44"
-       ],
-       [
-        "Daune Morris",
-        "8",
-        "32",
-        "4.0",
-        "0",
-        "9"
-       ],
-       [
-        "Justin Baker",
-        "1",
-        "2",
-        "2.0",
-        "0",
-        "2"
-       ],
-       [
-        "George MacIntyre",
-        "1",
-        "-1",
-        "-1.0",
-        "0",
-        "0"
-       ],
-       [
-        " Team",
-        "1",
-        "-7",
-        "-7.0",
-        "0",
-        "0"
-       ],
-       [
-        "Faizon Brandon",
-        "4",
-        "-9",
-        "-2.3",
-        "0",
-        "7"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Mike Matthews",
-        "4",
-        "57",
-        "14.3",
-        "0",
-        "42"
-       ],
-       [
-        "DaSaahn Brame",
-        "2",
-        "12",
-        "6.0",
-        "0",
-        "7"
-       ],
-       [
-        "Braylon Staley",
-        "3",
-        "8",
-        "2.7",
-        "0",
-        "12"
-       ],
-       [
-        "Trent Thomas",
-        "1",
-        "7",
-        "7.0",
-        "0",
-        "7"
-       ],
-       [
-        "Radarious Jackson",
-        "1",
-        "2",
-        "2.0",
-        "0",
-        "2"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        "Daune Morris",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        " Team",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Faizon Brandon",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Arion Carter",
-        "0",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Dejuan Lane",
-        "9",
-        "6",
-        "2",
-        "2.5",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Amare Campbell",
-        "9",
-        "5",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "TJ Metcalf",
-        "7",
-        "5",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ty Redmond",
-        "7",
-        "4",
-        "0",
-        "0",
-        "2",
-        "0",
-        "0"
-       ],
-       [
-        "Arion Carter",
-        "6",
-        "3",
-        "0",
-        "1.5",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Jeremiah Telander",
-        "6",
-        "2",
-        "0",
-        "0.5",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Tevis Metcalf",
-        "4",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Edwin Spillman",
-        "4",
-        "2",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Kayin Lee",
-        "3",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Xavier Gilliam",
-        "2",
-        "1",
-        "0",
-        "1",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Nathan Robinson",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Tyree Weathersby",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Carson Gentle",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Mariyon Dye",
-        "1",
-        "1",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Daevin Hobbs",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "3",
-        "0"
-       ],
-       [
-        "Jordan Norman",
-        "1",
-        "0",
-        "0",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "interceptions": {
-      "labels": [
-       "INT",
-       "YDS",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Dejuan Lane",
-        "1",
-        "32",
-        "0"
-       ],
-       [
-        "Tevis Metcalf",
-        "1",
-        "4",
-        "0"
-       ]
-      ]
-     },
-     "kickReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Daune Morris",
-        "1",
-        "24",
-        "24.0",
-        "24",
-        "0"
-       ],
-       [
-        "Luca Wolf",
-        "1",
-        "7",
-        "7.0",
-        "7",
-        "0"
-       ]
-      ]
-     },
-     "puntReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Daune Morris",
-        "1",
-        "0",
-        "0.0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Cooper Ranvier",
-        "1/1",
-        "100.0",
-        "36",
-        "3/3",
-        "6"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Jackson Ross",
-        "6",
-        "265",
-        "44.2",
-        "0",
-        "5",
-        "51"
-       ]
-      ]
-     }
-    }
-   },
-   "scoring": [
-    [
-     2,
-     "9:51",
-     "TENN",
-     "Cooper Ranvier 36 Yd Field Goal  ",
-     0,
-     3
-    ],
-    [
-     2,
-     "3:48",
-     "AUB",
-     "Byrum Brown 7 Yd Run (Alex McPherson Kick)",
-     7,
-     3
-    ],
-    [
-     3,
-     "8:49",
-     "TENN",
-     "DeSean Bishop 25 Yd Run (Cooper Ranvier Kick)",
-     7,
-     10
-    ],
-    [
-     3,
-     "5:15",
-     "TENN",
-     "DeSean Bishop 44 Yd Run (Cooper Ranvier Kick)",
-     7,
-     17
-    ],
-    [
-     4,
-     "10:57",
-     "AUB",
-     "Arlis Boardingham 16 Yd pass from Byrum Brown (Alex McPherson Kick)",
-     14,
-     17
-    ],
-    [
-     4,
-     "3:30",
-     "TENN",
-     "D. Bishop run for 5 yds, for a TD (C. Ranvier KICK)",
-     14,
-     24
-    ]
-   ]
-  },
-  "Arkansas": {
-   "id": "401856713",
-   "venue": "Donald W. Reynolds Razorback Stadium",
-   "attendance": 69038,
-   "teams": [
-    {
-     "abbr": "ARK",
-     "name": "Arkansas",
-     "home": true,
-     "score": "17",
-     "lines": [
-      "0",
-      "0",
-      "14",
-      "3"
-     ]
-    },
-    {
-     "abbr": "TENN",
-     "name": "Tennessee",
-     "home": false,
-     "score": "24",
-     "lines": [
-      "0",
-      "7",
-      "3",
-      "14"
-     ]
-    }
-   ],
-   "stats": {
-    "TENN": [
-     [
-      "1st Downs",
-      "20"
-     ],
-     [
-      "3rd down efficiency",
-      "4-13"
-     ],
-     [
-      "4th down efficiency",
-      "0-0"
-     ],
-     [
-      "Total Yards",
-      "414"
-     ],
-     [
-      "Passing",
-      "247"
-     ],
-     [
-      "Comp/Att",
-      "18/29"
-     ],
-     [
-      "Yards per pass",
-      "8.5"
-     ],
-     [
-      "Rushing",
-      "167"
-     ],
-     [
-      "Rushing Attempts",
-      "35"
-     ],
-     [
-      "Yards per rush",
-      "4.8"
-     ],
-     [
-      "Penalties",
-      "6-35"
-     ],
-     [
-      "Turnovers",
-      "3"
-     ],
-     [
-      "Fumbles lost",
-      "1"
-     ],
-     [
-      "Interceptions thrown",
-      "2"
-     ],
-     [
-      "Possession",
-      "27:56"
-     ]
-    ],
-    "ARK": [
-     [
-      "1st Downs",
-      "15"
-     ],
-     [
-      "3rd down efficiency",
-      "2-11"
-     ],
-     [
-      "4th down efficiency",
-      "0-0"
-     ],
-     [
-      "Total Yards",
-      "288"
-     ],
-     [
-      "Passing",
-      "155"
-     ],
-     [
-      "Comp/Att",
-      "15/27"
-     ],
-     [
-      "Yards per pass",
-      "5.7"
-     ],
-     [
-      "Rushing",
-      "133"
-     ],
-     [
-      "Rushing Attempts",
-      "34"
-     ],
-     [
-      "Yards per rush",
-      "3.9"
-     ],
-     [
-      "Penalties",
-      "7-63"
-     ],
-     [
-      "Turnovers",
-      "1"
-     ],
-     [
-      "Fumbles lost",
-      "1"
-     ],
-     [
-      "Interceptions thrown",
-      "0"
-     ],
-     [
-      "Possession",
-      "32:04"
-     ]
-    ]
-   },
-   "players": {
-    "TENN": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "George MacIntyre",
-        "18/29",
-        "247",
-        "8.5",
-        "1",
-        "2",
-        "10.3"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "DeSean Bishop",
-        "19",
-        "138",
-        "7.3",
-        "1",
-        "59"
-       ],
-       [
-        "Daune Morris",
-        "8",
-        "33",
-        "4.1",
-        "0",
-        "12"
-       ],
-       [
-        "Mike Matthews",
-        "2",
-        "14",
-        "7.0",
-        "0",
-        "10"
-       ],
-       [
-        "DaSaahn Brame",
-        "1",
-        "1",
-        "1.0",
-        "1",
-        "1"
-       ],
-       [
-        "George MacIntyre",
-        "2",
-        "-6",
-        "-3.0",
-        "0",
-        "0"
-       ],
-       [
-        " Team",
-        "3",
-        "-13",
-        "-4.3",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "DaSaahn Brame",
-        "3",
-        "87",
-        "29.0",
-        "0",
-        "68"
-       ],
-       [
-        "Mike Matthews",
-        "4",
-        "78",
-        "19.5",
-        "0",
-        "33"
-       ],
-       [
-        "Braylon Staley",
-        "7",
-        "53",
-        "7.6",
-        "0",
-        "22"
-       ],
-       [
-        "Daune Morris",
-        "2",
-        "21",
-        "10.5",
-        "0",
-        "12"
-       ],
-       [
-        "Trent Thomas",
-        "2",
-        "8",
-        "4.0",
-        "1",
-        "5"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        "George MacIntyre",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        " Team",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Xavier Gilliam",
-        "0",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "TJ Metcalf",
-        "9",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Amare Campbell",
-        "7",
-        "3",
-        "0",
-        "0.5",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "Dejuan Lane",
-        "6",
-        "3",
-        "0",
-        "1",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Ty Redmond",
-        "6",
-        "3",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Qua Moss",
-        "5",
-        "5",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Arion Carter",
-        "5",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Xavier Gilliam",
-        "4",
-        "3",
-        "1",
-        "1.5",
-        "1",
-        "2",
-        "0"
-       ],
-       [
-        "Jeremiah Telander",
-        "4",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Daevin Hobbs",
-        "3",
-        "2",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Norman",
-        "3",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Tyree Weathersby",
-        "2",
-        "2",
-        "1",
-        "2",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Edwin Spillman",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Kayin Lee",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Nathan Robinson",
-        "1",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Carson Gentle",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "George MacIntyre",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Mariyon Dye",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Radarious Jackson",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "JJ Finch",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ]
-      ]
-     },
-     "puntReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Qua Moss",
-        "2",
-        "20",
-        "10.0",
-        "18",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Cooper Ranvier",
-        "1/2",
-        "50.0",
-        "49",
-        "3/3",
-        "6"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Jackson Ross",
-        "4",
-        "190",
-        "47.5",
-        "1",
-        "2",
-        "57"
-       ]
-      ]
-     }
-    },
-    "ARK": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "KJ Jackson",
-        "15/27",
-        "155",
-        "5.7",
-        "1",
-        "0",
-        "58.7"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Cam Settles",
-        "8",
-        "50",
-        "6.3",
-        "0",
-        "27"
-       ],
-       [
-        "Sutton Smith",
-        "11",
-        "40",
-        "3.6",
-        "0",
-        "12"
-       ],
-       [
-        "Jamari Hawkins",
-        "1",
-        "22",
-        "22.0",
-        "0",
-        "22"
-       ],
-       [
-        "Braylen Russell",
-        "4",
-        "18",
-        "4.5",
-        "1",
-        "9"
-       ],
-       [
-        "Jasper Parker",
-        "1",
-        "6",
-        "6.0",
-        "0",
-        "6"
-       ],
-       [
-        "KJ Jackson",
-        "9",
-        "-3",
-        "-0.3",
-        "0",
-        "11"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Chris Marshall",
-        "7",
-        "56",
-        "8.0",
-        "0",
-        "15"
-       ],
-       [
-        "Monte Harrison",
-        "1",
-        "29",
-        "29.0",
-        "0",
-        "29"
-       ],
-       [
-        "Ty Lockwood",
-        "2",
-        "25",
-        "12.5",
-        "0",
-        "20"
-       ],
-       [
-        "CJ Brown",
-        "1",
-        "21",
-        "21.0",
-        "0",
-        "21"
-       ],
-       [
-        "Cam Settles",
-        "1",
-        "9",
-        "9.0",
-        "0",
-        "9"
-       ],
-       [
-        "Donovan Faupel",
-        "1",
-        "8",
-        "8.0",
-        "0",
-        "8"
-       ],
-       [
-        "Jaden Platt",
-        "1",
-        "4",
-        "4.0",
-        "1",
-        "4"
-       ],
-       [
-        "Braylen Russell",
-        "1",
-        "3",
-        "3.0",
-        "0",
-        "3"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        "KJ Jackson",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        " Team",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Quincy Rhodes Jr.",
-        "0",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Ben Bogle",
-        "9",
-        "4",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ja'Quavion Smith",
-        "8",
-        "4",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Shelton Lewis",
-        "6",
-        "3",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Joker Johnson",
-        "4",
-        "4",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Khmori House",
-        "4",
-        "3",
-        "0",
-        "0.5",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "Christian Harrison",
-        "4",
-        "2",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Bradley Shaw",
-        "4",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Carlon Jones",
-        "3",
-        "2",
-        "0",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Hunter Osborne",
-        "3",
-        "0",
-        "0",
-        "0.5",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Quincy Rhodes Jr.",
-        "2",
-        "2",
-        "1",
-        "1",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Carter Stoutmire",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Antonio Sandel-Bascomb",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Brylan Green",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jamari Hawkins",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "La'khi Roland",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Donovan Whitten",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Miguel Mitchell",
-        "1",
-        "0",
-        "0",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "interceptions": {
-      "labels": [
-       "INT",
-       "YDS",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Shelton Lewis",
-        "1",
-        "11",
-        "0"
-       ],
-       [
-        "Miguel Mitchell",
-        "1",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Max Gilbert",
-        "1/2",
-        "50.0",
-        "55",
-        "2/2",
-        "5"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Gavin Rush",
-        "8",
-        "322",
-        "40.3",
-        "0",
-        "2",
-        "49"
-       ]
-      ]
-     }
-    }
-   },
-   "scoring": [
-    [
-     2,
-     "10:03",
-     "TENN",
-     "Trent Thomas 5 Yd pass from George MacIntyre (Cooper Ranvier Kick)",
-     7,
-     0
-    ],
-    [
-     3,
-     "11:04",
-     "ARK",
-     "Braylen Russell 9 Yd Run (Max Gilbert Kick)",
-     7,
-     7
-    ],
-    [
-     3,
-     "4:28",
-     "ARK",
-     "Jaden Platt 4 Yd pass from KJ Jackson (Max Gilbert Kick)",
-     7,
-     14
-    ],
-    [
-     3,
-     "1:35",
-     "TENN",
-     "Cooper Ranvier 49 Yd Field Goal  ",
-     10,
-     14
-    ],
-    [
-     4,
-     "12:52",
-     "TENN",
-     "DaSaahn Brame 1 Yd Run (Cooper Ranvier Kick)",
-     17,
-     14
-    ],
-    [
-     4,
-     "7:20",
-     "ARK",
-     "Max Gilbert 55 Yd Field Goal  ",
-     17,
-     17
-    ],
-    [
-     4,
-     "1:57",
-     "TENN",
-     "DeSean Bishop 8 Yd Run (Cooper Ranvier Kick)",
-     24,
-     17
-    ]
-   ]
-  },
-  "Alabama": {
-   "id": "401856723",
-   "venue": "Neyland Stadium",
-   "attendance": 101915,
-   "teams": [
-    {
-     "abbr": "TENN",
-     "name": "Tennessee",
-     "home": true,
-     "score": "26",
-     "lines": [
-      "9",
-      "3",
-      "7",
-      "7"
-     ]
-    },
-    {
-     "abbr": "ALA",
-     "name": "Alabama",
-     "home": false,
-     "score": "10",
-     "lines": [
-      "0",
-      "10",
-      "0",
-      "0"
-     ]
-    }
-   ],
-   "stats": {
-    "ALA": [
-     [
-      "1st Downs",
-      "12"
-     ],
-     [
-      "3rd down efficiency",
-      "2-13"
-     ],
-     [
-      "4th down efficiency",
-      "1-3"
-     ],
-     [
-      "Total Yards",
-      "201"
-     ],
-     [
-      "Passing",
-      "147"
-     ],
-     [
-      "Comp/Att",
-      "19/29"
-     ],
-     [
-      "Yards per pass",
-      "5.1"
-     ],
-     [
-      "Rushing",
-      "54"
-     ],
-     [
-      "Rushing Attempts",
-      "26"
-     ],
-     [
-      "Yards per rush",
-      "2.1"
-     ],
-     [
-      "Penalties",
-      "10-68"
-     ],
-     [
-      "Turnovers",
-      "4"
-     ],
-     [
-      "Fumbles lost",
-      "2"
-     ],
-     [
-      "Interceptions thrown",
-      "2"
-     ],
-     [
-      "Possession",
-      "24:16"
-     ]
-    ],
-    "TENN": [
-     [
-      "1st Downs",
-      "20"
-     ],
-     [
-      "3rd down efficiency",
-      "6-15"
-     ],
-     [
-      "4th down efficiency",
-      "1-1"
-     ],
-     [
-      "Total Yards",
-      "347"
-     ],
-     [
-      "Passing",
-      "197"
-     ],
-     [
-      "Comp/Att",
-      "21/31"
-     ],
-     [
-      "Yards per pass",
-      "6.4"
-     ],
-     [
-      "Rushing",
-      "150"
-     ],
-     [
-      "Rushing Attempts",
-      "41"
-     ],
-     [
-      "Yards per rush",
-      "3.7"
-     ],
-     [
-      "Penalties",
-      "8-65"
-     ],
-     [
-      "Turnovers",
-      "2"
-     ],
-     [
-      "Fumbles lost",
-      "1"
-     ],
-     [
-      "Interceptions thrown",
-      "1"
-     ],
-     [
-      "Possession",
-      "35:44"
-     ]
-    ]
-   },
-   "players": {
-    "ALA": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT"
-      ],
-      "rows": [
-       [
-        "Keelon Russell",
-        "19/29",
-        "147",
-        "5.1",
-        "0",
-        "2"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Daniel Hill",
-        "7",
-        "34",
-        "4.9",
-        "0",
-        "17"
-       ],
-       [
-        "Trae'shawn Brown",
-        "6",
-        "12",
-        "2.0",
-        "0",
-        "6"
-       ],
-       [
-        "Keelon Russell",
-        "11",
-        "6",
-        "0.5",
-        "1",
-        "19"
-       ],
-       [
-        "Lotzeir Brooks",
-        "1",
-        "1",
-        "1.0",
-        "0",
-        "1"
-       ],
-       [
-        "EJ Crowell",
-        "1",
-        "1",
-        "1.0",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Rico Scott",
-        "4",
-        "54",
-        "13.5",
-        "0",
-        "20"
-       ],
-       [
-        "Marshall Pritchett",
-        "6",
-        "39",
-        "6.5",
-        "0",
-        "14"
-       ],
-       [
-        "Lotzeir Brooks",
-        "3",
-        "26",
-        "8.7",
-        "0",
-        "11"
-       ],
-       [
-        "Kaleb Edwards",
-        "2",
-        "8",
-        "4.0",
-        "0",
-        "6"
-       ],
-       [
-        "Derek Meadows",
-        "2",
-        "8",
-        "4.0",
-        "0",
-        "5"
-       ],
-       [
-        "Daniel Hill",
-        "1",
-        "7",
-        "7.0",
-        "0",
-        "7"
-       ],
-       [
-        "Danny Lewis Jr.",
-        "1",
-        "5",
-        "5.0",
-        "0",
-        "5"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        "Daniel Hill",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "Keelon Russell",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "Luke Metz",
-        "0",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Caleb Woodson",
-        "11",
-        "6",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Bray Hubbard",
-        "10",
-        "5",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Luke Metz",
-        "7",
-        "7",
-        "0",
-        "0",
-        "0",
-        "2",
-        "0"
-       ],
-       [
-        "Yhonzae Pierre",
-        "6",
-        "2",
-        "1",
-        "1",
-        "1",
-        "2",
-        "0"
-       ],
-       [
-        "QB Reese",
-        "5",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Devan Thompkins",
-        "4",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Keon Sabb",
-        "3",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Dijon Lee Jr.",
-        "3",
-        "3",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Carmelo O'Neal",
-        "3",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Kedrick Bingley-Jones",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "London Simmons",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Zabien Brown",
-        "2",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Red Morgan",
-        "2",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jah-Marien Latham",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Noah Rogers",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Edric Hill",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Dre Kirkpatrick Jr.",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Chuck McDonald III",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ivan Taylor",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Marshall Pritchett",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Fatutoa Henry",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "interceptions": {
-      "labels": [
-       "INT",
-       "YDS",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Ivan Taylor",
-        "1",
-        "14",
-        "0"
-       ]
-      ]
-     },
-     "kickReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Dijon Lee Jr.",
-        "1",
-        "22",
-        "22.0",
-        "22",
-        "0"
-       ]
-      ]
-     },
-     "puntReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Rico Scott",
-        "1",
-        "18",
-        "18.0",
-        "18",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Conor Talty",
-        "1/1",
-        "100.0",
-        "42",
-        "1/1",
-        "4"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Alex Asparuhov",
-        "6",
-        "260",
-        "43.3",
-        "0",
-        "1",
-        "53"
-       ]
-      ]
-     }
-    },
-    "TENN": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT"
-      ],
-      "rows": [
-       [
-        "George MacIntyre",
-        "21/31",
-        "197",
-        "6.4",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "DeSean Bishop",
-        "32",
-        "159",
-        "5.0",
-        "2",
-        "20"
-       ],
-       [
-        "Daune Morris",
-        "4",
-        "12",
-        "3.0",
-        "0",
-        "7"
-       ],
-       [
-        "George MacIntyre",
-        "2",
-        "-4",
-        "-2.0",
-        "0",
-        "0"
-       ],
-       [
-        " Team",
-        "2",
-        "-7",
-        "-3.5",
-        "0",
-        "0"
-       ],
-       [
-        "Mike Matthews",
-        "1",
-        "-10",
-        "-10.0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Mike Matthews",
-        "7",
-        "85",
-        "12.1",
-        "0",
-        "19"
-       ],
-       [
-        "DaSaahn Brame",
-        "3",
-        "39",
-        "13.0",
-        "0",
-        "26"
-       ],
-       [
-        "Radarious Jackson",
-        "2",
-        "24",
-        "12.0",
-        "0",
-        "17"
-       ],
-       [
-        "DeSean Bishop",
-        "3",
-        "16",
-        "5.3",
-        "0",
-        "14"
-       ],
-       [
-        "TK Keys",
-        "2",
-        "13",
-        "6.5",
-        "0",
-        "9"
-       ],
-       [
-        "Braylon Staley",
-        "2",
-        "10",
-        "5.0",
-        "0",
-        "7"
-       ],
-       [
-        "Javin Gordon",
-        "1",
-        "7",
-        "7.0",
-        "0",
-        "7"
-       ],
-       [
-        "Daune Morris",
-        "1",
-        "3",
-        "3.0",
-        "0",
-        "3"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        " Team",
-        "2",
-        "1",
-        "0"
-       ],
-       [
-        "George MacIntyre",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Dejuan Lane",
-        "0",
-        "0",
-        "1"
-       ],
-       [
-        "Xavier Gilliam",
-        "0",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Amare Campbell",
-        "8",
-        "4",
-        "0",
-        "2",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "TJ Metcalf",
-        "6",
-        "4",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Dejuan Lane",
-        "5",
-        "4",
-        "0",
-        "1.5",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Ty Redmond",
-        "5",
-        "3",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Arion Carter",
-        "5",
-        "2",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jeremiah Telander",
-        "4",
-        "3",
-        "2",
-        "2",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Tyree Weathersby",
-        "4",
-        "2",
-        "2",
-        "2.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Edwin Spillman",
-        "4",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Qua Moss",
-        "3",
-        "2",
-        "0",
-        "0",
-        "1",
-        "2",
-        "0"
-       ],
-       [
-        "Kayin Lee",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "DaSaahn Brame",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Brayden Rouse",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Nathan Robinson",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Daevin Hobbs",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Xavier Gilliam",
-        "1",
-        "0",
-        "0",
-        "0.5",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "JJ Finch",
-        "1",
-        "0",
-        "0",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Norman",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ]
-      ]
-     },
-     "interceptions": {
-      "labels": [
-       "INT",
-       "YDS",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Kayin Lee",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Dejuan Lane",
-        "1",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "kickReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        " Team",
-        "1",
-        "-5",
-        "-5.0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "puntReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        " Team",
-        "1",
-        "0",
-        "0.0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Cooper Ranvier",
-        "4/4",
-        "100.0",
-        "41",
-        "2/2",
-        "14"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Jackson Ross",
-        "4",
-        "159",
-        "39.8",
-        "0",
-        "2",
-        "44"
-       ]
-      ]
-     }
-    }
-   },
-   "scoring": [
-    [
-     1,
-     "10:05",
-     "TENN",
-     "Cooper Ranvier 29 Yd Field Goal  ",
-     0,
-     3
-    ],
-    [
-     1,
-     "8:59",
-     "TENN",
-     "Cooper Ranvier 33 Yd Field Goal  ",
-     0,
-     6
-    ],
-    [
-     1,
-     "4:32",
-     "TENN",
-     "Cooper Ranvier 41 Yd Field Goal  ",
-     0,
-     9
-    ],
-    [
-     2,
-     "10:13",
-     "ALA",
-     "Keelon Russell 19 Yd Run (Conor Talty Kick)",
-     7,
-     9
-    ],
-    [
-     2,
-     "5:19",
-     "TENN",
-     "Cooper Ranvier 34 Yd Field Goal  ",
-     7,
-     12
-    ],
-    [
-     2,
-     "0:05",
-     "ALA",
-     "Conor Talty 42 Yd Field Goal  ",
-     10,
-     12
-    ],
-    [
-     3,
-     "5:05",
-     "TENN",
-     "DeSean Bishop 5 Yd Run (Cooper Ranvier Kick)",
-     10,
-     19
-    ],
-    [
-     4,
-     "3:17",
-     "TENN",
-     "DeSean Bishop 5 Yd Run (Cooper Ranvier Kick)",
-     10,
-     26
-    ]
-   ]
-  },
-  "South Carolina": {
-   "id": "401856731",
-   "venue": "Williams-Brice Stadium",
-   "attendance": 79193,
-   "teams": [
-    {
-     "abbr": "SC",
-     "name": "South Carolina",
-     "home": true,
-     "score": "27",
-     "lines": [
-      "14",
-      "3",
-      "0",
-      "10"
-     ]
-    },
-    {
-     "abbr": "TENN",
-     "name": "Tennessee",
-     "home": false,
-     "score": "24",
-     "lines": [
-      "0",
-      "21",
-      "0",
-      "3"
-     ]
-    }
-   ],
-   "stats": {
-    "TENN": [
-     [
-      "1st Downs",
-      "21"
-     ],
-     [
-      "3rd down efficiency",
-      "6-15"
-     ],
-     [
-      "4th down efficiency",
-      "3-4"
-     ],
-     [
-      "Total Yards",
-      "320"
-     ],
-     [
-      "Passing",
-      "136"
-     ],
-     [
-      "Comp/Att",
-      "16/23"
-     ],
-     [
-      "Yards per pass",
-      "5.9"
-     ],
-     [
-      "Rushing",
-      "184"
-     ],
-     [
-      "Rushing Attempts",
-      "50"
-     ],
-     [
-      "Yards per rush",
-      "3.7"
-     ],
-     [
-      "Penalties",
-      "12-90"
-     ],
-     [
-      "Turnovers",
-      "1"
-     ],
-     [
-      "Fumbles lost",
-      "1"
-     ],
-     [
-      "Interceptions thrown",
-      "0"
-     ],
-     [
-      "Possession",
-      "34:12"
-     ]
-    ],
-    "SC": [
-     [
-      "1st Downs",
-      "21"
-     ],
-     [
-      "3rd down efficiency",
-      "5-13"
-     ],
-     [
-      "4th down efficiency",
-      "2-3"
-     ],
-     [
-      "Total Yards",
-      "344"
-     ],
-     [
-      "Passing",
-      "210"
-     ],
-     [
-      "Comp/Att",
-      "18/32"
-     ],
-     [
-      "Yards per pass",
-      "6.6"
-     ],
-     [
-      "Rushing",
-      "134"
-     ],
-     [
-      "Rushing Attempts",
-      "31"
-     ],
-     [
-      "Yards per rush",
-      "4.3"
-     ],
-     [
-      "Penalties",
-      "9-71"
-     ],
-     [
-      "Turnovers",
-      "1"
-     ],
-     [
-      "Fumbles lost",
-      "0"
-     ],
-     [
-      "Interceptions thrown",
-      "1"
-     ],
-     [
-      "Possession",
-      "25:48"
-     ]
-    ]
-   },
-   "players": {
-    "TENN": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "George MacIntyre",
-        "16/23",
-        "136",
-        "5.9",
-        "0",
-        "0",
-        "18.9"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "DeSean Bishop",
-        "32",
-        "120",
-        "3.8",
-        "1",
-        "20"
-       ],
-       [
-        "Javin Gordon",
-        "6",
-        "41",
-        "6.8",
-        "0",
-        "11"
-       ],
-       [
-        "George MacIntyre",
-        "7",
-        "9",
-        "1.3",
-        "0",
-        "12"
-       ],
-       [
-        "Mike Matthews",
-        "1",
-        "8",
-        "8.0",
-        "1",
-        "8"
-       ],
-       [
-        "Daune Morris",
-        "3",
-        "5",
-        "1.7",
-        "0",
-        "3"
-       ],
-       [
-        "DaSaahn Brame",
-        "1",
-        "1",
-        "1.0",
-        "1",
-        "1"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Braylon Staley",
-        "6",
-        "56",
-        "9.3",
-        "0",
-        "27"
-       ],
-       [
-        "Mike Matthews",
-        "5",
-        "47",
-        "9.4",
-        "0",
-        "19"
-       ],
-       [
-        "DaSaahn Brame",
-        "2",
-        "12",
-        "6.0",
-        "0",
-        "7"
-       ],
-       [
-        "DeSean Bishop",
-        "1",
-        "10",
-        "10.0",
-        "0",
-        "10"
-       ],
-       [
-        "Radarious Jackson",
-        "1",
-        "6",
-        "6.0",
-        "0",
-        "6"
-       ],
-       [
-        "Javin Gordon",
-        "1",
-        "5",
-        "5.0",
-        "0",
-        "5"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        "George MacIntyre",
-        "1",
-        "1",
-        "0"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Dejuan Lane",
-        "8",
-        "8",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "TJ Metcalf",
-        "7",
-        "4",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Amare Campbell",
-        "6",
-        "5",
-        "1",
-        "1.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ty Redmond",
-        "6",
-        "4",
-        "0",
-        "0",
-        "3",
-        "0",
-        "0"
-       ],
-       [
-        "Jeremiah Telander",
-        "6",
-        "1",
-        "0",
-        "1",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "Xavier Gilliam",
-        "3",
-        "1",
-        "1",
-        "1",
-        "0",
-        "3",
-        "0"
-       ],
-       [
-        "Nathan Robinson",
-        "3",
-        "1",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Arion Carter",
-        "3",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Mariyon Dye",
-        "2",
-        "2",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Edwin Spillman",
-        "2",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Qua Moss",
-        "2",
-        "1",
-        "1",
-        "1.5",
-        "0",
-        "2",
-        "0"
-       ],
-       [
-        "Tyree Weathersby",
-        "2",
-        "1",
-        "0.5",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "TJ White",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Daevin Hobbs",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Norman",
-        "1",
-        "0",
-        "0.5",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "JJ Finch",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jamyan Theodore",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "interceptions": {
-      "labels": [
-       "INT",
-       "YDS",
-       "TD"
-      ],
-      "rows": [
-       [
-        "TJ Metcalf",
-        "1",
-        "1",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Cooper Ranvier",
-        "1/1",
-        "100.0",
-        "37",
-        "3/3",
-        "6"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Jackson Ross",
-        "4",
-        "173",
-        "43.3",
-        "0",
-        "1",
-        "50"
-       ]
-      ]
-     }
-    },
-    "SC": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "LaNorris Sellers",
-        "18/32",
-        "210",
-        "6.6",
-        "1",
-        "1",
-        "77.9"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "LaNorris Sellers",
-        "18",
-        "96",
-        "5.3",
-        "2",
-        "31"
-       ],
-       [
-        "Matt Fuller",
-        "9",
-        "28",
-        "3.1",
-        "0",
-        "11"
-       ],
-       [
-        "Jabree Coleman",
-        "4",
-        "10",
-        "2.5",
-        "0",
-        "7"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Mazeo Bennett Jr.",
-        "6",
-        "88",
-        "14.7",
-        "1",
-        "39"
-       ],
-       [
-        "DJ Black",
-        "3",
-        "48",
-        "16.0",
-        "0",
-        "27"
-       ],
-       [
-        "Maurice Brown II",
-        "2",
-        "34",
-        "17.0",
-        "0",
-        "28"
-       ],
-       [
-        "Brady Hunt",
-        "1",
-        "18",
-        "18.0",
-        "0",
-        "18"
-       ],
-       [
-        "Jabree Coleman",
-        "2",
-        "10",
-        "5.0",
-        "0",
-        "7"
-       ],
-       [
-        "Donovan Murph",
-        "1",
-        "8",
-        "8.0",
-        "0",
-        "8"
-       ],
-       [
-        "Christian Clark",
-        "1",
-        "2",
-        "2.0",
-        "0",
-        "2"
-       ],
-       [
-        "Matt Fuller",
-        "2",
-        "2",
-        "1.0",
-        "0",
-        "7"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        "LaNorris Sellers",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Tomiwa Durojaiye",
-        "0",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Fred Johnson",
-        "14",
-        "10",
-        "0",
-        "0.5",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Justin Okoronkwo",
-        "10",
-        "3",
-        "0",
-        "1.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Peyton Williams",
-        "9",
-        "4",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Noah Clark",
-        "8",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Judge Collier",
-        "7",
-        "4",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "David Bucey",
-        "4",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Kelby Collins",
-        "4",
-        "1",
-        "0",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Kendall Daniels Jr.",
-        "4",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Gerald Kilgore",
-        "3",
-        "2",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Gabriel Brownlow-Dindy",
-        "3",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Tomiwa Durojaiye",
-        "2",
-        "2",
-        "1",
-        "1",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Dylan Stewart",
-        "2",
-        "2",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "J'Zavien Currence",
-        "2",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Caleb Herring",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Anthony Addison",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Vicari Swain",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Aiden Harris",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Julian Walker",
-        "1",
-        "1",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Shawn Murphy",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Malik Clark",
-        "1",
-        "0",
-        "0",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Damarcus Leach",
-        "0",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "puntReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Donovan Murph",
-        "1",
-        "5",
-        "5.0",
-        "5",
-        "0"
-       ],
-       [
-        "Vicari Swain",
-        "1",
-        "0",
-        "0.0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Malik Orsan",
-        "2/2",
-        "100.0",
-        "48",
-        "3/3",
-        "9"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Mason Love",
-        "3",
-        "131",
-        "43.7",
-        "0",
-        "1",
-        "48"
-       ]
-      ]
-     }
-    }
-   },
-   "scoring": [
-    [
-     1,
-     "10:02",
-     "SC",
-     "Mazeo Bennett Jr. 17 Yd pass from LaNorris Sellers (Malik Orsan Kick)",
-     0,
-     7
-    ],
-    [
-     1,
-     "8:17",
-     "SC",
-     "LaNorris Sellers 31 Yd Run (Malik Orsan Kick)",
-     0,
-     14
-    ],
-    [
-     2,
-     "14:12",
-     "TENN",
-     "DeSean Bishop 1 Yd Run (Cooper Ranvier Kick)",
-     7,
-     14
-    ],
-    [
-     2,
-     "8:06",
-     "TENN",
-     "DaSaahn Brame 1 Yd Run (Cooper Ranvier Kick)",
-     14,
-     14
-    ],
-    [
-     2,
-     "1:44",
-     "SC",
-     "Malik Orsan 22 Yd Field Goal  ",
-     14,
-     17
-    ],
-    [
-     2,
-     "0:24",
-     "TENN",
-     "Mike Matthews 8 Yd Run (Cooper Ranvier Kick)",
-     21,
-     17
-    ],
-    [
-     4,
-     "11:46",
-     "TENN",
-     "Cooper Ranvier 37 Yd Field Goal  ",
-     24,
-     17
-    ],
-    [
-     4,
-     "1:17",
-     "SC",
-     "LaNorris Sellers 4 Yd Run (Malik Orsan Kick)",
-     24,
-     24
-    ],
-    [
-     4,
-     "0:00",
-     "SC",
-     "Malik Orsan 48 Yd Field Goal ",
-     24,
-     27
-    ]
-   ]
-  },
-  "Kentucky": {
-   "id": "401856745",
-   "venue": "Neyland Stadium",
-   "attendance": 101915,
-   "teams": [
-    {
-     "abbr": "TENN",
-     "name": "Tennessee",
-     "home": true,
-     "score": "34",
-     "lines": [
-      "7",
-      "3",
-      "3",
-      "21"
-     ]
-    },
-    {
-     "abbr": "UK",
-     "name": "Kentucky",
-     "home": false,
-     "score": "6",
-     "lines": [
-      "0",
-      "6",
-      "0",
-      "0"
-     ]
-    }
-   ],
-   "stats": {
-    "UK": [
-     [
-      "1st Downs",
-      "20"
-     ],
-     [
-      "3rd down efficiency",
-      "6-14"
-     ],
-     [
-      "4th down efficiency",
-      "0-2"
-     ],
-     [
-      "Total Yards",
-      "361"
-     ],
-     [
-      "Passing",
-      "224"
-     ],
-     [
-      "Comp/Att",
-      "26/34"
-     ],
-     [
-      "Yards per pass",
-      "6.6"
-     ],
-     [
-      "Rushing",
-      "137"
-     ],
-     [
-      "Rushing Attempts",
-      "37"
-     ],
-     [
-      "Yards per rush",
-      "3.7"
-     ],
-     [
-      "Penalties",
-      "7-50"
-     ],
-     [
-      "Turnovers",
-      "3"
-     ],
-     [
-      "Fumbles lost",
-      "2"
-     ],
-     [
-      "Interceptions thrown",
-      "1"
-     ],
-     [
-      "Possession",
-      "35:17"
-     ]
-    ],
-    "TENN": [
-     [
-      "1st Downs",
-      "14"
-     ],
-     [
-      "3rd down efficiency",
-      "5-12"
-     ],
-     [
-      "4th down efficiency",
-      "1-1"
-     ],
-     [
-      "Total Yards",
-      "389"
-     ],
-     [
-      "Passing",
-      "149"
-     ],
-     [
-      "Comp/Att",
-      "10/15"
-     ],
-     [
-      "Yards per pass",
-      "9.9"
-     ],
-     [
-      "Rushing",
-      "240"
-     ],
-     [
-      "Rushing Attempts",
-      "37"
-     ],
-     [
-      "Yards per rush",
-      "6.5"
-     ],
-     [
-      "Penalties",
-      "6-60"
-     ],
-     [
-      "Turnovers",
-      "0"
-     ],
-     [
-      "Fumbles lost",
-      "0"
-     ],
-     [
-      "Interceptions thrown",
-      "0"
-     ],
-     [
-      "Possession",
-      "24:43"
-     ]
-    ]
-   },
-   "players": {
-    "UK": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "Kenny Minchey",
-        "26/34",
-        "224",
-        "6.6",
-        "0",
-        "1",
-        "57.2"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "CJ Baxter",
-        "11",
-        "54",
-        "4.9",
-        "0",
-        "11"
-       ],
-       [
-        "Jovantae Barnes",
-        "7",
-        "48",
-        "6.9",
-        "0",
-        "19"
-       ],
-       [
-        "Jason Patterson",
-        "7",
-        "30",
-        "4.3",
-        "0",
-        "9"
-       ],
-       [
-        "Mikkel Skinner",
-        "2",
-        "6",
-        "3.0",
-        "0",
-        "6"
-       ],
-       [
-        "Kenny Minchey",
-        "10",
-        "-1",
-        "-0.1",
-        "0",
-        "12"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Willie Rodriguez",
-        "6",
-        "81",
-        "13.5",
-        "0",
-        "38"
-       ],
-       [
-        "Kenny Darby",
-        "7",
-        "69",
-        "9.9",
-        "0",
-        "33"
-       ],
-       [
-        "Nic Anderson",
-        "3",
-        "26",
-        "8.7",
-        "0",
-        "12"
-       ],
-       [
-        "DJ Miller",
-        "4",
-        "23",
-        "5.8",
-        "0",
-        "12"
-       ],
-       [
-        "CJ Baxter",
-        "4",
-        "19",
-        "4.8",
-        "0",
-        "10"
-       ],
-       [
-        "Jason Patterson",
-        "1",
-        "4",
-        "4.0",
-        "0",
-        "4"
-       ],
-       [
-        "Mikkel Skinner",
-        "1",
-        "2",
-        "2.0",
-        "0",
-        "2"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        "Jovantae Barnes",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "Kenny Minchey",
-        "1",
-        "1",
-        "0"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Ty Bryant",
-        "9",
-        "5",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Elijah Barnes",
-        "7",
-        "5",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Grant Godfrey",
-        "6",
-        "0",
-        "0",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Mi'Quise Humphrey-Grace",
-        "5",
-        "4",
-        "1",
-        "1.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Tavion Gadson",
-        "4",
-        "4",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Aaron Gates",
-        "4",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Castell",
-        "3",
-        "2",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Hasaan Sykes",
-        "3",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Dominic Wiseman",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Sam Greene",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ahmad Breaux",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Alex Afari Jr.",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jamarrion Harkless",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Malachi Wood",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Cyrus Reyes",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Terhyon Nichols",
-        "1",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Cedric Works",
-        "1",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "kickReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Ja'Kayden Ferguson",
-        "1",
-        "18",
-        "18.0",
-        "18",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Adam Zouagui",
-        "2/2",
-        "100.0",
-        "43",
-        "0/0",
-        "6"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Wilson Berry",
-        "3",
-        "111",
-        "37.0",
-        "0",
-        "2",
-        "46"
-       ]
-      ]
-     }
-    },
-    "TENN": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "George MacIntyre",
-        "9/14",
-        "125",
-        "8.9",
-        "0",
-        "0",
-        "60.7"
-       ],
-       [
-        "Faizon Brandon",
-        "1/1",
-        "24",
-        "24.0",
-        "1",
-        "0",
-        "--"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "DeSean Bishop",
-        "25",
-        "109",
-        "4.4",
-        "2",
-        "19"
-       ],
-       [
-        "Daune Morris",
-        "5",
-        "85",
-        "17.0",
-        "1",
-        "66"
-       ],
-       [
-        "Faizon Brandon",
-        "1",
-        "29",
-        "29.0",
-        "0",
-        "29"
-       ],
-       [
-        "Braylon Staley",
-        "1",
-        "9",
-        "9.0",
-        "0",
-        "9"
-       ],
-       [
-        "Javin Gordon",
-        "2",
-        "9",
-        "4.5",
-        "0",
-        "6"
-       ],
-       [
-        "George MacIntyre",
-        "2",
-        "1",
-        "0.5",
-        "0",
-        "8"
-       ],
-       [
-        " Team",
-        "1",
-        "-2",
-        "-2.0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Braylon Staley",
-        "4",
-        "50",
-        "12.5",
-        "0",
-        "34"
-       ],
-       [
-        "Mike Matthews",
-        "3",
-        "38",
-        "12.7",
-        "1",
-        "24"
-       ],
-       [
-        "Radarious Jackson",
-        "1",
-        "36",
-        "36.0",
-        "0",
-        "36"
-       ],
-       [
-        "Luca Wolf",
-        "1",
-        "22",
-        "22.0",
-        "0",
-        "22"
-       ],
-       [
-        "DaSaahn Brame",
-        "1",
-        "3",
-        "3.0",
-        "0",
-        "3"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        "Kayin Lee",
-        "0",
-        "0",
-        "1"
-       ],
-       [
-        "Mariyon Dye",
-        "0",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Arion Carter",
-        "13",
-        "10",
-        "2",
-        "4",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Jeremiah Telander",
-        "10",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Qua Moss",
-        "9",
-        "6",
-        "1",
-        "1",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "Edwin Spillman",
-        "9",
-        "5",
-        "0.5",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "TJ Metcalf",
-        "8",
-        "2",
-        "0.5",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ty Redmond",
-        "7",
-        "5",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Amare Campbell",
-        "6",
-        "4",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Dejuan Lane",
-        "4",
-        "4",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Norman",
-        "3",
-        "0",
-        "0",
-        "0.5",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Kayin Lee",
-        "2",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "JJ Finch",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Tyree Weathersby",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "DJ Burks",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Nathan Robinson",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Daevin Hobbs",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Xavier Gilliam",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "2",
-        "0"
-       ],
-       [
-        "Hezekiah Harris",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Mike Bethea II",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "interceptions": {
-      "labels": [
-       "INT",
-       "YDS",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Dejuan Lane",
-        "1",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Cooper Ranvier",
-        "2/2",
-        "100.0",
-        "48",
-        "4/4",
-        "10"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Jackson Ross",
-        "4",
-        "171",
-        "42.8",
-        "0",
-        "3",
-        "46"
-       ]
-      ]
-     }
-    }
-   },
-   "scoring": [
-    [
-     1,
-     "0:56",
-     "TENN",
-     "Daune Morris 66 Yd Run (Cooper Ranvier Kick)",
-     0,
-     7
-    ],
-    [
-     2,
-     "9:53",
-     "UK",
-     "Adam Zouagui 43 Yd Field Goal  ",
-     3,
-     7
-    ],
-    [
-     2,
-     "7:16",
-     "TENN",
-     "Cooper Ranvier 48 Yd Field Goal  ",
-     3,
-     10
-    ],
-    [
-     2,
-     "0:09",
-     "UK",
-     "Adam Zouagui 25 Yd Field Goal  ",
-     6,
-     10
-    ],
-    [
-     3,
-     "10:44",
-     "TENN",
-     "Cooper Ranvier 39 Yd Field Goal  ",
-     6,
-     13
-    ],
-    [
-     4,
-     "13:34",
-     "TENN",
-     "Mike Matthews 24 Yd pass from Faizon Brandon (Cooper Ranvier Kick)",
-     6,
-     20
-    ],
-    [
-     4,
-     "9:45",
-     "TENN",
-     "DeSean Bishop 5 Yd Run (Cooper Ranvier Kick)",
-     6,
-     27
-    ],
-    [
-     4,
-     "1:06",
-     "TENN",
-     "DeSean Bishop 5 Yd Run (Cooper Ranvier Kick)",
-     6,
-     34
-    ]
-   ]
-  },
-  "Texas A&M": {
-   "id": "401856888",
-   "venue": "Kyle Field",
-   "attendance": 108504,
-   "teams": [
-    {
-     "abbr": "TA&M",
-     "name": "Texas A&M",
-     "home": true,
-     "score": "7",
-     "lines": [
-      "0",
-      "7",
-      "0",
-      "0"
-     ]
-    },
-    {
-     "abbr": "TENN",
-     "name": "Tennessee",
-     "home": false,
-     "score": "22",
-     "lines": [
-      "3",
-      "3",
-      "3",
-      "13"
-     ]
-    }
-   ],
-   "stats": {
-    "TENN": [
-     [
-      "1st Downs",
-      "18"
-     ],
-     [
-      "3rd down efficiency",
-      "5-17"
-     ],
-     [
-      "4th down efficiency",
-      "2-2"
-     ],
-     [
-      "Total Yards",
-      "310"
-     ],
-     [
-      "Passing",
-      "114"
-     ],
-     [
-      "Comp/Att",
-      "14/18"
-     ],
-     [
-      "Yards per pass",
-      "6.3"
-     ],
-     [
-      "Rushing",
-      "196"
-     ],
-     [
-      "Rushing Attempts",
-      "56"
-     ],
-     [
-      "Yards per rush",
-      "3.5"
-     ],
-     [
-      "Penalties",
-      "3-25"
-     ],
-     [
-      "Turnovers",
-      "0"
-     ],
-     [
-      "Fumbles lost",
-      "0"
-     ],
-     [
-      "Interceptions thrown",
-      "0"
-     ],
-     [
-      "Possession",
-      "42:11"
-     ]
-    ],
-    "TA&M": [
-     [
-      "1st Downs",
-      "8"
-     ],
-     [
-      "3rd down efficiency",
-      "2-11"
-     ],
-     [
-      "4th down efficiency",
-      "0-1"
-     ],
-     [
-      "Total Yards",
-      "179"
-     ],
-     [
-      "Passing",
-      "93"
-     ],
-     [
-      "Comp/Att",
-      "11/25"
-     ],
-     [
-      "Yards per pass",
-      "3.7"
-     ],
-     [
-      "Rushing",
-      "86"
-     ],
-     [
-      "Rushing Attempts",
-      "19"
-     ],
-     [
-      "Yards per rush",
-      "4.5"
-     ],
-     [
-      "Penalties",
-      "4-39"
-     ],
-     [
-      "Turnovers",
-      "2"
-     ],
-     [
-      "Fumbles lost",
-      "0"
-     ],
-     [
-      "Interceptions thrown",
-      "2"
-     ],
-     [
-      "Possession",
-      "17:49"
-     ]
-    ]
-   },
-   "players": {
-    "TENN": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "George MacIntyre",
-        "13/17",
-        "109",
-        "6.4",
-        "0",
-        "0",
-        "38.2"
-       ],
-       [
-        "Faizon Brandon",
-        "1/1",
-        "5",
-        "5.0",
-        "1",
-        "0",
-        "--"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "DeSean Bishop",
-        "34",
-        "97",
-        "2.9",
-        "0",
-        "9"
-       ],
-       [
-        "Javin Gordon",
-        "11",
-        "78",
-        "7.1",
-        "0",
-        "21"
-       ],
-       [
-        "Faizon Brandon",
-        "6",
-        "36",
-        "6.0",
-        "0",
-        "18"
-       ],
-       [
-        "DaSaahn Brame",
-        "1",
-        "2",
-        "2.0",
-        "0",
-        "2"
-       ],
-       [
-        " Team",
-        "1",
-        "-1",
-        "-1.0",
-        "0",
-        "0"
-       ],
-       [
-        "George MacIntyre",
-        "3",
-        "-16",
-        "-5.3",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Mike Matthews",
-        "2",
-        "42",
-        "21.0",
-        "0",
-        "25"
-       ],
-       [
-        "Braylon Staley",
-        "4",
-        "34",
-        "8.5",
-        "0",
-        "16"
-       ],
-       [
-        "DaSaahn Brame",
-        "3",
-        "15",
-        "5.0",
-        "1",
-        "6"
-       ],
-       [
-        "Radarious Jackson",
-        "1",
-        "15",
-        "15.0",
-        "0",
-        "15"
-       ],
-       [
-        "TK Keys",
-        "1",
-        "6",
-        "6.0",
-        "0",
-        "6"
-       ],
-       [
-        "Javin Gordon",
-        "1",
-        "5",
-        "5.0",
-        "0",
-        "5"
-       ],
-       [
-        "DeSean Bishop",
-        "2",
-        "-3",
-        "-1.5",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "TJ Metcalf",
-        "8",
-        "5",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Arion Carter",
-        "7",
-        "2",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Amare Campbell",
-        "5",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jeremiah Telander",
-        "4",
-        "3",
-        "0",
-        "1",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Dejuan Lane",
-        "3",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ty Redmond",
-        "3",
-        "1",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Daevin Hobbs",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Norman",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "2",
-        "0"
-       ],
-       [
-        "Edwin Spillman",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Trent Thomas",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Qua Moss",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Brayden Rouse",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "DJ Burks",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Josh Turbyville",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ethan Utley",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Mariyon Dye",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "TJ White",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ryan Scott",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Carson Gentle",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Xavier Gilliam",
-        "0",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "interceptions": {
-      "labels": [
-       "INT",
-       "YDS",
-       "TD"
-      ],
-      "rows": [
-       [
-        "TJ Metcalf",
-        "1",
-        "37",
-        "0"
-       ],
-       [
-        "Dejuan Lane",
-        "1",
-        "21",
-        "0"
-       ]
-      ]
-     },
-     "puntReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Qua Moss",
-        "2",
-        "33",
-        "16.5",
-        "33",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Cooper Ranvier",
-        "5/5",
-        "100.0",
-        "44",
-        "1/1",
-        "16"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Jackson Ross",
-        "5",
-        "238",
-        "47.6",
-        "0",
-        "0",
-        "51"
-       ]
-      ]
-     }
-    },
-    "TA&M": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "Marcel Reed",
-        "9/22",
-        "71",
-        "3.2",
-        "0",
-        "1",
-        "5.0"
-       ],
-       [
-        "Brady Hart",
-        "2/3",
-        "22",
-        "7.3",
-        "0",
-        "1",
-        "--"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "KJ Edwards",
-        "7",
-        "44",
-        "6.3",
-        "1",
-        "25"
-       ],
-       [
-        "Rueben Owens II",
-        "10",
-        "39",
-        "3.9",
-        "0",
-        "10"
-       ],
-       [
-        "Jamarion Morrow",
-        "2",
-        "3",
-        "1.5",
-        "0",
-        "2"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Mario Craver",
-        "5",
-        "49",
-        "9.8",
-        "0",
-        "19"
-       ],
-       [
-        "Aaron Gregory",
-        "1",
-        "23",
-        "23.0",
-        "0",
-        "23"
-       ],
-       [
-        "Houston Thomas",
-        "2",
-        "13",
-        "6.5",
-        "0",
-        "10"
-       ],
-       [
-        "Isaiah Horton",
-        "2",
-        "5",
-        "2.5",
-        "0",
-        "5"
-       ],
-       [
-        "Richie Anderson III",
-        "1",
-        "3",
-        "3.0",
-        "0",
-        "3"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Dalton Brooks",
-        "11",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Tawfiq Byard",
-        "11",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ray Coney",
-        "9",
-        "3",
-        "0",
-        "1.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Marcus Ratcliffe",
-        "8",
-        "4",
-        "0",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Noah Mikhail",
-        "8",
-        "4",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Marco Jones",
-        "7",
-        "3",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Daymion Sanford",
-        "7",
-        "1",
-        "1",
-        "2",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "CJ Mims",
-        "5",
-        "2",
-        "0",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Angelo McCullom",
-        "5",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "T.J. Searcy",
-        "5",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Shaw",
-        "4",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "DJ Hicks",
-        "4",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Brandon Davis-Swain",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Bryce Perry-Wright",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Dezz Ricks",
-        "2",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Sam M'Pemba",
-        "2",
-        "1",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Julio Humphrey",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Landon Rink",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Chance Collins",
-        "2",
-        "1",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "DJ Sanders",
-        "2",
-        "0",
-        "0",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Lamont Rogers",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Anto Saka",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "kickReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Jamarion Morrow",
-        "3",
-        "59",
-        "19.7",
-        "22",
-        "0"
-       ]
-      ]
-     },
-     "puntReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Bravion Rogers",
-        "1",
-        "18",
-        "18.0",
-        "18",
-        "0"
-       ],
-       [
-        "Mario Craver",
-        "1",
-        "2",
-        "2.0",
-        "2",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "David Olano",
-        "0/1",
-        "0.0",
-        "0",
-        "1/1",
-        "1"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Tyler White",
-        "7",
-        "356",
-        "50.9",
-        "0",
-        "4",
-        "62"
-       ]
-      ]
-     }
-    }
-   },
-   "scoring": [
-    [
-     1,
-     "5:32",
-     "TENN",
-     "Cooper Ranvier 23 Yd Field Goal  ",
-     3,
-     0
-    ],
-    [
-     2,
-     "12:36",
-     "TA&M",
-     "KJ Edwards 25 Yd Run (David Olano Kick)",
-     3,
-     7
-    ],
-    [
-     2,
-     "6:01",
-     "TENN",
-     "Cooper Ranvier 30 Yd Field Goal  ",
-     6,
-     7
-    ],
-    [
-     3,
-     "1:21",
-     "TENN",
-     "Cooper Ranvier 32 Yd Field Goal  ",
-     9,
-     7
-    ],
-    [
-     4,
-     "9:38",
-     "TENN",
-     "DaSaahn Brame 5 Yd pass from Faizon Brandon (Cooper Ranvier Kick)",
-     16,
-     7
-    ],
-    [
-     4,
-     "6:18",
-     "TENN",
-     "Cooper Ranvier 44 Yd Field Goal  ",
-     19,
-     7
-    ],
-    [
-     4,
-     "2:44",
-     "TENN",
-     "Cooper Ranvier 27 Yd Field Goal  ",
-     22,
-     7
-    ]
-   ]
-  },
-  "LSU": {
-   "id": "401856754",
-   "venue": "Neyland Stadium",
-   "attendance": 101915,
-   "teams": [
-    {
-     "abbr": "TENN",
-     "name": "Tennessee",
-     "home": true,
-     "score": "27",
-     "lines": [
-      "0",
-      "10",
-      "3",
-      "14"
-     ]
-    },
-    {
-     "abbr": "LSU",
-     "name": "LSU",
-     "home": false,
-     "score": "13",
-     "lines": [
-      "6",
-      "0",
-      "7",
-      "0"
-     ]
-    }
-   ],
-   "stats": {
-    "LSU": [
-     [
-      "1st Downs",
-      "16"
-     ],
-     [
-      "3rd down efficiency",
-      "5-17"
-     ],
-     [
-      "4th down efficiency",
-      "0-2"
-     ],
-     [
-      "Total Yards",
-      "265"
-     ],
-     [
-      "Passing",
-      "222"
-     ],
-     [
-      "Comp/Att",
-      "27/39"
-     ],
-     [
-      "Yards per pass",
-      "5.7"
-     ],
-     [
-      "Rushing",
-      "43"
-     ],
-     [
-      "Rushing Attempts",
-      "34"
-     ],
-     [
-      "Yards per rush",
-      "1.3"
-     ],
-     [
-      "Penalties",
-      "16-98"
-     ],
-     [
-      "Turnovers",
-      "3"
-     ],
-     [
-      "Fumbles lost",
-      "3"
-     ],
-     [
-      "Interceptions thrown",
-      "0"
-     ],
-     [
-      "Possession",
-      "30:29"
-     ]
-    ],
-    "TENN": [
-     [
-      "1st Downs",
-      "17"
-     ],
-     [
-      "3rd down efficiency",
-      "4-17"
-     ],
-     [
-      "4th down efficiency",
-      "1-2"
-     ],
-     [
-      "Total Yards",
-      "308"
-     ],
-     [
-      "Passing",
-      "105"
-     ],
-     [
-      "Comp/Att",
-      "14/28"
-     ],
-     [
-      "Yards per pass",
-      "3.8"
-     ],
-     [
-      "Rushing",
-      "203"
-     ],
-     [
-      "Rushing Attempts",
-      "43"
-     ],
-     [
-      "Yards per rush",
-      "4.7"
-     ],
-     [
-      "Penalties",
-      "11-89"
-     ],
-     [
-      "Turnovers",
-      "3"
-     ],
-     [
-      "Fumbles lost",
-      "2"
-     ],
-     [
-      "Interceptions thrown",
-      "1"
-     ],
-     [
-      "Possession",
-      "29:31"
-     ]
-    ]
-   },
-   "players": {
-    "LSU": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "Sam Leavitt",
-        "27/39",
-        "222",
-        "5.7",
-        "1",
-        "0",
-        "56.5"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Dilin Jones",
-        "17",
-        "50",
-        "2.9",
-        "0",
-        "34"
-       ],
-       [
-        "Eugene Wilson III",
-        "3",
-        "10",
-        "3.3",
-        "0",
-        "6"
-       ],
-       [
-        " Team",
-        "2",
-        "-8",
-        "-4.0",
-        "0",
-        "0"
-       ],
-       [
-        "Sam Leavitt",
-        "12",
-        "-9",
-        "-0.8",
-        "0",
-        "8"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Trey'Dez Green",
-        "7",
-        "72",
-        "10.3",
-        "1",
-        "26"
-       ],
-       [
-        "Malik Elzy",
-        "4",
-        "53",
-        "13.3",
-        "0",
-        "23"
-       ],
-       [
-        "Eugene Wilson III",
-        "8",
-        "43",
-        "5.4",
-        "0",
-        "12"
-       ],
-       [
-        "Tre' Brown",
-        "1",
-        "30",
-        "30.0",
-        "0",
-        "30"
-       ],
-       [
-        "Dilin Jones",
-        "4",
-        "13",
-        "3.3",
-        "0",
-        "10"
-       ],
-       [
-        "Jackson Harris",
-        "2",
-        "7",
-        "3.5",
-        "0",
-        "5"
-       ],
-       [
-        "Corey Barber Jr.",
-        "1",
-        "4",
-        "4.0",
-        "0",
-        "4"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        " Team",
-        "2",
-        "1",
-        "0"
-       ],
-       [
-        "Sam Leavitt",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "Dilin Jones",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "Ty Benefield",
-        "0",
-        "0",
-        "1"
-       ],
-       [
-        "PJ Woodland",
-        "0",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Davhon Keys",
-        "14",
-        "9",
-        "1",
-        "2",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "TJ Dottery",
-        "8",
-        "4",
-        "0",
-        "1",
-        "2",
-        "1",
-        "0"
-       ],
-       [
-        "Ty Benefield",
-        "8",
-        "2",
-        "1",
-        "1",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Malik Blocton",
-        "7",
-        "6",
-        "0",
-        "2",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "PJ Woodland",
-        "7",
-        "5",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Jhase Thomas",
-        "6",
-        "5",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Tamarcus Cooley",
-        "4",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Deuce Geralds",
-        "4",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Tylen Singleton",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Dominick McKinley",
-        "2",
-        "1",
-        "0",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "DJ Pickett",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Zach Grace",
-        "2",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Ross",
-        "2",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Ja'Keem Jackson",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "CJ Jimcoily",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Stephiylan Green",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Princewill Umanmielen",
-        "1",
-        "0",
-        "0",
-        "0.5",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Seaton",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Corey Barber Jr.",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "interceptions": {
-      "labels": [
-       "INT",
-       "YDS",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Davhon Keys",
-        "1",
-        "4",
-        "0"
-       ]
-      ]
-     },
-     "puntReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Eugene Wilson III",
-        "1",
-        "2",
-        "2.0",
-        "2",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Scott Starzyk",
-        "2/2",
-        "100.0",
-        "44",
-        "1/1",
-        "7"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Grant Chadwick",
-        "7",
-        "300",
-        "42.9",
-        "0",
-        "0",
-        "55"
-       ],
-       [
-        "Hayden Craig",
-        "1",
-        "42",
-        "42.0",
-        "0",
-        "1",
-        "42"
-       ]
-      ]
-     }
-    },
-    "TENN": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "George MacIntyre",
-        "12/21",
-        "79",
-        "3.8",
-        "1",
-        "0",
-        "32.6"
-       ],
-       [
-        "Braylon Staley",
-        "1/1",
-        "20",
-        "20.0",
-        "0",
-        "0",
-        "--"
-       ],
-       [
-        "Faizon Brandon",
-        "1/6",
-        "6",
-        "1.0",
-        "0",
-        "1",
-        "12.8"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Faizon Brandon",
-        "12",
-        "112",
-        "9.3",
-        "2",
-        "55"
-       ],
-       [
-        "Javin Gordon",
-        "10",
-        "54",
-        "5.4",
-        "0",
-        "16"
-       ],
-       [
-        "DeSean Bishop",
-        "18",
-        "52",
-        "2.9",
-        "0",
-        "17"
-       ],
-       [
-        "George MacIntyre",
-        "3",
-        "-15",
-        "-5.0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "DaSaahn Brame",
-        "6",
-        "40",
-        "6.7",
-        "1",
-        "14"
-       ],
-       [
-        "Faizon Brandon",
-        "1",
-        "20",
-        "20.0",
-        "0",
-        "20"
-       ],
-       [
-        "Braylon Staley",
-        "2",
-        "14",
-        "7.0",
-        "0",
-        "7"
-       ],
-       [
-        "DeSean Bishop",
-        "2",
-        "13",
-        "6.5",
-        "0",
-        "8"
-       ],
-       [
-        "Radarious Jackson",
-        "1",
-        "9",
-        "9.0",
-        "0",
-        "9"
-       ],
-       [
-        "Javin Gordon",
-        "2",
-        "9",
-        "4.5",
-        "0",
-        "6"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        "Faizon Brandon",
-        "2",
-        "1",
-        "0"
-       ],
-       [
-        "Qua Moss",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "Dejuan Lane",
-        "0",
-        "0",
-        "1"
-       ],
-       [
-        "Arion Carter",
-        "0",
-        "0",
-        "1"
-       ],
-       [
-        "Xavier Gilliam",
-        "0",
-        "0",
-        "1"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Arion Carter",
-        "10",
-        "8",
-        "1",
-        "2",
-        "0",
-        "2",
-        "0"
-       ],
-       [
-        "Dejuan Lane",
-        "8",
-        "6",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "TJ Metcalf",
-        "8",
-        "1",
-        "0",
-        "0.5",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Qua Moss",
-        "7",
-        "3",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jeremiah Telander",
-        "7",
-        "0",
-        "0",
-        "1",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Amare Campbell",
-        "6",
-        "4",
-        "2",
-        "3",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Kayin Lee",
-        "5",
-        "4",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ty Redmond",
-        "4",
-        "3",
-        "0",
-        "0",
-        "1",
-        "1",
-        "0"
-       ],
-       [
-        "Edwin Spillman",
-        "4",
-        "2",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Norman",
-        "4",
-        "2",
-        "0.5",
-        "0.5",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Daevin Hobbs",
-        "4",
-        "0",
-        "0",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Nathan Robinson",
-        "3",
-        "1",
-        "0.5",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Xavier Gilliam",
-        "1",
-        "1",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "JJ Finch",
-        "1",
-        "1",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "David Sanders Jr.",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Mariyon Dye",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Joel Wyatt",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jamyan Theodore",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Javin Gordon",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "puntReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Qua Moss",
-        "4",
-        "59",
-        "14.8",
-        "24",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Cooper Ranvier",
-        "2/2",
-        "100.0",
-        "52",
-        "3/3",
-        "9"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Jackson Ross",
-        "8",
-        "372",
-        "46.5",
-        "1",
-        "5",
-        "66"
-       ]
-      ]
-     }
-    }
-   },
-   "scoring": [
-    [
-     1,
-     "7:32",
-     "LSU",
-     "Scott Starzyk 44 Yd Field Goal  ",
-     3,
-     0
-    ],
-    [
-     1,
-     "3:13",
-     "LSU",
-     "Scott Starzyk 26 Yd Field Goal  ",
-     6,
-     0
-    ],
-    [
-     2,
-     "8:10",
-     "TENN",
-     "Cooper Ranvier 52 Yd Field Goal  ",
-     6,
-     3
-    ],
-    [
-     2,
-     "0:12",
-     "TENN",
-     "DaSaahn Brame 2 Yd pass from George MacIntyre (Cooper Ranvier Kick)",
-     6,
-     10
-    ],
-    [
-     3,
-     "5:06",
-     "TENN",
-     "Cooper Ranvier 23 Yd Field Goal  ",
-     6,
-     13
-    ],
-    [
-     3,
-     "1:34",
-     "LSU",
-     "Trey'Dez Green 9 Yd pass from Sam Leavitt (Scott Starzyk Kick)",
-     13,
-     13
-    ],
-    [
-     4,
-     "8:22",
-     "TENN",
-     "Faizon Brandon 18 Yd Run (Cooper Ranvier Kick)",
-     13,
-     20
-    ],
-    [
-     4,
-     "4:04",
-     "TENN",
-     "Faizon Brandon 55 Yd Run (Cooper Ranvier Kick)",
-     13,
-     27
-    ]
-   ]
-  },
-  "Vanderbilt": {
-   "id": "401856765",
-   "venue": "FirstBank Stadium",
-   "attendance": 35000,
-   "teams": [
-    {
-     "abbr": "VAN",
-     "name": "Vanderbilt",
-     "home": true,
-     "score": "12",
-     "lines": [
-      "0",
-      "0",
-      "3",
-      "9"
-     ]
-    },
-    {
-     "abbr": "TENN",
-     "name": "Tennessee",
-     "home": false,
-     "score": "26",
-     "lines": [
-      "0",
-      "20",
-      "3",
-      "3"
-     ]
-    }
-   ],
-   "stats": {
-    "TENN": [
-     [
-      "1st Downs",
-      "24"
-     ],
-     [
-      "3rd down efficiency",
-      "8-18"
-     ],
-     [
-      "4th down efficiency",
-      "0-2"
-     ],
-     [
-      "Total Yards",
-      "396"
-     ],
-     [
-      "Passing",
-      "165"
-     ],
-     [
-      "Comp/Att",
-      "19/29"
-     ],
-     [
-      "Yards per pass",
-      "5.7"
-     ],
-     [
-      "Rushing",
-      "231"
-     ],
-     [
-      "Rushing Attempts",
-      "53"
-     ],
-     [
-      "Yards per rush",
-      "4.4"
-     ],
-     [
-      "Penalties",
-      "7-52"
-     ],
-     [
-      "Turnovers",
-      "1"
-     ],
-     [
-      "Fumbles lost",
-      "0"
-     ],
-     [
-      "Interceptions thrown",
-      "1"
-     ],
-     [
-      "Possession",
-      "39:08"
-     ]
-    ],
-    "VAN": [
-     [
-      "1st Downs",
-      "10"
-     ],
-     [
-      "3rd down efficiency",
-      "3-14"
-     ],
-     [
-      "4th down efficiency",
-      "0-3"
-     ],
-     [
-      "Total Yards",
-      "201"
-     ],
-     [
-      "Passing",
-      "171"
-     ],
-     [
-      "Comp/Att",
-      "17/36"
-     ],
-     [
-      "Yards per pass",
-      "4.8"
-     ],
-     [
-      "Rushing",
-      "30"
-     ],
-     [
-      "Rushing Attempts",
-      "16"
-     ],
-     [
-      "Yards per rush",
-      "1.9"
-     ],
-     [
-      "Penalties",
-      "8-52"
-     ],
-     [
-      "Turnovers",
-      "0"
-     ],
-     [
-      "Fumbles lost",
-      "0"
-     ],
-     [
-      "Interceptions thrown",
-      "0"
-     ],
-     [
-      "Possession",
-      "20:52"
-     ]
-    ]
-   },
-   "players": {
-    "TENN": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "George MacIntyre",
-        "19/29",
-        "165",
-        "5.7",
-        "2",
-        "1",
-        "55.2"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Javin Gordon",
-        "31",
-        "129",
-        "4.2",
-        "0",
-        "20"
-       ],
-       [
-        "Justin Baker",
-        "13",
-        "84",
-        "6.5",
-        "0",
-        "26"
-       ],
-       [
-        "Hunter Barnes",
-        "5",
-        "13",
-        "2.6",
-        "0",
-        "5"
-       ],
-       [
-        "George MacIntyre",
-        "1",
-        "5",
-        "5.0",
-        "0",
-        "5"
-       ],
-       [
-        "Braylon Staley",
-        "1",
-        "1",
-        "1.0",
-        "0",
-        "1"
-       ],
-       [
-        "Faizon Brandon",
-        "1",
-        "1",
-        "1.0",
-        "0",
-        "1"
-       ],
-       [
-        " Team",
-        "1",
-        "-2",
-        "-2.0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Braylon Staley",
-        "9",
-        "77",
-        "8.6",
-        "1",
-        "25"
-       ],
-       [
-        "Radarious Jackson",
-        "6",
-        "55",
-        "9.2",
-        "1",
-        "15"
-       ],
-       [
-        "Justin Baker",
-        "1",
-        "12",
-        "12.0",
-        "0",
-        "12"
-       ],
-       [
-        "Javin Gordon",
-        "2",
-        "12",
-        "6.0",
-        "0",
-        "8"
-       ],
-       [
-        "DaSaahn Brame",
-        "1",
-        "9",
-        "9.0",
-        "0",
-        "9"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        "Faizon Brandon",
-        "1",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "TJ Metcalf",
-        "7",
-        "4",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Edwin Spillman",
-        "6",
-        "2",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Qua Moss",
-        "5",
-        "4",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Dejuan Lane",
-        "5",
-        "2",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Amare Campbell",
-        "4",
-        "2",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ty Redmond",
-        "2",
-        "2",
-        "1",
-        "2",
-        "2",
-        "0",
-        "0"
-       ],
-       [
-        "Mariyon Dye",
-        "2",
-        "2",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "JJ Finch",
-        "2",
-        "1",
-        "0",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jeremiah Telander",
-        "2",
-        "0",
-        "0",
-        "0.5",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Norman",
-        "1",
-        "1",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Kayin Lee",
-        "1",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Carson Gentle",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "puntReturns": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "LONG",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Qua Moss",
-        "2",
-        "7",
-        "3.5",
-        "6",
-        "0"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Cooper Ranvier",
-        "4/4",
-        "100.0",
-        "50",
-        "2/2",
-        "14"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Jackson Ross",
-        "3",
-        "109",
-        "36.3",
-        "0",
-        "2",
-        "41"
-       ]
-      ]
-     }
-    },
-    "VAN": {
-     "passing": {
-      "labels": [
-       "C/ATT",
-       "YDS",
-       "AVG",
-       "TD",
-       "INT",
-       "QBR"
-      ],
-      "rows": [
-       [
-        "Jared Curtis",
-        "17/36",
-        "171",
-        "4.8",
-        "0",
-        "0",
-        "9.5"
-       ]
-      ]
-     },
-     "rushing": {
-      "labels": [
-       "CAR",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Sedrick Alexander",
-        "7",
-        "46",
-        "6.6",
-        "0",
-        "39"
-       ],
-       [
-        "Jack Elliott",
-        "2",
-        "23",
-        "11.5",
-        "0",
-        "17"
-       ],
-       [
-        "Jared Curtis",
-        "7",
-        "-39",
-        "-5.6",
-        "0",
-        "5"
-       ]
-      ]
-     },
-     "receiving": {
-      "labels": [
-       "REC",
-       "YDS",
-       "AVG",
-       "TD",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Junior Sherrill",
-        "7",
-        "93",
-        "13.3",
-        "0",
-        "40"
-       ],
-       [
-        "Cole Adams",
-        "3",
-        "38",
-        "12.7",
-        "0",
-        "14"
-       ],
-       [
-        "Tristen Brown",
-        "1",
-        "10",
-        "10.0",
-        "0",
-        "10"
-       ],
-       [
-        "Makhilyn Young",
-        "2",
-        "9",
-        "4.5",
-        "0",
-        "5"
-       ],
-       [
-        "Sedrick Alexander",
-        "1",
-        "8",
-        "8.0",
-        "0",
-        "8"
-       ],
-       [
-        "Ja'Cory Thomas",
-        "1",
-        "7",
-        "7.0",
-        "0",
-        "7"
-       ],
-       [
-        "Martel Hight",
-        "1",
-        "4",
-        "4.0",
-        "0",
-        "4"
-       ],
-       [
-        "Cole Spence",
-        "1",
-        "2",
-        "2.0",
-        "0",
-        "2"
-       ]
-      ]
-     },
-     "fumbles": {
-      "labels": [
-       "FUM",
-       "LOST",
-       "REC"
-      ],
-      "rows": [
-       [
-        "Jared Curtis",
-        "1",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "defensive": {
-      "labels": [
-       "TOT",
-       "SOLO",
-       "SACKS",
-       "TFL",
-       "PD",
-       "QB HUR",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Bryan Longwell",
-        "14",
-        "3",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Nick Rinaldi",
-        "11",
-        "7",
-        "0",
-        "0",
-        "0",
-        "1",
-        "0"
-       ],
-       [
-        "Bryce Cowan",
-        "8",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Ricardo Jones",
-        "6",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Talan Carter",
-        "6",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "CJ Heard",
-        "6",
-        "1",
-        "0",
-        "0",
-        "1",
-        "2",
-        "0"
-       ],
-       [
-        "Davin Chandler",
-        "5",
-        "3",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Mason Lewis",
-        "5",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Brian Allen Jr.",
-        "4",
-        "1",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Jalen Gilbert",
-        "4",
-        "1",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Glenn Seabrooks III",
-        "4",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jordan Matthews",
-        "3",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Bradley Mann",
-        "3",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Mason Carter",
-        "3",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Dontae Carter",
-        "3",
-        "1",
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-       ],
-       [
-        "Miles Capers",
-        "2",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Issa Ouattara",
-        "2",
-        "1",
-        "0",
-        "1",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Jaylon Stone",
-        "2",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Brycen Coleman",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Carson Lawrence",
-        "1",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "1"
-       ],
-       [
-        "Jamison Curtis",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ],
-       [
-        "Khalil Poteat",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-       ]
-      ]
-     },
-     "interceptions": {
-      "labels": [
-       "INT",
-       "YDS",
-       "TD"
-      ],
-      "rows": [
-       [
-        "Carson Lawrence",
-        "1",
-        "21",
-        "1"
-       ]
-      ]
-     },
-     "kicking": {
-      "labels": [
-       "FG",
-       "PCT",
-       "LONG",
-       "XP",
-       "PTS"
-      ],
-      "rows": [
-       [
-        "Brock Taylor",
-        "2/2",
-        "100.0",
-        "36",
-        "0/0",
-        "6"
-       ]
-      ]
-     },
-     "punting": {
-      "labels": [
-       "NO",
-       "YDS",
-       "AVG",
-       "TB",
-       "In 20",
-       "LONG"
-      ],
-      "rows": [
-       [
-        "Tyler Ebel",
-        "6",
-        "285",
-        "47.5",
-        "0",
-        "2",
-        "54"
-       ]
-      ]
-     }
-    }
-   },
-   "scoring": [
-    [
-     2,
-     "12:25",
-     "TENN",
-     "Cooper Ranvier 48 Yd Field Goal  ",
-     3,
-     0
-    ],
-    [
-     2,
-     "6:15",
-     "TENN",
-     "Radarious Jackson 15 Yd pass from George MacIntyre (Cooper Ranvier Kick)",
-     10,
-     0
-    ],
-    [
-     2,
-     "1:09",
-     "TENN",
-     "Braylon Staley 25 Yd pass from George MacIntyre (Cooper Ranvier Kick)",
-     17,
-     0
-    ],
-    [
-     2,
-     "0:00",
-     "TENN",
-     "Cooper Ranvier 50 Yd Field Goal ",
-     20,
-     0
-    ],
-    [
-     3,
-     "11:59",
-     "VAN",
-     "Brock Taylor 36 Yd Field Goal  ",
-     20,
-     3
-    ],
-    [
-     3,
-     "7:44",
-     "TENN",
-     "Cooper Ranvier 50 Yd Field Goal  ",
-     23,
-     3
-    ],
-    [
-     4,
-     "13:35",
-     "TENN",
-     "Cooper Ranvier 24 Yd Field Goal  ",
-     26,
-     3
-    ],
-    [
-     4,
-     "9:14",
-     "VAN",
-     "Carson Lawrence 21 Yd Interception Return (Two-Point Pass Conversion Failed)",
-     26,
-     9
-    ],
-    [
-     4,
-     "3:52",
-     "VAN",
-     "Brock Taylor 33 Yd Field Goal  ",
-     26,
-     12
-    ]
-   ]
-  }
- },
  "previews": {
   "Vanderbilt": {
    "record": "4-7",
