@@ -548,7 +548,7 @@
     if (p) {
       const cls = which === 'next' ? nextLabel(p) : clsLabel(p);
       const tags = [];
-      if (which === 'next' && p.draft && !p.confirmed27) tags.push(p.draft.pro ? '<span class="chip risk-High">Expected to go pro</span>' : p.draft.watch ? '<span class="chip risk-Medium">Decision to watch</span>' : `<span class="chip risk-${p.draft.level}">Draft risk: ${p.draft.level}</span>`);
+      if (which === 'next' && p.draft && !p.confirmed27) tags.push(p.draft.pro ? `<span class="chip risk-High">${p.draft.declared ? 'Declared for NFL' : 'Expected to go pro'}</span>` : p.draft.watch ? '<span class="chip risk-Medium">Decision to watch</span>' : `<span class="chip risk-${p.draft.level}">Draft risk: ${p.draft.level}</span>`);
       if (which === 'next' && p.cls === 'Sr.' && !p.confirmed27) tags.push('<span class="chip">5th-year return</span>');
       if (which === 'next' && p.leaving) tags.push('<span class="chip leave">Out of eligibility</span>');
       if (which === 'next' && p.confirmed27) tags.push('<span class="chip new">Confirmed 5th year</span>');
@@ -594,7 +594,7 @@
     const uniq = [...new Set(starters)];
     const ret = uniq.filter(n => byName.get(n) && !byName.get(n).leaving).length;
     const order = { High: 0, Medium: 1, Watch: 2 };
-    const chip = d => d.pro ? 'Expected to go pro' : d.watch ? 'Decision to watch' : d.level;
+    const chip = d => d.declared ? 'Declared for NFL' : d.pro ? 'Expected to go pro' : d.watch ? 'Decision to watch' : d.level;
     risk.sort((a, b) => (b.draft.pro || 0) - (a.draft.pro || 0) || (b.draft.watch || 0) - (a.draft.watch || 0) || order[a.draft.level] - order[b.draft.level]);
     const future = F.players.filter(p => p.future).sort((a, b) => a.future.year - b.future.year || a.future.rank - b.future.rank);
     const buzz = future.length ? `<p class="dim small" style="margin:0 0 8px">Future first-round buzz: ${future.map(p => `<b>${esc(p.name)}</b> (No. ${p.future.rank} on the ${p.future.year} consensus board)`).join(', ')}.</p>` : '';
@@ -996,7 +996,7 @@ ${part('next')}
       <div class="grid portal-top portal">
         <div class="box"><h4>Players leaving</h4>
           ${group('In the portal', inPortal, 'No Vols in the portal yet.')}
-          ${group('Expected to go pro', pro.map(p => li(p.name, p.pos)), 'None.')}
+          ${group('Going pro', pro.map(p => li(p.name, p.pos, `<span class="chip">${p.draft.declared ? 'Declared' : 'Expected'}</span>`)), 'None.')}
           ${group('Decision pending', pending.map(p => li(p.name, p.pos)), 'None.')}
           ${group('Out of eligibility', done.map(p => li(p.name, p.pos)), 'None.')}</div>
         <div class="box"><h4>Portal commits</h4>${commits.length ? `<ul class="list">${commits.join('')}</ul>` : '<p class="dim">No commits yet. They appear here once the window opens.</p>'}</div>
@@ -1004,7 +1004,7 @@ ${part('next')}
           <p class="dim small">${esc(H.prioritiesNote || '')}</p></div>
       </div>
       <div class="section"><h3>Depth chart impact <small>Who is next on the 2027 projection if a player leaves</small></h3>
-        <div class="box portal"><ul class="list">${impact.map(x => `<li data-player="${esc(x.p.name)}" class="click-li"><b class="namecol">${esc(x.p.name)}</b><span class="grow dim">${esc(x.pos)} · ${x.why === 'NFL' ? 'expected to go pro' : x.why === 'portal' ? 'in the portal' : 'decision pending'}</span><span>Next: <b>${esc(x.next)}</b></span></li>`).join('')}</ul></div></div>
+        <div class="box portal"><ul class="list">${impact.map(x => `<li data-player="${esc(x.p.name)}" class="click-li"><b class="namecol">${esc(x.p.name)}</b><span class="grow dim">${esc(x.pos)} · ${x.why === 'NFL' ? (x.p.draft.declared ? 'declared for the NFL Draft' : 'expected to go pro') : x.why === 'portal' ? 'in the portal' : 'decision pending'}</span><span>Next: <b>${esc(x.next)}</b></span></li>`).join('')}</ul></div></div>
       <div class="section"><h3>Top available by position</h3>
         <div class="seg" role="group" aria-label="Side of the ball" style="margin-bottom:12px">${['All', 'Offense', 'Defense'].map(s => `<button data-ps="${s}" aria-pressed="${portalSide === s}">${s}</button>`).join('')}</div>
         <div class="grid g4 portal">${groups.map(g => `<div class="box"><h4>${g.label}</h4>${g.players.length ? `<ul class="list">${g.players.map(x => `<li><span class="grow"><b>${esc(x.name)}</b><br><span class="dim small">${esc(x.from || '')}</span></span><b>${x.rating ? x.rating.toFixed(2).replace(/^0/, '') : '—'}</b></li>`).join('')}</ul>` : '<p class="dim small">No one listed yet.</p>'}</div>`).join('')}</div>
@@ -1163,7 +1163,7 @@ ${part('next')}
         ${p.r247 && p.r247.hs ? `<dt>247 HS composite</dt><dd>${p.r247.hs.grade.toFixed(2)} · ${p.r247.hs.stars || '?'}-star · class of ${p.r247.hs.cls}${p.r247.hs.nat ? ' · No. ' + p.r247.hs.nat + ' nationally' : ''}</dd>` : ''}
         ${p.r247 && p.r247.transfer && p.r247.transfer.grade ? `<dt>247 transfer rating</dt><dd>${p.r247.transfer.grade.toFixed(2)} · ${p.r247.transfer.stars || '?'}-star · ${p.r247.transfer.season} portal from ${esc(p.r247.transfer.origin)}</dd>` : ''}
         <dt>Depth chart</dt><dd>${depthSpots.join(', ') || 'Not on the depth chart'}</dd>
-        <dt>2027</dt><dd>${p.confirmed27 ? esc(p.confirmed27) : p.leaving ? 'Out of eligibility (5th-year player)' : p.draft ? `${p.draft.pro ? 'Expected to go pro' : p.draft.watch ? 'Decision to watch' : 'Draft risk (' + p.draft.level + ')'}: ${esc(p.draft.note)}` : p.cls === 'Sr.' ? 'Eligible to return for a 5th year' : 'Expected to return as a ' + NEXT_CLASS[p.cls]}</dd>
+        <dt>2027</dt><dd>${p.confirmed27 ? esc(p.confirmed27) : p.leaving ? 'Out of eligibility (5th-year player)' : p.draft ? `${p.draft.declared ? 'Going pro' : p.draft.pro ? 'Expected to go pro' : p.draft.watch ? 'Decision to watch' : 'Draft risk (' + p.draft.level + ')'}: ${esc(p.draft.note)}` : p.cls === 'Sr.' ? 'Eligible to return for a 5th year' : 'Expected to return as a ' + NEXT_CLASS[p.cls]}</dd>
         ${p.future ? `<dt>Draft buzz</dt><dd>No. ${p.future.rank} on the ${p.future.year} consensus big board</dd>` : ''}</dl>
         ${careerTable(p)}
         ${p.honors.length ? `<div><h4>Honors & watch lists</h4><ul>${p.honors.map(h => `<li>${esc(h)}</li>`).join('')}</ul></div>` : ''}`;

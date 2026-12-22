@@ -9,7 +9,7 @@
    ============================================================ */
 window.DEPTH = window.DEPTH || {};
 window.DEPTH.football = {
-  "rev": 12,
+  "rev": 13,
   "current": {
     "label": "2026 depth chart",
     "updated": "2026-11-20",
@@ -62,7 +62,7 @@ window.DEPTH.football = {
   },
   "next": {
     "label": "2027 projected depth chart",
-    "updated": "2026-12-21",
+    "updated": "2026-12-22",
     "basedOn": "The Vol Index 2027 projected depth chart (unofficial). Projection: 2026 chart minus players out of eligibility and those expected to go pro, plus 2027 commits. Portal departures drop out automatically; portal commits are not placed on this chart",
     "chart": {
     "Backfield": [
@@ -95,7 +95,7 @@ window.DEPTH.football = {
     "Secondary": [
       ["CB", ["Ty Redmond","Tim Merritt","Jamyan Theodore","Brandon Leavell"]],
       ["CB", ["Kayin Lee","Tre Poteat III","Preston Glasco"]],
-      ["NICKEL", ["Qua Moss","Tevis Metcalf","Isaiah Hardge","Carter Jamison"]],
+      ["NICKEL", ["Tevis Metcalf","Isaiah Hardge","Carter Jamison"]],
       ["S", ["TJ Metcalf","Joel Wyatt","Marcus Jones"]],
       ["S", ["Dejuan Lane","Edrees Farooq","Sidney Walton","Jaden Butler"]]
     ],
@@ -105,8 +105,8 @@ window.DEPTH.football = {
       ["KO", ["Grady Dangerfield","Ford Fehling"]],
       ["H", ["Logan Foley"]],
       ["LS", ["Blake Howard","Sam McKeown"]],
-      ["KR", ["Daune Morris","Qua Moss","David Gabriel Georges"]],
-      ["PR", ["Qua Moss","Daune Morris"]]
+      ["KR", ["Daune Morris","David Gabriel Georges"]],
+      ["PR", ["Daune Morris"]]
     ]
     },
     "removed": ["Jesse Perry","Tyree Weathersby"]

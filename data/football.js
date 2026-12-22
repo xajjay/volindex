@@ -1506,7 +1506,7 @@ window.SITE.football = {
     }
    },
    "natRanks": [],
-   "leaving": false, "draft": {"level": "Watch", "note": "Decision on 2027 still to come", "watch": true}},
+   "leaving": false, "draft": {"level": "High", "note": "Declared for the NFL Draft (Dec. 2026)", "pro": true, "declared": true}},
   {
    "id": "arion-carter",
    "name": "Arion Carter",
