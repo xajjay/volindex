@@ -259,7 +259,8 @@
     [/\bcompare\b|\bversus\b.*\bplayers?\b|\bhead to head\b/, { title: 'Compare Vols', html: '<p>Put two Vols side by side by career stats.</p>', go: '#compare', score: 58 }],
     [/\bplayer pages?\b|\bformer (vols|players)\b|\balumni\b|\ball.?time (players|vols)\b|\bcareer stats\b/, { title: 'Player pages', html: '<p>Season-by-season stats for current and former Vols.</p>', go: '#players', score: 58 }],
     [/\bsign ?in\b|\blog ?in\b|\baccount\b|\bsync\b|\bsave(d)? (games|progress)\b/, { title: 'Sign in & sync', html: '<p>Sign in to sync your Vol games across devices.</p>', go: '#me', score: 56 }],
-    [/\bleaders?\b.*\bhonors?\b|\bhonors?\b|\ball.?americans?\b|\bawards?\b|\bhall of fame\b/, { title: 'Leaders & honors (football)', html: '<p>Award winners, All-Americans and team leaders.</p>', go: '#football-leaders', score: 56 }],
+    [/\bleaders?\b.*\bhonors?\b|\bhonors?\b|\ball.?americans?\b|\bawards?\b|\bhall of fame\b/, { title: 'Honors & awards (football)', html: '<p>Award winners, All-Americans and team leaders.</p>', go: '#football-history', score: 56 }],
+    [/\btransfer portal\b|\bportal\b/, { title: 'Football transfer portal', html: '<p>Who is leaving, portal commits and the top available players.</p>', go: '#football-portal', score: 57 }],
     [/\b2027\b|\bnext season\b|\bpreview\b|\bprojected (roster|lineup)\b/, { title: 'Football 2027 preview', html: '<p>Who returns, who leaves, and the incoming class.</p>', go: '#football-next', score: 56 }],
     [/\bpoll|\bap top\b|\bcoaches poll\b|\bcfp\b|\bplayoff\b|\brankings?\b/, { title: 'Football rankings & overview', html: '<p>Poll rank, record and national top 25 are on the football Overview page.</p>', go: '#football', score: 50 }],
   ];

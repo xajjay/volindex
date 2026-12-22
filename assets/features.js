@@ -33,7 +33,7 @@
 
   /* ---------- page titles ---------- */
   const TAB_NAME = { overview: '', schedule: 'Schedule & Standings', roster: 'Roster', depth: 'Depth Chart', next: '2027 Preview', stats: 'Stats', advanced: 'Advanced Stats',
-    recruits: 'Recruiting', recruiting: 'Recruiting', leaders: 'Leaders & Honors', history: 'History', media: 'Social & Media', lineup: 'Lineup', review: 'Season Review', moves: 'Roster Moves' };
+    recruits: 'Recruiting', recruiting: 'Recruiting', portal: 'Transfer Portal', leaders: 'Leaders & Honors', history: 'History', media: 'Social & Media', lineup: 'Lineup', review: 'Season Review', moves: 'Roster Moves' };
   const titleCase = s => s.split('-').map(w => w ? w[0].toUpperCase() + w.slice(1) : w).join(' ');
   window.VI_SET_TITLE = function (key) {
     const [a, b, c] = key.split('-'), S = ' · The Vol Index';

@@ -9,7 +9,7 @@
    ============================================================ */
 window.DEPTH = window.DEPTH || {};
 window.DEPTH.football = {
-  "rev": 11,
+  "rev": 12,
   "current": {
     "label": "2026 depth chart",
     "updated": "2026-11-20",
@@ -63,7 +63,7 @@ window.DEPTH.football = {
   "next": {
     "label": "2027 projected depth chart",
     "updated": "2026-12-21",
-    "basedOn": "The Vol Index 2027 projected depth chart (unofficial). Projection: 2026 chart minus players out of eligibility and those expected to go pro, plus 2027 commits. Portal moves are not in yet",
+    "basedOn": "The Vol Index 2027 projected depth chart (unofficial). Projection: 2026 chart minus players out of eligibility and those expected to go pro, plus 2027 commits. Portal departures drop out automatically; portal commits are not placed on this chart",
     "chart": {
     "Backfield": [
       ["QB", ["George MacIntyre","Faizon Brandon","Ryan Staub","Derrick Baker"]],

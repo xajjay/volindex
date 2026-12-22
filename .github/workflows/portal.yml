@@ -1,0 +1,42 @@
+# Transfer portal: refresh data/portal-auto.js every 4 hours (one CFBD call a run).
+name: Transfer portal
+
+on:
+  schedule:
+    - cron: "23 */4 * * *"
+  push:
+    branches: [main]
+    paths: ["tools/update_portal.py", ".github/workflows/portal.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: portal
+
+jobs:
+  portal:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Update the portal list
+        env:
+          CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
+        run: python tools/update_portal.py
+      - name: Validate
+        run: python tools/validate_data.py
+      - name: Save changes
+        run: |
+          git config user.name "vol-index-bot"
+          git config user.email "vol-index-bot@users.noreply.github.com"
+          git add data/portal-auto.js
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Transfer portal update $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git push && exit 0; sleep $((i * 5)); git pull --rebase origin main; done
+          exit 1

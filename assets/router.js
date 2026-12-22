@@ -8,7 +8,7 @@
   'use strict';
   var SPORT = { football: 'football', volleyball: 'volleyball', soccer: 'soccer', mbb: 'mens-basketball', wbb: 'womens-basketball', baseball: 'baseball', softball: 'softball' };
   var TAB = { schedule: 'schedule', roster: 'roster', depth: 'depth-chart', next: '2027-preview', stats: 'stats', advanced: 'advanced',
-    recruits: 'recruiting', recruiting: 'recruiting', leaders: 'leaders-honors', history: 'history', media: 'social', lineup: 'lineup',
+    recruits: 'recruiting', recruiting: 'recruiting', portal: 'transfer-portal', leaders: 'leaders-honors', history: 'history', media: 'social', lineup: 'lineup',
     review: 'review', moves: 'roster-moves', ratings: 'advanced' };
   var SPORT_BACK = {}, TAB_BACK = {};
   Object.keys(SPORT).forEach(function (k) { SPORT_BACK[SPORT[k]] = k; });

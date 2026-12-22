@@ -14,7 +14,7 @@
   const TABS = [
     ['overview', 'Overview'], ['schedule', 'Schedule & Standings'], ['roster', 'Roster'], ['depth', 'Depth Chart'],
     ['stats', 'Stats'], ['advanced', 'Advanced'], ['recruits', 'Recruiting'], ['next', '2027 Preview'],
-    ['leaders', 'Leaders & Honors'], ['history', 'History'], ['media', 'Social & Media'],
+    ['portal', 'Transfer Portal'], ['history', 'History'], ['media', 'Social & Media'],
   ];
   const app = document.getElementById('app');
   const $ = (s, el = document) => el.querySelector(s);
@@ -242,6 +242,7 @@
     F = window.SITE.football;
     applyAuto(F);
     byName = new Map(F.players.map(p => [p.name, p]));
+    applyPortal();
     recByName = new Map(F.recruits.concat(F.recruits2028 || []).map(r => [r.name, r]));
     let draft = store.get(DKEY);
     if (draft && (draft.rev || 0) < (window.DEPTH.football.rev || 0)) { store.del(DKEY); draft = null; } // a newer chart file wins over old browser edits
@@ -361,10 +362,11 @@
   }
   function renderFootball(tab) {
     initFootball();
+    if (tab === 'leaders') tab = 'history';   // old Leaders & Honors links
     if (!TABS.find(t => t[0] === tab)) tab = 'overview';
-    const body = { overview, roster, depth: () => depthPanel('current'), next: () => depthPanel('next'), schedule, stats, advanced, recruits, leaders, history, media: () => window.renderMedia('football') }[tab]();
+    const body = { overview, roster, depth: () => depthPanel('current'), next: () => depthPanel('next'), schedule, stats, advanced, recruits, portal, history, media: () => window.renderMedia('football') }[tab]();
     app.innerHTML = header(tab) + `<main class="wrap" id="panel">${body}</main>` + footer();
-    const after = { roster: wireRoster, depth: () => wireDepth('current'), next: () => wireDepth('next'), history: wireHistory, recruits: wireRecruits, stats: wireStats }[tab];
+    const after = { roster: wireRoster, depth: () => wireDepth('current'), next: () => wireDepth('next'), history: wireHistory, recruits: wireRecruits, stats: wireStats, portal: wirePortal }[tab];
     after && after();
     wirePlayers(app); wireGames(app);
   }
@@ -516,6 +518,10 @@
   function chartFor(which) {
     const d = depthState[which];
     if (which !== 'next') return d.chart;
+    const gone = c => Object.fromEntries(Object.entries(c).map(([side, rows]) => [side, rows.map(([pos, names]) => [pos, names.filter(n => !(byName.get(n) || {}).portalOut)])]));
+    return gone(draftView(d));
+  }
+  function draftView(d) {
     const riskP = F.players.filter(p => p.draft && !p.leaving && !p.confirmed27);
     if (hideRisk) {
       const all = new Set(riskP.map(p => p.name));
@@ -554,7 +560,7 @@
     return { num: '', cls: '', rating: null, tags: ['<span class="chip risk-Watch">Not on roster</span>'], known: false };
   }
   function pool(which) {
-    const ps = F.players.filter(p => which === 'current' || !p.leaving).map(p => [p.name, `${p.name} · ${p.pos} #${p.num}${which === 'next' && p.draft ? ' (draft risk)' : ''}`]);
+    const ps = F.players.filter(p => which === 'current' || (!p.leaving && !p.portalOut)).map(p => [p.name, `${p.name} · ${p.pos} #${p.num}${which === 'next' && p.draft ? ' (draft risk)' : ''}`]);
     const rs = which === 'next' ? F.recruits.map(r => [r.name, `${r.name} · ${r.pos} (2027 commit)`]) : [];
     return ps.concat(rs).sort((a, b) => a[0].localeCompare(b[0]));
   }
@@ -590,6 +596,8 @@
     const order = { High: 0, Medium: 1, Watch: 2 };
     const chip = d => d.pro ? 'Expected to go pro' : d.watch ? 'Decision to watch' : d.level;
     risk.sort((a, b) => (b.draft.pro || 0) - (a.draft.pro || 0) || (b.draft.watch || 0) - (a.draft.watch || 0) || order[a.draft.level] - order[b.draft.level]);
+    const future = F.players.filter(p => p.future).sort((a, b) => a.future.year - b.future.year || a.future.rank - b.future.rank);
+    const buzz = future.length ? `<p class="dim small" style="margin:0 0 8px">Future first-round buzz: ${future.map(p => `<b>${esc(p.name)}</b> (No. ${p.future.rank} on the ${p.future.year} consensus board)`).join(', ')}.</p>` : '';
     return `<div class="tiles" style="margin-bottom:18px">
         <div class="tile"><b>${ret}/${uniq.length}</b><span>Starters with eligibility left</span></div>
         <div class="tile"><b>${leaving.length}</b><span>Out of eligibility (5th year)</span></div>
@@ -599,7 +607,7 @@
       <div class="grid g2" style="margin-bottom:8px">
         <div class="box"><div class="lb"><h4>Out of eligibility after 2026 <span>5th-year players</span></h4></div><ul class="list">${leaving.map(p => `<li data-player="${esc(p.name)}" class="click-li"><span class="grow"><b>${esc(p.name)}</b> <span class="dim">${p.pos} · ${p.cls}</span></span>${rateBadge(p.rating, true)}</li>`).join('')}</ul></div>
         <div class="box"><div class="lb"><h4>NFL draft risk <span>From mock drafts, big boards and big seasons</span></h4></div><ul class="list">${risk.map(p => `<li data-player="${esc(p.name)}" class="click-li"><span class="grow"><b>${esc(p.name)}</b> <span class="dim">${p.pos} · ${p.cls}</span><br><span class="dim">${esc(p.draft.note)}</span></span><span class="chip risk-${p.draft.level}">${chip(p.draft)}</span></li>`).join('')}</ul></div>
-      </div>`;
+      </div>${buzz}`;
   }
   function saveDraft() { depthState._draft = true; store.set(DKEY, depthState); }
   function fileText() {
@@ -704,7 +712,7 @@ ${part('next')}
   function stats() {
     return `<div class="panel-head"><div><h2>2026 Stats</h2><p>Player stats for every Vol with a stat this season, and team stats with national (FBS) and SEC ranks. Click a column to sort.</p></div>
       <div class="controls"><div class="seg" role="group" aria-label="Stats view">${[['player', 'Player stats'], ['team', 'Team stats']].map(([k, l]) => `<button data-sv="${k}" aria-pressed="${statsView === k}">${l}</button>`).join('')}</div></div></div>
-      <div id="statsBody"></div>`;
+      <div id="statsBody"></div>${leadersSection()}`;
   }
   function sortTable(cols, rows, defIdx, lowCols = []) {
     const si = statsSort && statsSort.cols === cols.join() ? statsSort.i : defIdx;
@@ -883,24 +891,20 @@ ${part('next')}
   }
   function wireRecruits() { app.querySelectorAll('[data-yr]').forEach(b => b.addEventListener('click', () => { recYear = b.dataset.yr === 'comp' ? 'comp' : +b.dataset.yr; renderFootball('recruits'); })); }
 
-  /* leaders & honors */
   function board(title, unit, rows, max) {
     if (!rows.length) return '';
     return `<div class="box lb"><h4>${title} <span>${unit}</span></h4><ol>${rows.map(([p, v, sub, nat]) => `<li data-player="${esc(p)}" class="click-li"><span><b>${esc(p)}</b> <span class="dim small">${esc(sub || '')}</span>${nat ? ` <span class="chip nat">No. ${nat} nat'l</span>` : ''}</span><b class="num">${n1(v)}</b><span class="bar"><i style="width:${Math.max(4, v / max * 100)}%"></i></span></li>`).join('')}</ol></div>`;
   }
   function natFor(p, stat) { const r = (p.natRanks || []).find(x => x.stat === stat); return r && r.rank <= 25 ? r.rank : null; }
-  function leaders() {
+  /* team leaders (Stats tab) and honors (History tab) */
+  function leadersSection() {
     const P = F.players;
     const top = (f, k = 5) => P.map(p => [p, f(p)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, k);
     const pass = top(p => p.stats.pass ? p.stats.pass[2] : 0, 3), rush = top(p => p.stats.rush ? p.stats.rush[1] : 0), rec = top(p => p.stats.rec ? p.stats.rec[1] : 0);
     const tk = top(p => p.stats.def ? p.stats.def.tot : 0), sk = top(p => p.stats.def ? p.stats.def.sacks : 0), tfl = top(p => p.stats.def ? p.stats.def.tfl : 0), it = top(p => p.stats.def ? p.stats.def.int : 0), pbu = top(p => p.stats.def ? p.stats.def.pbu : 0);
     const B = (title, unit, list, sub, stat) => board(title, unit, list.map(([p, v]) => [p.name, v, sub(p), stat ? natFor(p, stat) : null]), list.length ? list[0][1] : 1);
-    const honored = P.filter(p => p.honors.length);
-    const order = { High: 0, Medium: 1, Watch: 2 };
-    const prospects = P.filter(p => p.draft).sort((a, b) => order[a.draft.level] - order[b.draft.level]);
-    const future = P.filter(p => p.future).sort((a, b) => a.future.year - b.future.year || a.future.rank - b.future.rank);
     const natAll = P.filter(p => (p.natRanks || []).some(r => r.rank <= 25));
-    return `<div class="panel-head"><div><h2>Leaders & Honors</h2><p>2026 team leaders with national ranks, award watch lists, weekly honors and NFL draft outlook.</p></div></div>
+    return `<div class="section"><h3>Team leaders <small>${F.season}, with national ranks</small></h3>
       ${natAll.length ? `<div class="box natbox"><div class="eyebrow">Top 25 in the nation</div><div class="controls">${natAll.map(p => (p.natRanks || []).filter(r => r.rank <= 25).map(r => `<button class="chip nat big" data-player="${esc(p.name)}">${esc(p.name)} · No. ${r.rank} nationally in ${esc(r.stat.toLowerCase())}</button>`).join('')).join('')}</div></div>` : ''}
       <div class="grid g3" style="margin-top:14px">
         ${B('Passing', 'yards', pass, p => `${p.stats.pass[3]} TD, ${p.stats.pass[4]} INT`)}
@@ -911,14 +915,103 @@ ${part('next')}
         ${B('Sacks', 'total', sk, p => p.pos, 'Sacks')}
         ${B('Interceptions', 'total', it, p => p.pos)}
         ${B('Pass breakups', 'total', pbu, p => p.pos)}
-      </div>
-      <div class="section"><h3>Awards, watch lists & weekly honors <small>2026</small></h3>
+      </div></div>`;
+  }
+  function honorsSection() {
+    const P = F.players, honored = P.filter(p => p.honors.length);
+    return `<div class="section"><h3>Awards, watch lists & weekly honors <small>2026</small></h3>
         <div class="box"><ul class="list">${honored.map(p => p.honors.map(h => `<li data-player="${esc(p.name)}" class="click-li"><b class="namecol">${esc(p.name)}</b><span class="grow">${esc(h)}</span><span class="dim">${p.pos}</span></li>`).join('')).join('')}</ul></div></div>
-      <div class="section"><h3>NFL draft outlook <small>2027 consensus big board, mock drafts and big seasons</small></h3>
-        <div class="box"><ul class="list">${prospects.map(p => `<li data-player="${esc(p.name)}" class="click-li"><b class="namecol">${esc(p.name)}</b><span class="grow dim">${p.pos} · ${clsLabel(p)} · ${esc(p.draft.note)}</span><span class="chip risk-${p.draft.level}">${p.draft.level}</span></li>`).join('')}</ul></div>
-        ${future.length ? `<p class="dim small" style="margin-top:10px">Future first-round buzz: ${future.map(p => `<b>${esc(p.name)}</b> (No. ${p.future.rank} on the ${p.future.year} consensus board)`).join(', ')}.</p>` : ''}</div>
       <div class="section"><h3>On3 Top 300 college players <small>Tennessee players ranked among the nation's best (updated Nov. 5; arrows show movement since Oct. 12)</small></h3>
         <div class="grid g3">${P.filter(p => p.rating && p.rating.src === 'on3').sort((a, b) => a.rating.rank - b.rating.rank).map(p => pcard(p)).join('')}</div></div>`;
+  }
+
+  /* transfer portal hub. data/portal.js is edited by hand; data/portal-auto.js is written by tools/update_portal.py */
+  const nameKey = n => String(n || '').toLowerCase().replace(/\b(jr|sr|ii|iii|iv)\b\.?/g, '').replace(/[^a-z]/g, '');
+  const PORTAL_GROUPS = [['QB', 'Quarterback', 'Offense'], ['RB', 'Running back', 'Offense'], ['WR', 'Wide receiver', 'Offense'], ['TE', 'Tight end', 'Offense'],
+    ['OT', 'Offensive tackle', 'Offense'], ['IOL', 'Interior line', 'Offense'], ['EDGE', 'Edge', 'Defense'], ['DL', 'Defensive line', 'Defense'],
+    ['LB', 'Linebacker', 'Defense'], ['CB', 'Cornerback', 'Defense'], ['S', 'Safety', 'Defense']];
+  let portalSide = 'All';
+  const portalHand = () => window.SITE_PORTAL || { manual: {} };
+  const portalAuto = () => window.SITE_PORTAL_AUTO || {};
+  function portalMoves() {
+    const H = portalHand(), A = portalAuto(), M = H.manual || {};
+    const skip = new Set((M.remove || []).map(nameKey));
+    const merge = (a, b) => { const m = new Map(); (a || []).concat(b || []).forEach(x => { const k = nameKey(x.name); if (!skip.has(k)) m.set(k, Object.assign({}, m.get(k), x)); }); return [...m.values()]; };
+    return { out: merge(A.out, M.out), in: merge(A.in, M.in) };
+  }
+  function applyPortal() {
+    const out = new Set(portalMoves().out.map(x => nameKey(x.name)));
+    const dec = Object.fromEntries(Object.entries((portalHand().manual || {}).decisions || {}).map(([n, v]) => [nameKey(n), v]));
+    F.players.forEach(p => {
+      const k = nameKey(p.name), d = dec[k];
+      p.portalOut = out.has(k);
+      if (d === 'pro') p.draft = Object.assign({ note: '' }, p.draft, { level: 'High', pro: true, watch: false });
+      if (d === 'returning') { p.confirmed27 = p.confirmed27 || 'Returning in 2027'; if (p.draft) p.draft.watch = false; }
+    });
+  }
+  function portalAvailable() {
+    const H = portalHand(), A = portalAuto(), moves = portalMoves();
+    const taken = new Set([...(A.moved || []), ...moves.in.map(x => x.name), ...((H.manual || {}).remove || [])].map(nameKey));
+    const open = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' }) >= H.window.open;
+    return PORTAL_GROUPS.map(([k, label, side]) => {
+      const live = ((A.available || {})[k] || []).filter(x => !taken.has(nameKey(x.name)));
+      // the early list fills in until the window opens and real entries arrive
+      const early = open && live.length ? [] : ((H.early || {})[k] || []).filter(x => !taken.has(nameKey(x.name)) && !live.some(y => nameKey(y.name) === nameKey(x.name)));
+      return { k, label, side, players: live.concat(early).sort((a, b) => (b.rating || 0) - (a.rating || 0)).slice(0, 3) };
+    });
+  }
+  function portalImpact(flagged) {
+    const cur = depthState.current.chart, nxt = chartFor('next');
+    const bad = new Set(flagged.map(f => f.p.name));
+    return flagged.map(({ p, why }) => {
+      for (const chart of [nxt, cur]) for (const [side, rows] of Object.entries(chart)) {
+        if (side === 'Special Teams') continue;
+        const ri = rows.findIndex(r => r[1].includes(p.name));
+        if (ri < 0) continue;
+        const row = (nxt[side] || [])[ri];
+        const next = row && row[1].find(n => !bad.has(n));
+        return { p, why, pos: rows[ri][0], next: next || 'No one listed' };
+      }
+      return null;
+    }).filter(Boolean);
+  }
+  function portal() {
+    const H = portalHand(), moves = portalMoves();
+    if (!H.window) return '<p>Portal data did not load.</p>';
+    const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+    const day = d => fmtDate(d, { month: 'short', day: 'numeric' });
+    const left = Math.round((Date.parse(H.window.open) - Date.parse(today)) / 864e5);
+    const status = today < H.window.open ? `Opens ${day(H.window.open)} · ${left} day${left === 1 ? '' : 's'}` : today <= H.window.close ? `Window open through ${day(H.window.close)}` : `Window closed ${day(H.window.close)}`;
+    const pro = F.players.filter(p => p.draft && p.draft.pro);
+    const pending = F.players.filter(p => p.draft && p.draft.watch && !p.draft.pro && !p.portalOut);
+    const done = F.players.filter(p => p.leaving);
+    const li = (name, meta, extra = '') => `<li ${byName.get(name) ? `data-player="${esc(name)}" class="click-li"` : ''}><span class="grow"><b>${esc(name)}</b> <span class="dim">${esc(meta)}</span></span>${extra}</li>`;
+    const group = (title, rows, empty) => `<div class="eyebrow" style="margin-top:12px">${title} · ${rows.length}</div>${rows.length ? `<ul class="list">${rows.join('')}</ul>` : `<p class="dim small">${empty}</p>`}`;
+    const inPortal = moves.out.map(x => li(x.name, [x.pos || (byName.get(x.name) || {}).pos, x.to ? 'to ' + x.to : ''].filter(Boolean).join(' · ')));
+    const commits = moves.in.map(x => li(x.name, [x.pos, x.from ? 'from ' + x.from : '', x.cls].filter(Boolean).join(' · '), x.rating ? `<span class="chip">${x.rating.toFixed(2)}</span>` : ''));
+    const impact = portalImpact(pro.map(p => ({ p, why: 'NFL' })).concat(moves.out.map(x => byName.get(x.name) || F.players.find(p => nameKey(p.name) === nameKey(x.name))).filter(Boolean).map(p => ({ p, why: 'portal' })), pending.map(p => ({ p, why: 'pending' }))));
+    const groups = portalAvailable().filter(g => portalSide === 'All' || g.side === portalSide);
+    const updated = portalAuto().updated;
+    return `<div class="panel-head"><div><h2>Transfer Portal</h2><p><b>${status}</b> (${day(H.window.open)}–${day(H.window.close)}).${updated ? ` Moves updated ${day(updated)}.` : ''}</p></div></div>
+      <div class="grid portal-top portal">
+        <div class="box"><h4>Players leaving</h4>
+          ${group('In the portal', inPortal, 'No Vols in the portal yet.')}
+          ${group('Expected to go pro', pro.map(p => li(p.name, p.pos)), 'None.')}
+          ${group('Decision pending', pending.map(p => li(p.name, p.pos)), 'None.')}
+          ${group('Out of eligibility', done.map(p => li(p.name, p.pos)), 'None.')}</div>
+        <div class="box"><h4>Portal commits</h4>${commits.length ? `<ul class="list">${commits.join('')}</ul>` : '<p class="dim">No commits yet. They appear here once the window opens.</p>'}</div>
+        <div class="box"><h4>Reported priorities</h4><div class="controls">${(H.priorities || []).map(x => `<span class="chip">${esc(x)}</span>`).join('')}</div>
+          <p class="dim small">${esc(H.prioritiesNote || '')}</p></div>
+      </div>
+      <div class="section"><h3>Depth chart impact <small>Who is next on the 2027 projection if a player leaves</small></h3>
+        <div class="box portal"><ul class="list">${impact.map(x => `<li data-player="${esc(x.p.name)}" class="click-li"><b class="namecol">${esc(x.p.name)}</b><span class="grow dim">${esc(x.pos)} · ${x.why === 'NFL' ? 'expected to go pro' : x.why === 'portal' ? 'in the portal' : 'decision pending'}</span><span>Next: <b>${esc(x.next)}</b></span></li>`).join('')}</ul></div></div>
+      <div class="section"><h3>Top available by position</h3>
+        <div class="seg" role="group" aria-label="Side of the ball" style="margin-bottom:12px">${['All', 'Offense', 'Defense'].map(s => `<button data-ps="${s}" aria-pressed="${portalSide === s}">${s}</button>`).join('')}</div>
+        <div class="grid g4 portal">${groups.map(g => `<div class="box"><h4>${g.label}</h4>${g.players.length ? `<ul class="list">${g.players.map(x => `<li><span class="grow"><b>${esc(x.name)}</b><br><span class="dim small">${esc(x.from || '')}</span></span><b>${x.rating ? x.rating.toFixed(2).replace(/^0/, '') : '—'}</b></li>`).join('')}</ul>` : '<p class="dim small">No one listed yet.</p>'}</div>`).join('')}</div>
+        <p class="dim small" style="margin-top:10px">${(H.sources || []).map(s => `<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(' · ')}. ${esc(H.earlyNote || '')}</p></div>`;
+  }
+  function wirePortal() {
+    app.querySelectorAll('[data-ps]').forEach(b => b.addEventListener('click', () => { portalSide = b.dataset.ps; renderFootball('portal'); }));
   }
 
   /* program records + who's chasing them */
@@ -991,6 +1084,7 @@ ${part('next')}
         <div class="controls" style="margin-bottom:10px"><label for="coachSel" class="dim">Coach</label>
           <select id="coachSel"><option>All</option>${coaches.map(c => `<option ${histFilter === c ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select></div>
         <div class="tablewrap" style="max-height:560px"><table><thead><tr><th>Year</th><th>Overall</th><th>Conf.</th><th class="hide-sm">League</th><th>Coach</th><th>Bowl / Playoff</th></tr></thead><tbody id="histBody"></tbody></table></div></div>
+      ${honorsSection()}
       ${leadersByYear(yrs)}`;
   }
   function leadersByYear(yrs) {

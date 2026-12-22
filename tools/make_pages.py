@@ -11,7 +11,7 @@ SPORTS = {"football": "Football", "volleyball": "Volleyball", "soccer": "Soccer"
           "womens-basketball": "Women's Basketball", "baseball": "Baseball", "softball": "Softball"}
 SPORT_KEY = {"mens-basketball": "mbb", "womens-basketball": "wbb"}
 TABS = {"schedule": "Schedule & Standings", "roster": "Roster", "depth-chart": "Depth Chart", "2027-preview": "2027 Preview", "stats": "Stats",
-        "advanced": "Advanced Stats", "recruiting": "Recruiting", "leaders-honors": "Leaders & Honors", "history": "History",
+        "advanced": "Advanced Stats", "recruiting": "Recruiting", "leaders-honors": "Leaders & Honors", "transfer-portal": "Transfer Portal", "history": "History",
         "social": "Social & Media", "lineup": "Lineup", "review": "Season Review", "roster-moves": "Roster Moves"}
 GAME_NAME = {"run": "16-0", "guesser": "Vol Guesser", "grid": "Power T Grid", "career": "VFL Career", "rankings": "Rocky Top Rankings",
              "duel": "Higher or Lower", "trivia": "Vol Trivia"}

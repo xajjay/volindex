@@ -909,3 +909,10 @@ body.trk-lock { overflow: hidden; }
 .seasonwrap .sw-wide dd{font-size:15px}
 .teamhead .seasonwrap{grid-column:1/-1;width:100%}
 .sw-line{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-weight:700}
+
+/* transfer portal tab */
+.portal-top{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:start}
+.portal .box,.box.portal{padding:14px 16px}
+.portal h4{margin:0 0 6px}
+.portal .list li{padding-top:7px;padding-bottom:7px}
+.grid.portal .list li{flex-wrap:nowrap;justify-content:space-between}
