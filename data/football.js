@@ -2,6 +2,7 @@
 window.SITE = window.SITE || {};
 window.SITE.football = {
  "sport": "football",
+ "final": {"finish": "CFP first round: lost 25-24 to Iowa", "stage": "College Football Playoff, first round (No. 6 seed)", "result": "Lost 25-24 to Iowa"},
  "season": 2026,
  "updated": "2026-11-11",
  "injuries": {"asOf": "2026-12-09", "source": "https://www.rockytopinsider.com/2026/11/11/eight-tennessee-football-players-are-now-ruled-out-with-season-ending-injuries/", "source2": "https://www.espn.com/college-football/story/_/id/50496356/tennessee-leading-receiver-mike-matthews-season", "source3": "https://www.knoxtntoday.com/vols-down-aggies-in-slobber-knocker/", "rows": [
@@ -9,7 +10,7 @@ window.SITE.football = {
   {"name": "Mike Matthews", "pos": "WR", "cls": "Jr.", "when": "Week 11 at Texas A&M", "status": "Out for season", "note": "Right knee injury in the second quarter; Heupel confirmed it Monday. Team leader with 39 catches, 608 yards and 4 TD."}, {"name": "Daune Morris", "pos": "RB", "cls": "So.", "when": "Nov. 13 (off the field)", "status": "Out for season", "note": "Broken leg in a car accident early Friday morning before the Texas A&M game."}, {"name": "Nic Moore", "pos": "OL", "cls": "So.", "when": "Week 11 at Texas A&M", "status": "Out (illness)", "note": "Starting guard; sidelined by illness vs. Texas A&M. Not a season-ending injury; his return timeline isn't announced."},
   {"name": "Tyree Weathersby", "pos": "DE", "cls": "Sr.", "when": "Week 10 vs. Kentucky", "note": "Knee injury; the team's sack leader."}, {"name": "Wendell Moe Jr.", "pos": "OL", "cls": "5th year", "when": "Week 4 vs. Texas", "note": "Starting left guard and preseason All-American."}, {"name": "Ethan Davis", "pos": "TE", "cls": "Sr.", "when": "Week 2 at Georgia Tech", "note": "Reported ACL injury. He has announced he'll return in 2027."}, {"name": "Edrees Farooq", "pos": "S", "cls": "Jr.", "when": "Preseason", "note": "Projected starting safety."}, {"name": "Joakim Dodson", "pos": "WR", "cls": "So.", "when": "Week 1 vs. Furman", "note": "Kick returner and backup slot receiver."}, {"name": "Dylan Lewis", "pos": "S", "cls": "So.", "when": "Week 3 vs. Kennesaw State", "note": "Backup safety."}, {"name": "Jadias Richard", "pos": "CB", "cls": "Sr.", "when": "Preseason", "note": "Backup cornerback; Miami transfer."}, {"name": "Jaedon Harmon", "pos": "LB", "cls": "So.", "when": "Preseason", "note": "Reserve linebacker."}]},
  "team": {
-  "record": "5-1",
+  "record": "10-3",
   "sec": "2-1",
   "ap": 14,
   "coaches": 14,
@@ -1007,10 +1008,7 @@ window.SITE.football = {
      "rank": 15
     }
    ],
-   "draft": {
-    "level": "High",
-    "note": "Consensus No. 19, projected Round 1 (NFL Mock Draft Database, 54 mocks); No. 6 on Mel Kiper's big board (Nov. 4); No. 7 overall to the Saints in The Athletic's Oct. 30 mock; No. 53 on NFL Draft Buzz"
-   },
+   "draft": {"level": "High", "note": "Consensus No. 19, projected Round 1 (NFL Mock Draft Database, 54 mocks); No. 6 on Mel Kiper's big board (Nov. 4); No. 7 overall to the Saints in The Athletic's Oct. 30 mock; No. 53 on NFL Draft Buzz", "pro": true},
    "leaving": false
   },
   {
@@ -1508,8 +1506,7 @@ window.SITE.football = {
     }
    },
    "natRanks": [],
-   "leaving": false
-  },
+   "leaving": false, "draft": {"level": "Watch", "note": "Decision on 2027 still to come", "watch": true}},
   {
    "id": "arion-carter",
    "name": "Arion Carter",
@@ -1583,10 +1580,7 @@ window.SITE.football = {
     }
    },
    "natRanks": [],
-   "draft": {
-    "level": "Watch",
-    "note": "Consensus No. 209, projected Round 6 (NFL Mock Draft Database, 10 mocks); senior with a 5th year available"
-   },
+   "draft": {"level": "High", "note": "Expected to turn pro", "pro": true},
    "leaving": false
   },
   {
@@ -1865,10 +1859,7 @@ window.SITE.football = {
     }
    },
    "natRanks": [],
-   "draft": {
-    "level": "Watch",
-    "note": "Consensus No. 140, projected Round 5 (NFL Mock Draft Database, 1 mock); Walter Camp National Defensive Player of the Week"
-   },
+   "draft": {"level": "Watch", "note": "Consensus No. 140, projected Round 5 (NFL Mock Draft Database, 1 mock); Walter Camp National Defensive Player of the Week", "watch": true},
    "leaving": false
   },
   {
@@ -2320,10 +2311,7 @@ window.SITE.football = {
     }
    },
    "natRanks": [],
-   "draft": {
-    "level": "Medium",
-    "note": "Consensus No. 130, projected Round 4 (NFL Mock Draft Database, 18 mocks); No. 75 on CBS Sports' preseason top 100"
-   },
+   "draft": {"level": "Medium", "note": "Consensus No. 130, projected Round 4 (NFL Mock Draft Database, 18 mocks); No. 75 on CBS Sports' preseason top 100", "watch": true},
    "leaving": false
   },
   {
@@ -2592,10 +2580,7 @@ window.SITE.football = {
      "rank": 7
     }
    ],
-   "draft": {
-    "level": "Medium",
-    "note": "Consensus No. 155, projected Round 5 (NFL Mock Draft Database, 6 mocks); among the national leaders in rushing yards"
-   },
+   "draft": {"level": "Medium", "note": "Consensus No. 155, projected Round 5 (NFL Mock Draft Database, 6 mocks); among the national leaders in rushing yards", "watch": true},
    "leaving": false
   },
   {
@@ -5924,7 +5909,7 @@ window.SITE.football = {
    },
    "time": "6–8 PM ET window"
   },
-  {"date":"2026-12-19","opp":"Iowa","site":"H","loc":"Neyland Stadium · Knoxville, Tenn.","sec":false,"tv":"ABC/ESPN","time":"12 PM ET","manual":true,"event":"CFP first round (No. 6 seed hosts No. 11 Iowa)"}
+  {"date": "2026-12-19", "opp": "Iowa", "site": "H", "loc": "Neyland Stadium · Knoxville, Tenn.", "sec": false, "tv": "ABC/ESPN", "manual": true, "event": "CFP first round (No. 6 seed)", "result": "L", "us": 24, "them": 25}
  ],
  "schedule2027": [
   {

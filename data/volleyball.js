@@ -12,25 +12,25 @@ window.SITE.volleyball = {
  "lineupTab": "Starting Lineup",
  "header": [
   [
-   "No. 6",
-   "AVCA poll"
-  ],
-  [
-   "16-3",
+   "24-7",
    "2026 record"
   ],
   [
-   "7-2",
+   "11-4",
    "SEC"
   ],
   [
-   ".292",
-   "Team hitting %"
+   "No. 11",
+   "Final AVCA poll"
+  ],
+  [
+   "Sweet 16",
+   "NCAA Tournament"
   ]
  ],
  "quick": [
-  "<b>24-6 (11-4 SEC)</b> and No. 11 in the AVCA poll, into the <b>NCAA Sweet 16</b>: swept Winthrop 3-0 (Dec. 3), then beat <b>No. 5 North Carolina 3-1</b> in the second round (Dec. 4).",
-  "Next: the regional semifinal at <b>No. 1 Louisville</b> (28-4) on Thursday, Dec. 10 at 3:30 PM ET.",
+  "<b>Season complete: 24-7</b> (11-4 SEC), ranked <b>No. 11</b> in the final AVCA poll.",
+  "Reached the <b>NCAA Sweet 16</b>: swept Winthrop, beat <b>No. 5 North Carolina 3-1</b>, then lost a five-setter to <b>No. 1 Louisville</b> (14-16 in the fifth) on Dec. 10.",
   "<b>Kennedi Rogers</b> leads the team with 450 kills (4.5 per set); <b>Jalyn Stout</b> has 314 kills and <b>Maggie Dostic</b> 195.",
   "Season highlights: back-to-back ranked home wins over No. 4 Kentucky and No. 22 Vanderbilt in October, and a five-set win over No. 15 Texas in Savannah (Nov. 22)."
  ],
@@ -966,5 +966,15 @@ window.SITE.volleyball = {
    "Wikipedia",
    "https://en.wikipedia.org/wiki/Tennessee_Lady_Volunteers_volleyball"
   ]
- ]
+ ],
+ "final": {
+  "finish": "NCAA Sweet 16: lost 3-2 to No. 1 Louisville",
+  "stage": "NCAA Tournament, regional semifinal (Sweet 16)",
+  "result": "Lost 3-2 to No. 1 Louisville",
+  "record": "24-7",
+  "sec": "11-4",
+  "rank": 11,
+  "poll": "AVCA Coaches Poll"
+ },
+ "concludedNote": "Season complete"
 };

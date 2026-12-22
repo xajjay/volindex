@@ -3,7 +3,7 @@ window.SITE_AUTO = window.SITE_AUTO || {};
 window.SITE_AUTO.football = {
  "updated": "2026-12-21",
  "team": {
-  "record": "10-2",
+  "record": "10-3",
   "sec": "7-2",
   "pollWeek": "Week 15",
   "ap": 7,

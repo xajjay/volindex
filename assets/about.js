@@ -6,13 +6,13 @@
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const EMAIL = 'thevolindex@gmail.com';
   const X = 'Volindex';
-  const SPORTS = ['Football', 'Volleyball', 'Soccer', "Men's basketball", "Women's basketball", 'Baseball', 'Softball', 'The whole site'];
+  const SPORTS = ['Football', "Men's basketball", "Women's basketball", 'Baseball', 'Softball', 'Volleyball', 'Soccer', 'The whole site'];
   const href = k => window.VI_ROUTER ? window.VI_ROUTER.href(k) : '#' + k;
 
   window.renderAbout = function (app, tab) {
     app.innerHTML = `
     <div class="wrap hub-hero about-hero"><div class="eyebrow">About</div><h1>The Vol <span>Index</span></h1>
-      <p>A free, fan-made home for Tennessee athletics: rosters, depth charts, lineups, recruits, ratings, schedules, standings, live scores and history for football, volleyball, soccer, men's and women's basketball, baseball and softball, all in one place.</p></div>
+      <p>A free, fan-made home for Tennessee athletics: rosters, depth charts, lineups, recruits, ratings, schedules, standings, live scores and history for football, men's and women's basketball, baseball, softball, volleyball and soccer, all in one place.</p></div>
     <div class="wrap about">
       <div class="about-main">
         <section><h2>Why it exists</h2>

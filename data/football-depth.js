@@ -9,7 +9,7 @@
    ============================================================ */
 window.DEPTH = window.DEPTH || {};
 window.DEPTH.football = {
-  "rev": 10,
+  "rev": 11,
   "current": {
     "label": "2026 depth chart",
     "updated": "2026-11-20",
@@ -62,8 +62,8 @@ window.DEPTH.football = {
   },
   "next": {
     "label": "2027 projected depth chart",
-    "updated": "2026-11-20",
-    "basedOn": "The Vol Index 2027 projected depth chart (unofficial). Projection: 2026 chart minus 5th-year players and High NFL draft risks, plus 2027 commits. Seniors are shown returning for their 5th year",
+    "updated": "2026-12-21",
+    "basedOn": "The Vol Index 2027 projected depth chart (unofficial). Projection: 2026 chart minus players out of eligibility and those expected to go pro, plus 2027 commits. Portal moves are not in yet",
     "chart": {
     "Backfield": [
       ["QB", ["George MacIntyre","Faizon Brandon","Ryan Staub","Derrick Baker"]],
@@ -90,7 +90,7 @@ window.DEPTH.football = {
     ],
     "Linebackers": [
       ["MIKE", ["Amare Campbell","TJ White","Brayden Rouse","JP Peace","Kenneth Simon II"]],
-      ["WILL", ["Arion Carter","Jeremiah Telander","Edwin Spillman","Jadon Perlotte"]]
+      ["WILL", ["Jeremiah Telander","Edwin Spillman","Jadon Perlotte"]]
     ],
     "Secondary": [
       ["CB", ["Ty Redmond","Tim Merritt","Jamyan Theodore","Brandon Leavell"]],

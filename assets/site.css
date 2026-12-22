@@ -897,3 +897,15 @@ body.trk-lock { overflow: hidden; }
 .trk-box h4 { margin: 12px 0 4px; padding-left: 8px; border-left: 4px solid var(--orange); font-size: 14px; }
 .trk-bt { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; } .trk-bt th, .trk-bt td { padding: 5px 6px; white-space: nowrap; } .trk-bt td:first-child, .trk-bt th:first-child { text-align: left; position: sticky; left: 0; background: var(--surface); } .trk-bt .n { text-align: right; }
 .livecard .golink a.btn.primary { color: #FFFFFF; }
+
+/* finished season: record, ranking, postseason */
+.seasonwrap{margin:8px 0 2px;text-align:left}
+.seasonwrap .sw-tag{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;border:1.5px solid #FF8200;border-radius:999px;padding:1px 9px}
+.seasonwrap dl{display:flex;flex-wrap:wrap;gap:6px 22px;margin:8px 0 0}
+.seasonwrap dt{font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.65}
+.seasonwrap dd{margin:0;font-weight:700;font-size:18px}
+.seasonwrap dd small{font-weight:500;font-size:12px;opacity:.7}
+.seasonwrap .sw-wide{flex-basis:100%}
+.seasonwrap .sw-wide dd{font-size:15px}
+.teamhead .seasonwrap{grid-column:1/-1;width:100%}
+.sw-line{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-weight:700}

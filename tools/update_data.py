@@ -145,7 +145,7 @@ def section(name):
 # ---------------------------------------------------------------- games / record
 @section("games, results and record")
 def games():
-    gs = cfbd("/games", year=YEAR, team=TEAM, seasonType="regular")
+    gs = cfbd("/games", year=YEAR, team=TEAM, seasonType="both")   # includes the playoff and bowls
     rows, w, l, sw, sl = [], 0, 0, 0, 0
     for g in sorted(gs, key=lambda g: g.get("startDate", "")):
         home = g.get("homeTeam") == TEAM
@@ -167,7 +167,13 @@ def polls():
     weeks = cfbd("/rankings", year=YEAR, seasonType="regular")
     if not weeks: return None
     latest = max(weeks, key=lambda w: w.get("week", 0))
-    out = dict(pollWeek=f"Week {latest.get('week')}")
+    label = f"Week {latest.get('week')}"
+    # the final poll, out after the title game, replaces the last regular-season one
+    try:
+        post = [w for w in cfbd("/rankings", year=YEAR, seasonType="postseason") if any(p.get("poll") == "AP Top 25" for p in w.get("polls", []))]
+        if post: latest, label = max(post, key=lambda w: w.get("week", 0)), "Final"
+    except Exception as e: note(f"     (final poll skipped: {e})")
+    out = dict(pollWeek=label)
     for p in latest.get("polls", []):
         r = next((x.get("rank") for x in p.get("ranks", []) if x.get("school") == TEAM), None)
         if p.get("poll") == "AP Top 25":
@@ -232,7 +238,7 @@ def team_ranks():
 # ---------------------------------------------------------------- player stats
 @section("player season stats")
 def player_stats():
-    rows = cfbd("/stats/player/season", year=YEAR, team=TEAM)
+    rows = cfbd("/stats/player/season", year=YEAR, team=TEAM, seasonType="both")
     P = {}
     for r in rows:
         P.setdefault(r["player"], {}).setdefault(r["category"], {})[r["statType"]] = float(r["stat"]) if str(r["stat"]).replace(".", "", 1).lstrip("-").isdigit() else r["stat"]

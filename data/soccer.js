@@ -6,7 +6,7 @@ window.SITE.soccer = {
  "short": "Lady Vols Soccer",
  "season": "2026",
  "updated": "2026-11-29",
- "concludedNote": "Season over · 8-5-5 · lost to Ohio State on penalties after a 2-2 draw in the NCAA second round (Nov. 27)",
+ "concludedNote": "Season complete",
  "venue": "Regal Soccer Stadium",
  "prevLabel": "2025",
  "inSeason": false,
@@ -34,7 +34,7 @@ window.SITE.soccer = {
   ]
  ],
  "quick": [
-  "<b>Season over: 8-5-5</b> (2-5-3 SEC). As the <b>No. 8 national seed</b>, Tennessee beat <b>Liberty 3-2</b> in the NCAA first round (Nov. 20), then drew <b>Ohio State 2-2</b> through two overtimes in the second round and <b>lost on penalties</b>.",
+  "<b>Season complete: 8-5-5</b> (2-5-3 SEC). As the <b>No. 8 national seed</b>, Tennessee beat <b>Liberty 3-2</b> in the NCAA first round (Nov. 20), then drew <b>Ohio State 2-2</b> through two overtimes in the second round and <b>lost on penalties</b>.",
   "<b>Kylee Simmons</b> and <b>Ines Derrien</b> each finished with 5 goals; Derrien led the team with 4 assists and 14 points, Simmons added 2 assists for 12 points.",
   "The Vols missed the SEC Tournament and finished with a No. 40 RPI; preseason No. 24 in the United Soccer Coaches poll, unranked at the end.",
   "<b>Coaching change:</b> Joe Kirt was relieved after the regular season, <b>Jonathan Morgan</b> was interim through the tournament, and <b>Richard Moodie</b> (hired Nov. 17 from Purdue) takes over."
@@ -954,5 +954,14 @@ window.SITE.soccer = {
    "Wikipedia",
    "https://en.wikipedia.org/wiki/Tennessee_Lady_Volunteers_soccer"
   ]
- ]
+ ],
+ "final": {
+  "finish": "NCAA second round: out on penalties at Ohio State (2-2)",
+  "stage": "NCAA Tournament, second round (No. 8 seed)",
+  "result": "2-2 draw at Ohio State, lost on penalties",
+  "record": "8-5-5",
+  "sec": "2-5-3",
+  "rank": "NR",
+  "poll": "United Soccer Coaches"
+ }
 };

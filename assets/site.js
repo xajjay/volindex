@@ -1,14 +1,15 @@
 /* The Vol Index — site app. Data lives in /data; this file only renders it. */
 (function () {
   'use strict';
+  // Order shown everywhere. Football is always first, in season or not.
   const SPORTS = [
     { key: 'football', name: 'Football', ready: true },
-    { key: 'volleyball', name: 'Volleyball', ready: true },
     { key: 'mbb', name: "Men's Basketball", ready: false },
     { key: 'wbb', name: "Women's Basketball", ready: false },
     { key: 'baseball', name: 'Baseball', ready: false },
     { key: 'softball', name: 'Softball', ready: false },
-    { key: 'soccer', name: 'Soccer', ready: true },   // season over: kept last
+    { key: 'volleyball', name: 'Volleyball', ready: true },
+    { key: 'soccer', name: 'Soccer', ready: true },
   ];
   const TABS = [
     ['overview', 'Overview'], ['schedule', 'Schedule & Standings'], ['roster', 'Roster'], ['depth', 'Depth Chart'],
@@ -53,10 +54,11 @@
   }
   const NEXT_CLASS = { 'Fr.': 'So.', 'So.': 'Jr.', 'Jr.': 'Sr.', 'Sr.': '5th', '5th': '—' };
   // shown class: official redshirt eligibility from the roster (RS Fr., RS So., ...) when the player has one
-  const RS = { FR: 'Fr.', SO: 'So.', JR: 'Jr.', SR: 'Sr.' }, RS_NEXT = { FR: 'So.', SO: 'Jr.', JR: 'Sr.', SR: null };
+  const RS = { FR: 'Fr.', SO: 'So.', JR: 'Jr.', SR: 'Sr.' };
   const rsOf = p => { const m = /^RS (FR|SO|JR|SR)/.exec(p.elig || ''); return m ? m[1] : null; };
   const clsLabel = p => { const r = rsOf(p); return r ? 'RS ' + RS[r] : p.cls; };
-  const nextLabel = p => { const r = rsOf(p); return r ? (RS_NEXT[r] ? 'RS ' + RS_NEXT[r] : '—') : NEXT_CLASS[p.cls]; };
+  // five seasons in five years, no redshirts: p.cls is already the year in college, so next season is one step up
+  const nextLabel = p => NEXT_CLASS[p.cls];
   const TIPS = {
     VI: "Vol Index power rating: our own model built from margin-of-victory results, team talent and opponent-adjusted efficiency, on the same points-vs-average-team scale as SP+ and FPI.",
     FPI: "ESPN's Football Power Index: how many points better (or worse) a team is than an average FBS team on a neutral field. ESPN's game win chances and season projections come from it.",
@@ -111,6 +113,8 @@
     softball:   { rank: 'TBA', poll: 'NFCA preseason poll', when: 'Due in January', last: '2026 final NFCA: No. 4' },
   };
   function pollFor(key, F) {
+    const done = window.seasonFinal(key);
+    if (done) return { rank: done.rank, poll: done.poll, when: 'final' };
     if (key === 'football' && F && F.team.cfp) return { rank: F.team.cfp, poll: 'CFP Rankings', when: F.team.cfpWeek || '' };
     if (key === 'football') return F && F.team.ap ? { rank: F.team.ap, poll: 'AP Top 25', when: F.team.pollWeek || '' } : { rank: 'NR', poll: 'AP Top 25', when: F && F.team.pollWeek || '' };
     const D = window.sportData ? window.sportData(key) : null;
@@ -175,12 +179,12 @@
         <div class="sc-name">
         <div class="eyebrow">${s.key === 'football' ? '2026 season' : window.SITE && window.SITE[s.key] ? window.SITE[s.key].season + ' season' : 'Coming soon'}</div>
         <h2>${esc(s.name)} ${rankBlock(pollFor(s.key, F))}</h2></div>
-        ${pollLine(pollFor(s.key, F))}
-        ${(d => d && (d.concluded || d.concludedNote) ? `<div class="concl" style="margin:6px 0 2px;font-weight:700;color:var(--smokey,#4B4B4B)">${esc(d.concludedNote || 'Season concluded')}</div>` : '')(window.SITE && window.SITE[s.key])}
+        ${window.seasonFinal(s.key) ? '' : pollLine(pollFor(s.key, F))}
+        ${window.seasonWrapHtml(s.key)}
         ${(d => d ? `<div class="upd">Updated ${fmtDate(d, { month: 'short', day: 'numeric' })}</div>` : '')(lastUpdated(s.key))}
-        ${(r => r ? `<div class="bigrec"><b>${esc(r.rec)}</b>${r.sec ? `<span>${esc(r.sec)} <em>SEC</em></span>` : ''}<small>${esc(r.season)} record</small></div>` : '')(s.key === 'football' && F ? (F.schedule.some(g => g.result) ? { season: F.season, rec: F.team.record, sec: F.team.sec } : null) : window.sportRecord && window.sportRecord(s.key))}
-        <div class="status">${(s.key === 'football' && F && F.schedule.some(g => g.result)) || (window.sportRecord && window.sportRecord(s.key)) ? '' : s.key === 'football' && F ? `${F.season}: ${F.team.record} (${F.team.sec} SEC)` : window.sportStatus && window.sportStatus(s.key) ? esc(window.sportStatus(s.key).split(' · Next')[0]) : 'Page in progress.'}</div>
-        ${s.key === 'football' && F ? watchLine(next && Object.assign({ tv: (next.espn || {}).tv }, next), next && kick(next)) : window.sportNext ? (n => watchLine(n, n && (n.time ? n.time + ' ET' : null)))(window.sportNext(s.key)) : ''}
+        ${(r => r && !window.seasonFinal(s.key) ? `<div class="bigrec"><b>${esc(r.rec)}</b>${r.sec ? `<span>${esc(r.sec)} <em>SEC</em></span>` : ''}<small>${esc(r.season)} record</small></div>` : '')(s.key === 'football' && F ? (F.schedule.some(g => g.result) ? { season: F.season, rec: F.team.record, sec: F.team.sec } : null) : window.sportRecord && window.sportRecord(s.key))}
+        <div class="status">${window.seasonFinal(s.key) || (s.key === 'football' && F && F.schedule.some(g => g.result)) || (window.sportRecord && window.sportRecord(s.key)) ? '' : s.key === 'football' && F ? `${F.season}: ${F.team.record} (${F.team.sec} SEC)` : window.sportStatus && window.sportStatus(s.key) ? esc(window.sportStatus(s.key).split(' · Next')[0]) : 'Page in progress.'}</div>
+        ${window.seasonFinal(s.key) ? '' : s.key === 'football' && F ? watchLine(next && Object.assign({ tv: (next.espn || {}).tv }, next), next && kick(next)) : window.sportNext ? (n => watchLine(n, n && (n.time ? n.time + ' ET' : null)))(window.sportNext(s.key)) : ''}
       </a>`).join('')}
     </div>
     ${window.homeBottom ? window.homeBottom() : ''}
@@ -347,11 +351,12 @@
       <div class="scoreline" aria-label="Season snapshot">
         <div><b>${t.record}</b><small>Overall</small></div>
         <div><b>${t.sec}</b><small>SEC</small></div>
-        <div><b>${t.cfp || t.ap}</b><small>${t.cfp ? 'CFP rank' : 'AP poll'}</small></div>
+        <div><b>${F.final ? t.ap : t.cfp || t.ap}</b><small>${!F.final && t.cfp ? 'CFP rank' : 'AP poll'}</small></div>
         <div class="hide-sm"><b>${VI.rank('Tennessee') || '—'}</b><small>${tip('VI')} rank</small></div>
         <div class="hide-sm"><b>${F.advanced.fpi.rank}</b><small>${tip('FPI')}</small></div>
       </div>
       <nav class="tabs" aria-label="Football sections">${TABS.map(([k, l]) => `<a href="#football-${k}" aria-current="${k === tab ? 'page' : 'false'}">${l}</a>`).join('')}<a href="#games-football">Games</a></nav>
+      ${window.seasonWrapHtml('football', true)}
     </div></div><div class="checker" aria-hidden="true"></div>`;
   }
   function renderFootball(tab) {
@@ -407,8 +412,9 @@
     const best = (f) => P.map(p => [p, f(p)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1])[0];
     const rb = best(p => p.stats.rush ? p.stats.rush[1] : 0), sk = best(p => p.stats.def ? p.stats.def.tfl : 0);
     const losses = F.schedule.filter(g => g.result === 'L').map(g => g.opp);
+    const lost = F.schedule.filter(g => g.result === 'L').map(g => `${esc(g.opp)} ${g.us}-${g.them}`);
     const hits = [
-      `<b>${t.record}</b> overall and <b>${t.sec}</b> in the SEC${losses.length ? `, with the only loss to ${esc(losses.join(', '))} by ${F.schedule.find(g => g.result === 'L').them - F.schedule.find(g => g.result === 'L').us}` : ''}. Ranked <b>No. ${t.ap}</b> in the AP poll.`,
+      F.final ? `<b>Season complete: ${t.record}</b> (${t.sec} SEC). ${esc(F.final.finish)}. Losses: ${lost.join(', ')}.` : `<b>${t.record}</b> overall and <b>${t.sec}</b> in the SEC${losses.length ? `, with the only loss to ${esc(losses.join(', '))} by ${F.schedule.find(g => g.result === 'L').them - F.schedule.find(g => g.result === 'L').us}` : ''}. Ranked <b>No. ${t.ap}</b> in the AP poll.`,
       `The run game drives the offense: <b>${R.rushYpg[0]} rushing yards a game</b>, ${ord(R.rushYpg[2])} in the SEC. ${rb ? esc(rb[0].name) + ' has ' + rb[1] + ' yards.' : ''}`,
       `The defense allows <b>${R.oppg[0]} points a game</b>, ${ord(R.oppg[2])}-best in the SEC. ${sk ? esc(sk[0].name) + ' leads with ' + sk[1] + ' tackles for loss.' : ''}`,
       next && next.espn && next.espn.win != null ? `Next up: <b>${esc(next.opp)}</b>${next.espn.tv ? ' on ' + esc(next.espn.tv) : ''}. ESPN gives the Vols a <b>${Math.round(next.espn.win)}%</b> chance${next.espn.line ? ' (' + esc(next.espn.line) + ')' : ''}.` : '',
@@ -536,7 +542,7 @@
     if (p) {
       const cls = which === 'next' ? nextLabel(p) : clsLabel(p);
       const tags = [];
-      if (which === 'next' && p.draft && !p.confirmed27) tags.push(`<span class="chip risk-${p.draft.level}">Draft risk: ${p.draft.level}</span>`);
+      if (which === 'next' && p.draft && !p.confirmed27) tags.push(p.draft.pro ? '<span class="chip risk-High">Expected to go pro</span>' : p.draft.watch ? '<span class="chip risk-Medium">Decision to watch</span>' : `<span class="chip risk-${p.draft.level}">Draft risk: ${p.draft.level}</span>`);
       if (which === 'next' && p.cls === 'Sr.' && !p.confirmed27) tags.push('<span class="chip">5th-year return</span>');
       if (which === 'next' && p.leaving) tags.push('<span class="chip leave">Out of eligibility</span>');
       if (which === 'next' && p.confirmed27) tags.push('<span class="chip new">Confirmed 5th year</span>');
@@ -556,7 +562,7 @@
     const d = depthState[which]; const isEdit = editing === which;
     const intro = which === 'current'
       ? `<h2>Depth Chart</h2><p>${esc(d.basedOn)}. Updated ${fmtDate(d.updated, { month: 'short', day: 'numeric', year: 'numeric' })}. Click a name for the player card.</p>`
-      : `<h2>2027 Preview</h2><p>${esc(d.basedOn)}. Under the new rule every player gets a 5th year, so only 5th-year players are out of eligibility. Classes shown are next season's. Players with a <b>High</b> NFL draft risk are left out; Medium and Watch risks are shown with a tag. Tick <i>Hide NFL draft-risk players</i> to leave every draft risk out, or edit the preview to add or remove anyone.</p>`;
+      : `<h2>2027 Preview</h2><p>${esc(d.basedOn)}. Under the new rule every player gets five seasons to play in five years, with no redshirts, so only 5th-year players are out of eligibility. Classes shown are next season's. Players expected to go pro and other <b>High</b> draft risks are left out; decisions to watch and other risks are shown with a tag. Tick <i>Hide NFL draft-risk players</i> to leave every draft risk out, or edit the preview to add or remove anyone.</p>`;
     const extra = which === 'next' ? nextSummary() : '';
     return `${depthState._draft ? `<div class="notice"><span><b>Unsaved edits.</b> You're seeing depth chart changes stored in this browser only. Save them to the data file to make them permanent.</span><button class="btn small" data-act="export">Save to file</button><button class="btn small" data-act="discard">Discard my edits</button></div>` : ''}
       <div class="panel-head"><div>${intro}</div>
@@ -582,6 +588,8 @@
     const uniq = [...new Set(starters)];
     const ret = uniq.filter(n => byName.get(n) && !byName.get(n).leaving).length;
     const order = { High: 0, Medium: 1, Watch: 2 };
+    const chip = d => d.pro ? 'Expected to go pro' : d.watch ? 'Decision to watch' : d.level;
+    risk.sort((a, b) => (b.draft.pro || 0) - (a.draft.pro || 0) || (b.draft.watch || 0) - (a.draft.watch || 0) || order[a.draft.level] - order[b.draft.level]);
     return `<div class="tiles" style="margin-bottom:18px">
         <div class="tile"><b>${ret}/${uniq.length}</b><span>Starters with eligibility left</span></div>
         <div class="tile"><b>${leaving.length}</b><span>Out of eligibility (5th year)</span></div>
@@ -589,8 +597,8 @@
         <div class="tile"><b>${risk.length}</b><span>NFL draft risks</span></div>
         <div class="tile"><b>${F.recruits.length}</b><span>2027 commits</span></div></div>
       <div class="grid g2" style="margin-bottom:8px">
-        <div class="box"><div class="lb"><h4>Out of eligibility after 2026 <span>5th-year players</span></h4></div><ul class="list">${leaving.map(p => `<li data-player="${esc(p.name)}" class="click-li"><span class="grow"><b>${esc(p.name)}</b> <span class="dim">${p.pos} · ${clsLabel(p)}</span></span>${rateBadge(p.rating, true)}</li>`).join('')}</ul></div>
-        <div class="box"><div class="lb"><h4>NFL draft risk <span>From mock drafts, big boards and big seasons</span></h4></div><ul class="list">${risk.sort((a, b) => order[a.draft.level] - order[b.draft.level]).map(p => `<li data-player="${esc(p.name)}" class="click-li"><span class="grow"><b>${esc(p.name)}</b> <span class="dim">${p.pos} · ${clsLabel(p)}</span><br><span class="dim">${esc(p.draft.note)}</span></span><span class="chip risk-${p.draft.level}">${p.draft.level}</span></li>`).join('')}</ul></div>
+        <div class="box"><div class="lb"><h4>Out of eligibility after 2026 <span>5th-year players</span></h4></div><ul class="list">${leaving.map(p => `<li data-player="${esc(p.name)}" class="click-li"><span class="grow"><b>${esc(p.name)}</b> <span class="dim">${p.pos} · ${p.cls}</span></span>${rateBadge(p.rating, true)}</li>`).join('')}</ul></div>
+        <div class="box"><div class="lb"><h4>NFL draft risk <span>From mock drafts, big boards and big seasons</span></h4></div><ul class="list">${risk.map(p => `<li data-player="${esc(p.name)}" class="click-li"><span class="grow"><b>${esc(p.name)}</b> <span class="dim">${p.pos} · ${p.cls}</span><br><span class="dim">${esc(p.draft.note)}</span></span><span class="chip risk-${p.draft.level}">${chip(p.draft)}</span></li>`).join('')}</ul></div>
       </div>`;
   }
   function saveDraft() { depthState._draft = true; store.set(DKEY, depthState); }
@@ -1061,7 +1069,7 @@ ${part('next')}
         ${p.r247 && p.r247.hs ? `<dt>247 HS composite</dt><dd>${p.r247.hs.grade.toFixed(2)} · ${p.r247.hs.stars || '?'}-star · class of ${p.r247.hs.cls}${p.r247.hs.nat ? ' · No. ' + p.r247.hs.nat + ' nationally' : ''}</dd>` : ''}
         ${p.r247 && p.r247.transfer && p.r247.transfer.grade ? `<dt>247 transfer rating</dt><dd>${p.r247.transfer.grade.toFixed(2)} · ${p.r247.transfer.stars || '?'}-star · ${p.r247.transfer.season} portal from ${esc(p.r247.transfer.origin)}</dd>` : ''}
         <dt>Depth chart</dt><dd>${depthSpots.join(', ') || 'Not on the depth chart'}</dd>
-        <dt>2027</dt><dd>${p.confirmed27 ? esc(p.confirmed27) : p.leaving ? 'Out of eligibility (5th-year player)' : p.draft ? `Draft risk (${p.draft.level}): ${esc(p.draft.note)}` : p.cls === 'Sr.' ? 'Eligible to return for a 5th year' : 'Expected to return as a ' + NEXT_CLASS[p.cls]}</dd>
+        <dt>2027</dt><dd>${p.confirmed27 ? esc(p.confirmed27) : p.leaving ? 'Out of eligibility (5th-year player)' : p.draft ? `${p.draft.pro ? 'Expected to go pro' : p.draft.watch ? 'Decision to watch' : 'Draft risk (' + p.draft.level + ')'}: ${esc(p.draft.note)}` : p.cls === 'Sr.' ? 'Eligible to return for a 5th year' : 'Expected to return as a ' + NEXT_CLASS[p.cls]}</dd>
         ${p.future ? `<dt>Draft buzz</dt><dd>No. ${p.future.rank} on the ${p.future.year} consensus big board</dd>` : ''}</dl>
         ${careerTable(p)}
         ${p.honors.length ? `<div><h4>Honors & watch lists</h4><ul>${p.honors.map(h => `<li>${esc(h)}</li>`).join('')}</ul></div>` : ''}`;
