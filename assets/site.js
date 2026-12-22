@@ -954,9 +954,9 @@ ${part('next')}
     const taken = new Set([...(A.moved || []), ...moves.in.map(x => x.name), ...((H.manual || {}).remove || [])].map(nameKey));
     const open = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' }) >= H.window.open;
     return PORTAL_GROUPS.map(([k, label, side]) => {
-      const live = ((A.available || {})[k] || []).filter(x => !taken.has(nameKey(x.name)));
-      // the early list fills in until the window opens and real entries arrive
-      const early = open && live.length ? [] : ((H.early || {})[k] || []).filter(x => !taken.has(nameKey(x.name)) && !live.some(y => nameKey(y.name) === nameKey(x.name)));
+      // CollegeFootballData's list takes over once the window opens; before that its entries are too unreliable to rank
+      const live = open ? ((A.available || {})[k] || []).filter(x => !taken.has(nameKey(x.name))) : [];
+      const early = live.length ? [] : ((H.early || {})[k] || []).filter(x => !taken.has(nameKey(x.name)));
       return { k, label, side, players: live.concat(early).sort((a, b) => (b.rating || 0) - (a.rating || 0)).slice(0, 3) };
     });
   }

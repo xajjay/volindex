@@ -80,3 +80,7 @@ Pro prospect (`data/extras.js` → sport → `draft`): `'Name': { level: 'High',
 - `assets/track.js`: analytics (Cloudflare and GoatCounter; open volindex.net/#notrack to skip your own visits)
 - `assets/site.css`: all styles (Tennessee Orange #FF8200, Smokey Gray #4B4B4B)
 - `tools/`: Python scripts the daily update runs
+
+## Transfer portal
+- `data/portal.js` is the hand-edited file (players in/out, NFL decisions, priorities, early list). It wins over the automatic data.
+- `data/portal-auto.js` is written by `tools/update_portal.py` every 4 hours. Do not edit it.

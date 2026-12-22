@@ -916,3 +916,5 @@ body.trk-lock { overflow: hidden; }
 .portal h4{margin:0 0 6px}
 .portal .list li{padding-top:7px;padding-bottom:7px}
 .grid.portal .list li{flex-wrap:nowrap;justify-content:space-between}
+.grid.portal .list li>b{flex:none;white-space:nowrap}
+.grid.portal .list li .grow{min-width:0}
