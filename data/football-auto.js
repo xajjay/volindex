@@ -1,7 +1,7 @@
-/* Written by tools/update_data.py on 2026-12-21. Do not edit by hand; rerun the updater. */
+/* Written by tools/update_data.py on 2026-12-22. Do not edit by hand; rerun the updater. */
 window.SITE_AUTO = window.SITE_AUTO || {};
 window.SITE_AUTO.football = {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "team": {
   "record": "10-3",
   "sec": "7-2",
@@ -247,7 +247,7 @@ window.SITE_AUTO.football = {
    ],
    "oRushYpg": [
     110.0,
-    18,
+    19,
     5
    ],
    "oPassYpg": [
@@ -353,6 +353,14 @@ window.SITE_AUTO.football = {
    "result": "W",
    "us": 26,
    "them": 12
+  },
+  {
+   "opp": "Iowa",
+   "date": "2026-12-19",
+   "site": "H",
+   "result": "L",
+   "us": 24,
+   "them": 25
   }
  ],
  "playerStats": {
@@ -1446,7 +1454,7 @@ window.SITE_AUTO.football = {
     },
     {
      "stat": "Rushing TD",
-     "rank": 17
+     "rank": 18
     }
    ]
   }
@@ -1723,7 +1731,7 @@ window.SITE_AUTO.football = {
     "Passing TDs",
     "Passing",
     16.0,
-    79,
+    80,
     11,
     false
    ],
@@ -1759,7 +1767,7 @@ window.SITE_AUTO.football = {
     "Yards per carry",
     "Rushing",
     4.77,
-    37,
+    36,
     3,
     false
    ],
@@ -1840,7 +1848,7 @@ window.SITE_AUTO.football = {
     "Turnovers lost",
     "Downs",
     18.0,
-    95,
+    94,
     9,
     true
    ],
@@ -1894,7 +1902,7 @@ window.SITE_AUTO.football = {
     "Opponent completion %",
     "Pass defense",
     60.9,
-    66,
+    65,
     7,
     true
    ],
@@ -1921,7 +1929,7 @@ window.SITE_AUTO.football = {
     "Rushing yards allowed per game",
     "Run defense",
     110.0,
-    18,
+    19,
     5,
     true
    ],

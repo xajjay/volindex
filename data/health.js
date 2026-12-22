@@ -3,7 +3,7 @@ window.SITE_HEALTH = {
  "checked": "2026-12-21",
  "counts": {
   "baseball": 57,
-  "football": 12,
+  "football": 13,
   "mbb": 34,
   "soccer": 20,
   "softball": 49,
@@ -17,6 +17,11 @@ window.SITE_HEALTH = {
    "msg": "Update step skipped: PEAR ratings: HTTP Error 403: Forbidden"
   },
   {
+   "area": "wbb",
+   "level": "warn",
+   "msg": "Women's box scores run through 2026-12-18, but the site has a result from 2026-12-21. The source is behind."
+  },
+  {
    "area": "manual",
    "level": "warn",
    "msg": "On3 / recruiting rankings last edited 33 days ago (check every 30). Update from the latest On3 Top 300 and class rankings."
@@ -25,11 +30,6 @@ window.SITE_HEALTH = {
    "area": "manual",
    "level": "warn",
    "msg": "KenPom / Torvik / EvanMiya ratings last edited 33 days ago (check every 14). Refresh the basketball ratings."
-  },
-  {
-   "area": "manual",
-   "level": "warn",
-   "msg": "Football depth chart last edited 32 days ago (check every 14). Re-check the depth chart after the latest game/injury news."
   }
  ],
  "manual": [
@@ -51,8 +51,8 @@ window.SITE_HEALTH = {
   },
   {
    "active": true,
-   "ageDays": 32,
-   "edited": "2026-11-19",
+   "ageDays": 0,
+   "edited": "2026-12-21",
    "file": "data/football-depth.js",
    "label": "Football depth chart",
    "maxDays": 14
@@ -109,60 +109,60 @@ window.SITE_HEALTH = {
  "ok": false,
  "sports": [
   {
-   "ageDays": 0,
-   "games": 12,
+   "ageDays": -1,
+   "games": 13,
    "key": "football",
    "poll": null,
    "pollDate": null,
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
-   "ageDays": 0,
+   "ageDays": -1,
    "games": 34,
    "key": "mbb",
    "poll": "AP Top 25",
    "pollDate": "2026-12-21",
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
-   "ageDays": 0,
+   "ageDays": -1,
    "games": 33,
    "key": "wbb",
    "poll": "AP Top 25",
    "pollDate": "2026-12-21",
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
-   "ageDays": 0,
+   "ageDays": -1,
    "games": 57,
    "key": "baseball",
    "poll": "D1Baseball.com Top 25",
    "pollDate": "2026-06-23",
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
-   "ageDays": 0,
+   "ageDays": -1,
    "games": 49,
    "key": "softball",
    "poll": null,
    "pollDate": null,
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
-   "ageDays": 0,
+   "ageDays": -1,
    "games": 33,
    "key": "volleyball",
    "poll": "AVCA Coaches Poll",
    "pollDate": "2026-12-20",
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
-   "ageDays": 0,
+   "ageDays": -1,
    "games": 20,
    "key": "soccer",
    "poll": "United Soccer Coaches",
    "pollDate": "2026-12-15",
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   }
  ],
  "warnings": 3
