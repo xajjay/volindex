@@ -1,7 +1,14 @@
 /* Written by tools/update_portal.py. Do not edit by hand; use data/portal.js. */
 window.SITE_PORTAL_AUTO = {
- "count": 1953,
- "out": [],
+ "count": 2047,
+ "out": [
+  {
+   "name": "Chaz Coleman",
+   "pos": "EDGE",
+   "to": "",
+   "rating": 0.91
+  }
+ ],
  "in": [],
  "moved": [
   "Jerome Myles",
@@ -30,36 +37,51 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.92
    },
    {
+    "name": "Jamel Johnson",
+    "from": "TCU",
+    "rating": 0.92
+   },
+   {
+    "name": "Jo'Tavion Pierce",
+    "from": "UAB",
+    "rating": 0.92
+   },
+   {
     "name": "Isaac Smith",
     "from": "Mississippi State",
     "rating": 0.91
    },
    {
-    "name": "Jamel Johnson",
-    "from": "TCU",
-    "rating": 0.9
-   },
-   {
-    "name": "Jshawn Frausto-Ramos",
-    "from": "Washington State",
-    "rating": 0.9
-   },
-   {
-    "name": "Rahshawn Clark",
-    "from": "Washington",
-    "rating": 0.9
+    "name": "Tae Harris",
+    "from": "Georgia Tech",
+    "rating": 0.91
    }
   ],
   "IOL": [
    {
-    "name": "Ryan Carretta",
-    "from": "Pittsburgh",
-    "rating": 0.94
+    "name": "Andrew Dennis",
+    "from": "Michigan State",
+    "rating": 0.93
+   },
+   {
+    "name": "Coen Echols",
+    "from": "Texas A&M",
+    "rating": 0.93
    },
    {
     "name": "Braden Smith",
     "from": "Iowa State",
     "rating": 0.92
+   },
+   {
+    "name": "Eryx Daugherty",
+    "from": "Louisville",
+    "rating": 0.92
+   },
+   {
+    "name": "Ryan Carretta",
+    "from": "Pittsburgh",
+    "rating": 0.91
    },
    {
     "name": "Antonio Tripp Jr.",
@@ -75,21 +97,6 @@ window.SITE_PORTAL_AUTO = {
     "name": "Gunner Givens",
     "from": "Vanderbilt",
     "rating": 0.9
-   },
-   {
-    "name": "Justin Hasenhuetl",
-    "from": "California",
-    "rating": 0.9
-   },
-   {
-    "name": "Eryx Daugherty",
-    "from": "Louisville",
-    "rating": 0.89
-   },
-   {
-    "name": "Joshua Bates",
-    "from": "SMU",
-    "rating": 0.89
    }
   ],
   "DL": [
@@ -146,11 +153,6 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.93
    },
    {
-    "name": "Kamar Mothudi",
-    "from": "California",
-    "rating": 0.93
-   },
-   {
     "name": "Xavier Atkins",
     "from": "Auburn",
     "rating": 0.93
@@ -174,14 +176,14 @@ window.SITE_PORTAL_AUTO = {
     "name": "Michael Harris",
     "from": "South Florida",
     "rating": 0.9
+   },
+   {
+    "name": "Semaj Bridgeman",
+    "from": "Kent State",
+    "rating": 0.9
    }
   ],
   "CB": [
-   {
-    "name": "Dezz Ricks",
-    "from": "Texas A&M",
-    "rating": 0.97
-   },
    {
     "name": "Jahlil Hurley",
     "from": "Kansas",
@@ -203,22 +205,32 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.94
    },
    {
+    "name": "Jaelen Waters",
+    "from": "Miami",
+    "rating": 0.94
+   },
+   {
     "name": "Marcus Washington",
     "from": "Syracuse",
+    "rating": 0.93
+   },
+   {
+    "name": "Tarrion Grant",
+    "from": "Texas Tech",
     "rating": 0.93
    },
    {
     "name": "Aaron Williams",
     "from": "UCLA",
     "rating": 0.92
-   },
-   {
-    "name": "Antione Jackson",
-    "from": "UCF",
-    "rating": 0.92
    }
   ],
   "EDGE": [
+   {
+    "name": "Zion Elee",
+    "from": "Maryland",
+    "rating": 0.98
+   },
    {
     "name": "Kameryn Crawford",
     "from": "USC",
@@ -250,13 +262,8 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.91
    },
    {
-    "name": "Dakyus Brinkley",
-    "from": "Kansas",
-    "rating": 0.9
-   },
-   {
-    "name": "Dayshaun Burnett",
-    "from": "Penn State",
+    "name": "Cam Brandt",
+    "from": "Michigan",
     "rating": 0.9
    }
   ],
@@ -277,6 +284,11 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.95
    },
    {
+    "name": "Mario Craver",
+    "from": "Texas A&M",
+    "rating": 0.94
+   },
+   {
     "name": "Andrew Marsh",
     "from": "Michigan",
     "rating": 0.93
@@ -292,14 +304,9 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.92
    },
    {
-    "name": "Ryan Pellum",
-    "from": "Delaware State",
+    "name": "Omarion Miller",
+    "from": "Arizona State",
     "rating": 0.92
-   },
-   {
-    "name": "Rodney Gallagher III",
-    "from": "Arizona",
-    "rating": 0.91
    }
   ],
   "TE": [
@@ -314,6 +321,11 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.9
    },
    {
+    "name": "Deakon Tonielli",
+    "from": "Michigan",
+    "rating": 0.9
+   },
+   {
     "name": "Taimane Purcell",
     "from": "California",
     "rating": 0.9
@@ -322,11 +334,6 @@ window.SITE_PORTAL_AUTO = {
     "name": "Ka'Morreun Pimpton",
     "from": "TCU",
     "rating": 0.89
-   },
-   {
-    "name": "Dorian Thomas",
-    "from": "California",
-    "rating": 0.88
    },
    {
     "name": "Zack Marshall",
@@ -346,16 +353,6 @@ window.SITE_PORTAL_AUTO = {
   ],
   "QB": [
    {
-    "name": "Avery Johnson",
-    "from": "Kansas State",
-    "rating": 0.93
-   },
-   {
-    "name": "DJ Lagway",
-    "from": "Baylor",
-    "rating": 0.93
-   },
-   {
     "name": "Drake Lindsey",
     "from": "Minnesota",
     "rating": 0.93
@@ -366,8 +363,23 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.92
    },
    {
+    "name": "Avery Johnson",
+    "from": "Kansas State",
+    "rating": 0.92
+   },
+   {
+    "name": "Braden Atkinson",
+    "from": "Oregon State",
+    "rating": 0.92
+   },
+   {
     "name": "Brady Allen",
     "from": "Indiana State",
+    "rating": 0.92
+   },
+   {
+    "name": "DJ Lagway",
+    "from": "Baylor",
     "rating": 0.92
    },
    {
@@ -379,33 +391,23 @@ window.SITE_PORTAL_AUTO = {
     "name": "Marcus Stokes",
     "from": "Memphis",
     "rating": 0.92
-   },
-   {
-    "name": "Braden Atkinson",
-    "from": "Oregon State",
-    "rating": 0.91
    }
   ],
   "RB": [
-   {
-    "name": "Rueben Owens II",
-    "from": "Texas A&M",
-    "rating": 0.98
-   },
    {
     "name": "Quinten Joyner",
     "from": "Texas Tech",
     "rating": 0.95
    },
    {
-    "name": "Richard Young",
-    "from": "Colorado",
-    "rating": 0.95
-   },
-   {
     "name": "Fame Ijeboi",
     "from": "Purdue",
     "rating": 0.94
+   },
+   {
+    "name": "Legend Bey",
+    "from": "Ohio State",
+    "rating": 0.93
    },
    {
     "name": "Peyton Lewis",
@@ -426,13 +428,18 @@ window.SITE_PORTAL_AUTO = {
     "name": "Braylen Russell",
     "from": "Arkansas",
     "rating": 0.9
+   },
+   {
+    "name": "Emeka Megwa",
+    "from": "Eastern New Mexico",
+    "rating": 0.9
    }
   ],
   "OT": [
    {
-    "name": "Connor Howes",
-    "from": "Ole Miss",
-    "rating": 0.94
+    "name": "Bo Hughley",
+    "from": "Colorado",
+    "rating": 0.96
    },
    {
     "name": "Fletcher Westphal",
@@ -440,19 +447,24 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.94
    },
    {
+    "name": "Connor Howes",
+    "from": "Ole Miss",
+    "rating": 0.93
+   },
+   {
     "name": "Ellis Davis",
     "from": "Texas Tech",
     "rating": 0.92
    },
    {
-    "name": "Chastan Brown",
-    "from": "Florida State",
+    "name": "Caden Jones",
+    "from": "Florida",
     "rating": 0.91
    },
    {
-    "name": "Caden Jones",
-    "from": "Florida",
-    "rating": 0.9
+    "name": "Chastan Brown",
+    "from": "Florida State",
+    "rating": 0.91
    },
    {
     "name": "Jalen Klemm",
@@ -463,13 +475,8 @@ window.SITE_PORTAL_AUTO = {
     "name": "Jarmaine Mitchell",
     "from": "Arizona State",
     "rating": 0.9
-   },
-   {
-    "name": "Ethan Hubbard",
-    "from": "South Alabama",
-    "rating": 0.89
    }
   ]
  },
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 };
