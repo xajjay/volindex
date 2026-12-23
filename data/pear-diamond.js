@@ -1,5 +1,5 @@
 window.SITE_PEAR = {
- "fetched": "2026-12-22",
+ "fetched": "2026-12-23",
  "baseball": {
   "asOf": "2027-01-01",
   "tennessee": {
@@ -275,7 +275,7 @@ window.SITE_PEAR = {
     "2027-03-30",
     "Morehead St.",
     232,
-    94.1
+    94.2
    ],
    [
     "2027-04-02",
@@ -650,6 +650,18 @@ window.SITE_PEAR = {
     "vs. Mercer",
     225,
     99.1
+   ],
+   [
+    "2027-02-25",
+    "vs. Nebraska",
+    13,
+    64.5
+   ],
+   [
+    "2027-02-26",
+    "vs. Oregon",
+    18,
+    73.5
    ],
    [
     "2027-02-26",
