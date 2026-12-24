@@ -1,12 +1,54 @@
 /* Written by tools/update_portal.py. Do not edit by hand; use data/portal.js. */
 window.SITE_PORTAL_AUTO = {
- "count": 2047,
+ "count": 2134,
  "out": [
   {
    "name": "Chaz Coleman",
    "pos": "EDGE",
    "to": "",
    "rating": 0.91
+  },
+  {
+   "name": "Daevin Hobbs",
+   "pos": "DL",
+   "to": "",
+   "rating": 0.97
+  },
+  {
+   "name": "Travis Smith Jr.",
+   "pos": "WR",
+   "to": "",
+   "rating": 0.93
+  },
+  {
+   "name": "Tim Merritt",
+   "pos": "CB",
+   "to": "",
+   "rating": 0.88
+  },
+  {
+   "name": "Tre Poteat III",
+   "pos": "CB",
+   "to": "",
+   "rating": 0.9
+  },
+  {
+   "name": "Jordan Burns",
+   "pos": "LB",
+   "to": "",
+   "rating": 0.89
+  },
+  {
+   "name": "Jadon Perlotte",
+   "pos": "LB",
+   "to": "",
+   "rating": 0.9
+  },
+  {
+   "name": "Cole Harrison",
+   "pos": "TE",
+   "to": "",
+   "rating": 0.88
   }
  ],
  "in": [],
@@ -59,6 +101,11 @@ window.SITE_PORTAL_AUTO = {
   ],
   "IOL": [
    {
+    "name": "Cooper Cousins",
+    "from": "Penn State",
+    "rating": 0.96
+   },
+   {
     "name": "Andrew Dennis",
     "from": "Michigan State",
     "rating": 0.93
@@ -91,11 +138,6 @@ window.SITE_PORTAL_AUTO = {
    {
     "name": "Chris Booker",
     "from": "Alabama",
-    "rating": 0.9
-   },
-   {
-    "name": "Gunner Givens",
-    "from": "Vanderbilt",
     "rating": 0.9
    }
   ],
@@ -247,24 +289,24 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.94
    },
    {
+    "name": "Mandrell Desir",
+    "from": "Florida State",
+    "rating": 0.93
+   },
+   {
     "name": "Smith Orogbo",
     "from": "Texas",
     "rating": 0.93
    },
    {
-    "name": "Zahir Mathis",
-    "from": "Maryland",
+    "name": "Darryll Desir",
+    "from": "Florida State",
     "rating": 0.92
    },
    {
-    "name": "Braylan Shelby",
-    "from": "USC",
-    "rating": 0.91
-   },
-   {
-    "name": "Cam Brandt",
-    "from": "Michigan",
-    "rating": 0.9
+    "name": "Zahir Mathis",
+    "from": "Maryland",
+    "rating": 0.92
    }
   ],
   "WR": [
@@ -299,13 +341,13 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.93
    },
    {
-    "name": "Marquise Henderson",
-    "from": "Samford",
+    "name": "Jacory Barney Jr.",
+    "from": "Nebraska",
     "rating": 0.92
    },
    {
-    "name": "Omarion Miller",
-    "from": "Arizona State",
+    "name": "Marquise Henderson",
+    "from": "Samford",
     "rating": 0.92
    }
   ],
@@ -336,6 +378,11 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.89
    },
    {
+    "name": "Blake Thiry",
+    "from": "Indiana",
+    "rating": 0.88
+   },
+   {
     "name": "Zack Marshall",
     "from": "Michigan",
     "rating": 0.88
@@ -344,14 +391,14 @@ window.SITE_PORTAL_AUTO = {
     "name": "A.J. Pugliano",
     "from": "Oregon",
     "rating": 0.87
-   },
-   {
-    "name": "AJ Ia",
-    "from": "Arizona State",
-    "rating": 0.87
    }
   ],
   "QB": [
+   {
+    "name": "Jaron-Keawe Sagapolutele",
+    "from": "California",
+    "rating": 0.98
+   },
    {
     "name": "Drake Lindsey",
     "from": "Minnesota",
@@ -386,11 +433,6 @@ window.SITE_PORTAL_AUTO = {
     "name": "Keali'i Ah Yat",
     "from": "Montana",
     "rating": 0.92
-   },
-   {
-    "name": "Marcus Stokes",
-    "from": "Memphis",
-    "rating": 0.92
    }
   ],
   "RB": [
@@ -400,13 +442,18 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.95
    },
    {
+    "name": "Anthony Rogers",
+    "from": "Ohio State",
+    "rating": 0.94
+   },
+   {
     "name": "Fame Ijeboi",
     "from": "Purdue",
     "rating": 0.94
    },
    {
-    "name": "Legend Bey",
-    "from": "Ohio State",
+    "name": "Girard Pringle Jr.",
+    "from": "Miami",
     "rating": 0.93
    },
    {
@@ -425,14 +472,9 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.91
    },
    {
-    "name": "Braylen Russell",
-    "from": "Arkansas",
-    "rating": 0.9
-   },
-   {
-    "name": "Emeka Megwa",
-    "from": "Eastern New Mexico",
-    "rating": 0.9
+    "name": "Legend Bey",
+    "from": "Ohio State",
+    "rating": 0.91
    }
   ],
   "OT": [
@@ -478,5 +520,5 @@ window.SITE_PORTAL_AUTO = {
    }
   ]
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 };
