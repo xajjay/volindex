@@ -99,7 +99,7 @@
     "conference_game": false,
     "neutral": false,
     "venue_id": "V00010",
-    "venue": "Crutcher Scott Field",
+    "venue": "Crutcher Scott Field at Bullock Brothers Ballpark",
     "city": "Abilene",
     "state": "TX",
     "media": []
@@ -119,14 +119,14 @@
     "gqi": 7.2,
     "conference_game": false,
     "neutral": true,
-    "venue_id": null,
-    "venue": null,
-    "city": null,
-    "state": null,
+    "venue_id": "V01002",
+    "venue": "CoolToday Park",
+    "city": "Venice",
+    "state": "FL",
     "media": []
    }
   ],
-  "rows": 7898
+  "rows": 7895
  },
  "softball_ratings": {
   "columns": [
@@ -208,8 +208,8 @@
     "neutral": true,
     "venue_id": null,
     "venue": null,
-    "city": null,
-    "state": null,
+    "city": "Sarasota",
+    "state": "FL",
     "media": []
    },
    {
@@ -249,7 +249,7 @@
     "conference_game": false,
     "neutral": false,
     "venue_id": "V00071",
-    "venue": "Alberta B. Farrington Softball Stadium",
+    "venue": "Alberta B. Farrington Stadium",
     "city": "Tempe",
     "state": "AZ",
     "media": []
