@@ -1,6 +1,6 @@
 /* Written by tools/update_portal.py. Do not edit by hand; use data/portal.js. */
 window.SITE_PORTAL_AUTO = {
- "count": 2134,
+ "count": 2218,
  "out": [
   {
    "name": "Chaz Coleman",
@@ -49,10 +49,29 @@ window.SITE_PORTAL_AUTO = {
    "pos": "TE",
    "to": "",
    "rating": 0.88
+  },
+  {
+   "name": "Sidney Walton",
+   "pos": "S",
+   "to": "",
+   "rating": 0.87
+  },
+  {
+   "name": "Christian Gass",
+   "pos": "EDGE",
+   "to": "",
+   "rating": 0.91
+  },
+  {
+   "name": "Ethan Utley",
+   "pos": "DL",
+   "to": "",
+   "rating": 0.92
   }
  ],
  "in": [],
  "moved": [
+  "Jeremiah Daoud",
   "Jerome Myles",
   "Ty Wilkinson"
  ],
@@ -126,6 +145,11 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.92
    },
    {
+    "name": "Micah Banuelos",
+    "from": "Purdue",
+    "rating": 0.92
+   },
+   {
     "name": "Ryan Carretta",
     "from": "Pittsburgh",
     "rating": 0.91
@@ -133,11 +157,6 @@ window.SITE_PORTAL_AUTO = {
    {
     "name": "Antonio Tripp Jr.",
     "from": "Florida International",
-    "rating": 0.9
-   },
-   {
-    "name": "Chris Booker",
-    "from": "Alabama",
     "rating": 0.9
    }
   ],
@@ -210,6 +229,11 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.91
    },
    {
+    "name": "Clay Martineau",
+    "from": "New Mexico",
+    "rating": 0.9
+   },
+   {
     "name": "Derion Gullette",
     "from": "Mississippi State",
     "rating": 0.9
@@ -217,11 +241,6 @@ window.SITE_PORTAL_AUTO = {
    {
     "name": "Michael Harris",
     "from": "South Florida",
-    "rating": 0.9
-   },
-   {
-    "name": "Semaj Bridgeman",
-    "from": "Kent State",
     "rating": 0.9
    }
   ],
@@ -232,9 +251,24 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.96
    },
    {
+    "name": "Dijon Lee Jr.",
+    "from": "Alabama",
+    "rating": 0.95
+   },
+   {
     "name": "Jo'Ziah Edmond",
     "from": "Michigan",
     "rating": 0.95
+   },
+   {
+    "name": "Makari Vickers",
+    "from": "Colorado",
+    "rating": 0.95
+   },
+   {
+    "name": "Adonyss Currie",
+    "from": "Texas A&M",
+    "rating": 0.94
    },
    {
     "name": "CJ Blocker",
@@ -250,21 +284,6 @@ window.SITE_PORTAL_AUTO = {
     "name": "Jaelen Waters",
     "from": "Miami",
     "rating": 0.94
-   },
-   {
-    "name": "Marcus Washington",
-    "from": "Syracuse",
-    "rating": 0.93
-   },
-   {
-    "name": "Tarrion Grant",
-    "from": "Texas Tech",
-    "rating": 0.93
-   },
-   {
-    "name": "Aaron Williams",
-    "from": "UCLA",
-    "rating": 0.92
    }
   ],
   "EDGE": [
@@ -321,6 +340,11 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.96
    },
    {
+    "name": "Andre Greene Jr.",
+    "from": "Georgia Southern",
+    "rating": 0.95
+   },
+   {
     "name": "Jalen Brown",
     "from": "Arkansas",
     "rating": 0.95
@@ -336,22 +360,22 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.93
    },
    {
-    "name": "Talyn Shettron",
-    "from": "Louisiana Tech",
+    "name": "DJ Allen Jr.",
+    "from": "UTSA",
     "rating": 0.93
    },
    {
-    "name": "Jacory Barney Jr.",
-    "from": "Nebraska",
-    "rating": 0.92
-   },
-   {
-    "name": "Marquise Henderson",
-    "from": "Samford",
-    "rating": 0.92
+    "name": "Talyn Shettron",
+    "from": "Louisiana Tech",
+    "rating": 0.93
    }
   ],
   "TE": [
+   {
+    "name": "Walker White",
+    "from": "Central Arkansas",
+    "rating": 0.97
+   },
    {
     "name": "Pearce Spurlin III",
     "from": "Colorado State",
@@ -386,11 +410,6 @@ window.SITE_PORTAL_AUTO = {
     "name": "Zack Marshall",
     "from": "Michigan",
     "rating": 0.88
-   },
-   {
-    "name": "A.J. Pugliano",
-    "from": "Oregon",
-    "rating": 0.87
    }
   ],
   "QB": [
@@ -447,6 +466,11 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.94
    },
    {
+    "name": "Brian Bonner Jr.",
+    "from": "Washington",
+    "rating": 0.94
+   },
+   {
     "name": "Fame Ijeboi",
     "from": "Purdue",
     "rating": 0.94
@@ -469,11 +493,6 @@ window.SITE_PORTAL_AUTO = {
    {
     "name": "Ju'Juan Johnson",
     "from": "Syracuse",
-    "rating": 0.91
-   },
-   {
-    "name": "Legend Bey",
-    "from": "Ohio State",
     "rating": 0.91
    }
   ],
@@ -520,5 +539,5 @@ window.SITE_PORTAL_AUTO = {
    }
   ]
  },
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 };
