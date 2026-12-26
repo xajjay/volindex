@@ -1,6 +1,6 @@
 /* Written by tools/update_portal.py. Do not edit by hand; use data/portal.js. */
 window.SITE_PORTAL_AUTO = {
- "count": 2218,
+ "count": 2222,
  "out": [
   {
    "name": "Chaz Coleman",
@@ -539,5 +539,5 @@ window.SITE_PORTAL_AUTO = {
    }
   ]
  },
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 };
