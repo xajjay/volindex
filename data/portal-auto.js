@@ -1,6 +1,6 @@
 /* Written by tools/update_portal.py. Do not edit by hand; use data/portal.js. */
 window.SITE_PORTAL_AUTO = {
- "count": 2222,
+ "count": 2398,
  "out": [
   {
    "name": "Chaz Coleman",
@@ -67,6 +67,18 @@ window.SITE_PORTAL_AUTO = {
    "pos": "DL",
    "to": "",
    "rating": 0.92
+  },
+  {
+   "name": "Jeremias Heard",
+   "pos": "OT",
+   "to": "",
+   "rating": 0.88
+  },
+  {
+   "name": "Gage Ginther",
+   "pos": "OT",
+   "to": "",
+   "rating": 0.87
   }
  ],
  "in": [],
@@ -246,6 +258,11 @@ window.SITE_PORTAL_AUTO = {
   ],
   "CB": [
    {
+    "name": "A.J. Harris",
+    "from": "Indiana",
+    "rating": 0.98
+   },
+   {
     "name": "Jahlil Hurley",
     "from": "Kansas",
     "rating": 0.96
@@ -278,11 +295,6 @@ window.SITE_PORTAL_AUTO = {
    {
     "name": "Dijon Johnson",
     "from": "Florida",
-    "rating": 0.94
-   },
-   {
-    "name": "Jaelen Waters",
-    "from": "Miami",
     "rating": 0.94
    }
   ],
@@ -335,6 +347,11 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.96
    },
    {
+    "name": "Kyion Grayes",
+    "from": "California",
+    "rating": 0.96
+   },
+   {
     "name": "Kylan Billiot",
     "from": "James Madison",
     "rating": 0.96
@@ -362,11 +379,6 @@ window.SITE_PORTAL_AUTO = {
    {
     "name": "DJ Allen Jr.",
     "from": "UTSA",
-    "rating": 0.93
-   },
-   {
-    "name": "Talyn Shettron",
-    "from": "Louisiana Tech",
     "rating": 0.93
    }
   ],
@@ -407,8 +419,8 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.88
    },
    {
-    "name": "Zack Marshall",
-    "from": "Michigan",
+    "name": "Kade Eldridge",
+    "from": "Washington",
     "rating": 0.88
    }
   ],
@@ -539,5 +551,5 @@ window.SITE_PORTAL_AUTO = {
    }
   ]
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 };
