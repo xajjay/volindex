@@ -1,7 +1,7 @@
-/* Written by tools/update_data.py on 2026-12-24. Do not edit by hand; rerun the updater. */
+/* Written by tools/update_data.py on 2026-12-28. Do not edit by hand; rerun the updater. */
 window.SITE_AUTO = window.SITE_AUTO || {};
 window.SITE_AUTO.football = {
- "updated": "2026-12-24",
+ "updated": "2026-12-28",
  "team": {
   "record": "10-3",
   "sec": "7-2",
@@ -227,7 +227,7 @@ window.SITE_AUTO.football = {
    ],
    "ypg": [
     381.2,
-    67,
+    68,
     10
    ],
    "rushYpg": [
@@ -1382,7 +1382,7 @@ window.SITE_AUTO.football = {
    "Arion Carter": [
     {
      "stat": "Tackles for loss",
-     "rank": 56
+     "rank": 57
     }
    ],
    "Xavier Gilliam": [
@@ -1426,13 +1426,13 @@ window.SITE_AUTO.football = {
    "TJ Metcalf": [
     {
      "stat": "Interceptions",
-     "rank": 95
+     "rank": 96
     }
    ],
    "Kayin Lee": [
     {
      "stat": "Interceptions",
-     "rank": 95
+     "rank": 96
     }
    ],
    "Dejuan Lane": [
@@ -1444,7 +1444,7 @@ window.SITE_AUTO.football = {
    "Braylon Staley": [
     {
      "stat": "Receptions",
-     "rank": 64
+     "rank": 65
     }
    ],
    "DeSean Bishop": [
@@ -1686,7 +1686,7 @@ window.SITE_AUTO.football = {
     "Total yards per game",
     "Total offense",
     381.2,
-    67,
+    68,
     10,
     false
    ],
@@ -1740,7 +1740,7 @@ window.SITE_AUTO.football = {
     "Interceptions thrown",
     "Passing",
     7.0,
-    32,
+    31,
     4,
     true
    ],
@@ -1749,7 +1749,7 @@ window.SITE_AUTO.football = {
     "Sacks allowed",
     "Passing",
     25.0,
-    76,
+    75,
     7,
     true
    ],
@@ -1767,7 +1767,7 @@ window.SITE_AUTO.football = {
     "Yards per carry",
     "Rushing",
     4.77,
-    38,
+    39,
     3,
     false
    ],
@@ -1803,7 +1803,7 @@ window.SITE_AUTO.football = {
     "First downs per game",
     "Downs",
     21.1,
-    43,
+    40,
     7,
     false
    ],
@@ -1812,7 +1812,7 @@ window.SITE_AUTO.football = {
     "3rd down conversion %",
     "Downs",
     36.8,
-    96,
+    95,
     14,
     false
    ],
@@ -1839,7 +1839,7 @@ window.SITE_AUTO.football = {
     "Time of possession per game (min)",
     "Downs",
     32.0,
-    20,
+    21,
     4,
     false
    ],
@@ -1848,7 +1848,7 @@ window.SITE_AUTO.football = {
     "Turnovers lost",
     "Downs",
     18.0,
-    94,
+    91,
     9,
     true
    ],
@@ -1911,7 +1911,7 @@ window.SITE_AUTO.football = {
     "Interceptions",
     "Pass defense",
     12.0,
-    22,
+    24,
     3,
     false
    ],
