@@ -1,6 +1,6 @@
 /* Written by tools/update_portal.py. Do not edit by hand; use data/portal.js. */
 window.SITE_PORTAL_AUTO = {
- "count": 2398,
+ "count": 2664,
  "out": [
   {
    "name": "Chaz Coleman",
@@ -137,6 +137,11 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.96
    },
    {
+    "name": "Alex Birchmeier",
+    "from": "Liberty",
+    "rating": 0.95
+   },
+   {
     "name": "Andrew Dennis",
     "from": "Michigan State",
     "rating": 0.93
@@ -165,11 +170,6 @@ window.SITE_PORTAL_AUTO = {
     "name": "Ryan Carretta",
     "from": "Pittsburgh",
     "rating": 0.91
-   },
-   {
-    "name": "Antonio Tripp Jr.",
-    "from": "Florida International",
-    "rating": 0.9
    }
   ],
   "DL": [
@@ -194,6 +194,11 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.92
    },
    {
+    "name": "Joe Strickland",
+    "from": "Liberty",
+    "rating": 0.9
+   },
+   {
     "name": "Aubrey Melvin",
     "from": "Massachusetts",
     "rating": 0.89
@@ -206,11 +211,6 @@ window.SITE_PORTAL_AUTO = {
    {
     "name": "Kendall Jackson",
     "from": "Texas A&M",
-    "rating": 0.89
-   },
-   {
-    "name": "RJ Moss Jr.",
-    "from": "Florida International",
     "rating": 0.89
    }
   ],
@@ -367,6 +367,11 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.95
    },
    {
+    "name": "Braylon James",
+    "from": "TCU",
+    "rating": 0.94
+   },
+   {
     "name": "Mario Craver",
     "from": "Texas A&M",
     "rating": 0.94
@@ -374,11 +379,6 @@ window.SITE_PORTAL_AUTO = {
    {
     "name": "Andrew Marsh",
     "from": "Michigan",
-    "rating": 0.93
-   },
-   {
-    "name": "DJ Allen Jr.",
-    "from": "UTSA",
     "rating": 0.93
    }
   ],
@@ -419,8 +419,8 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.88
    },
    {
-    "name": "Kade Eldridge",
-    "from": "Washington",
+    "name": "Jacory Thurman",
+    "from": "Houston",
     "rating": 0.88
    }
   ],
@@ -510,6 +510,11 @@ window.SITE_PORTAL_AUTO = {
   ],
   "OT": [
    {
+    "name": "J'ven Williams",
+    "from": "Charlotte",
+    "rating": 0.98
+   },
+   {
     "name": "Bo Hughley",
     "from": "Colorado",
     "rating": 0.96
@@ -540,16 +545,11 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.91
    },
    {
-    "name": "Jalen Klemm",
-    "from": "Arizona State",
-    "rating": 0.9
-   },
-   {
-    "name": "Jarmaine Mitchell",
-    "from": "Arizona State",
-    "rating": 0.9
+    "name": "Jimarion McCrimon",
+    "from": "NC State",
+    "rating": 0.91
    }
   ]
  },
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 };
