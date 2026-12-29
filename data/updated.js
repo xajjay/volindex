@@ -1,10 +1,10 @@
 /* Written by tools/auto_schedule.py: when each sport's data was last refreshed. */
 window.SITE_UPDATED = {
- "baseball": "2026-12-28",
+ "baseball": "2026-12-29",
  "football": "2026-12-28",
- "mbb": "2026-12-28",
+ "mbb": "2026-12-29",
  "soccer": "2026-12-28",
  "softball": "2026-12-28",
- "volleyball": "2026-12-28",
- "wbb": "2026-12-28"
+ "volleyball": "2026-12-29",
+ "wbb": "2026-12-29"
 };
