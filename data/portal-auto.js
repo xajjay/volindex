@@ -1,6 +1,6 @@
 /* Written by tools/update_portal.py. Do not edit by hand; use data/portal.js. */
 window.SITE_PORTAL_AUTO = {
- "count": 2814,
+ "count": 2939,
  "out": [
   {
    "name": "Chaz Coleman",
@@ -143,6 +143,11 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.95
    },
    {
+    "name": "Nelson McGuire",
+    "from": "Texas A&M",
+    "rating": 0.94
+   },
+   {
     "name": "Andrew Dennis",
     "from": "Michigan State",
     "rating": 0.93
@@ -166,11 +171,6 @@ window.SITE_PORTAL_AUTO = {
     "name": "Micah Banuelos",
     "from": "Purdue",
     "rating": 0.92
-   },
-   {
-    "name": "Cooper Cousins",
-    "from": "Penn State",
-    "rating": 0.91
    }
   ],
   "DL": [
@@ -247,13 +247,13 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.91
    },
    {
-    "name": "Clay Martineau",
-    "from": "New Mexico",
-    "rating": 0.9
+    "name": "Zach Weeks",
+    "from": "LSU",
+    "rating": 0.91
    },
    {
-    "name": "Michael Harris",
-    "from": "South Florida",
+    "name": "Clay Martineau",
+    "from": "New Mexico",
     "rating": 0.9
    }
   ],
@@ -301,6 +301,11 @@ window.SITE_PORTAL_AUTO = {
   ],
   "EDGE": [
    {
+    "name": "LJ McCray",
+    "from": "Florida",
+    "rating": 0.99
+   },
+   {
     "name": "Luke Wafle",
     "from": "USC",
     "rating": 0.98
@@ -316,29 +321,24 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.96
    },
    {
+    "name": "Javion Hilson",
+    "from": "Virginia Tech",
+    "rating": 0.95
+   },
+   {
     "name": "Jayden Wayne",
     "from": "California",
     "rating": 0.95
    },
    {
+    "name": "CJ Madden",
+    "from": "Purdue",
+    "rating": 0.93
+   },
+   {
     "name": "Mandrell Desir",
     "from": "Florida State",
     "rating": 0.93
-   },
-   {
-    "name": "Smith Orogbo",
-    "from": "Texas",
-    "rating": 0.93
-   },
-   {
-    "name": "Darryll Desir",
-    "from": "Florida State",
-    "rating": 0.92
-   },
-   {
-    "name": "Zahir Mathis",
-    "from": "Maryland",
-    "rating": 0.92
    }
   ],
   "WR": [
@@ -432,6 +432,11 @@ window.SITE_PORTAL_AUTO = {
     "rating": 0.98
    },
    {
+    "name": "Kenny Minchey",
+    "from": "Kentucky",
+    "rating": 0.94
+   },
+   {
     "name": "Drake Lindsey",
     "from": "Minnesota",
     "rating": 0.93
@@ -459,11 +464,6 @@ window.SITE_PORTAL_AUTO = {
    {
     "name": "DJ Lagway",
     "from": "Baylor",
-    "rating": 0.92
-   },
-   {
-    "name": "Keali'i Ah Yat",
-    "from": "Montana",
     "rating": 0.92
    }
   ],
@@ -552,5 +552,5 @@ window.SITE_PORTAL_AUTO = {
    }
   ]
  },
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 };
