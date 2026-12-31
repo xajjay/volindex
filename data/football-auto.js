@@ -1,7 +1,7 @@
-/* Written by tools/update_data.py on 2026-12-28. Do not edit by hand; rerun the updater. */
+/* Written by tools/update_data.py on 2026-12-31. Do not edit by hand; rerun the updater. */
 window.SITE_AUTO = window.SITE_AUTO || {};
 window.SITE_AUTO.football = {
- "updated": "2026-12-28",
+ "updated": "2026-12-31",
  "team": {
   "record": "10-3",
   "sec": "7-2",
@@ -247,7 +247,7 @@ window.SITE_AUTO.football = {
    ],
    "oRushYpg": [
     110.0,
-    22,
+    23,
     5
    ],
    "oPassYpg": [
@@ -1392,7 +1392,7 @@ window.SITE_AUTO.football = {
     },
     {
      "stat": "Sacks",
-     "rank": 44
+     "rank": 45
     }
    ],
    "Amare Campbell": [
@@ -1402,19 +1402,19 @@ window.SITE_AUTO.football = {
     },
     {
      "stat": "Sacks",
-     "rank": 64
+     "rank": 65
     }
    ],
    "Mariyon Dye": [
     {
      "stat": "Sacks",
-     "rank": 64
+     "rank": 65
     }
    ],
    "Tyree Weathersby": [
     {
      "stat": "Sacks",
-     "rank": 44
+     "rank": 45
     }
    ],
    "Ty Redmond": [
@@ -1426,13 +1426,13 @@ window.SITE_AUTO.football = {
    "TJ Metcalf": [
     {
      "stat": "Interceptions",
-     "rank": 96
+     "rank": 98
     }
    ],
    "Kayin Lee": [
     {
      "stat": "Interceptions",
-     "rank": 96
+     "rank": 98
     }
    ],
    "Dejuan Lane": [
@@ -1444,7 +1444,7 @@ window.SITE_AUTO.football = {
    "Braylon Staley": [
     {
      "stat": "Receptions",
-     "rank": 65
+     "rank": 68
     }
    ],
    "DeSean Bishop": [
@@ -1713,7 +1713,7 @@ window.SITE_AUTO.football = {
     "Completion %",
     "Passing",
     63.3,
-    60,
+    59,
     11,
     false
    ],
@@ -1740,7 +1740,7 @@ window.SITE_AUTO.football = {
     "Interceptions thrown",
     "Passing",
     7.0,
-    31,
+    30,
     4,
     true
    ],
@@ -1749,8 +1749,8 @@ window.SITE_AUTO.football = {
     "Sacks allowed",
     "Passing",
     25.0,
-    75,
-    7,
+    74,
+    6,
     true
    ],
    [
@@ -1794,7 +1794,7 @@ window.SITE_AUTO.football = {
     "Yards per reception",
     "Receiving",
     10.28,
-    124,
+    125,
     16,
     false
    ],
@@ -1803,7 +1803,7 @@ window.SITE_AUTO.football = {
     "First downs per game",
     "Downs",
     21.1,
-    40,
+    39,
     7,
     false
    ],
@@ -1812,8 +1812,8 @@ window.SITE_AUTO.football = {
     "3rd down conversion %",
     "Downs",
     36.8,
-    95,
-    14,
+    94,
+    13,
     false
    ],
    [
@@ -1830,7 +1830,7 @@ window.SITE_AUTO.football = {
     "Penalty yards per game",
     "Downs",
     57.8,
-    90,
+    91,
     9,
     true
    ],
@@ -1839,7 +1839,7 @@ window.SITE_AUTO.football = {
     "Time of possession per game (min)",
     "Downs",
     32.0,
-    21,
+    20,
     4,
     false
    ],
@@ -1848,7 +1848,7 @@ window.SITE_AUTO.football = {
     "Turnovers lost",
     "Downs",
     18.0,
-    91,
+    89,
     9,
     true
    ],
@@ -1902,8 +1902,8 @@ window.SITE_AUTO.football = {
     "Opponent completion %",
     "Pass defense",
     60.9,
-    65,
-    7,
+    63,
+    6,
     true
    ],
    [
@@ -1911,7 +1911,7 @@ window.SITE_AUTO.football = {
     "Interceptions",
     "Pass defense",
     12.0,
-    24,
+    27,
     3,
     false
    ],
@@ -1929,7 +1929,7 @@ window.SITE_AUTO.football = {
     "Rushing yards allowed per game",
     "Run defense",
     110.0,
-    22,
+    23,
     5,
     true
    ],
@@ -1938,7 +1938,7 @@ window.SITE_AUTO.football = {
     "Yards per carry allowed",
     "Run defense",
     3.56,
-    32,
+    31,
     8,
     true
    ],
@@ -1965,8 +1965,8 @@ window.SITE_AUTO.football = {
     "Turnover margin",
     "Run defense",
     6.0,
-    22,
-    3,
+    24,
+    4,
     false
    ],
    [
@@ -1992,8 +1992,8 @@ window.SITE_AUTO.football = {
     "Return TDs",
     "Returning",
     1.0,
-    23,
-    6,
+    24,
+    7,
     false
    ]
   ],
