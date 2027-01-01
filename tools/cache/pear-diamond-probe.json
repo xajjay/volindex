@@ -158,7 +158,7 @@
     "away_other_team": null
    }
   ],
-  "rows": 7903
+  "rows": 7928
  },
  "softball_ratings": {
   "columns": [
@@ -319,6 +319,6 @@
     "away_other_team": null
    }
   ],
-  "rows": 7292
+  "rows": 7312
  }
 }
