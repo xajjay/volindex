@@ -6,5 +6,5 @@ window.SITE_UPDATED = {
  "soccer": "2026-12-30",
  "softball": "2026-12-30",
  "volleyball": "2026-12-29",
- "wbb": "2026-12-31"
+ "wbb": "2027-01-01"
 };
