@@ -1,5 +1,5 @@
 window.SITE_PEAR = {
- "fetched": "2027-01-01",
+ "fetched": "2027-01-02",
  "baseball": {
   "asOf": "2027-01-01",
   "tennessee": {
